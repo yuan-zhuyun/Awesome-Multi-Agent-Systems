@@ -98,7 +98,7 @@ th{color:#202124;background:#F6F8FA}hr{display:none!important}
 <p><strong>Comparison conditions.</strong> Small samples and quoted code-model baselines limit comparison. Lines of code and tokens/line are not independent quality measures. Feedback, tools and additional tokens belong in the team-cost account; current source versions differ from the historical environment.</p>
 <p>Version: ICLR 2024 proceedings PDF. Read-body methods/experiments; PDF pp. 1,3–8.</p>
 <h2 id="autogen">AutoGen</h2>
-<p><strong><a href="https://arxiv.org/abs/2308.08155">AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation</a></strong> · arXiv 2023 · <a href="https://arxiv.org/pdf/2308.08155">PDF</a> · <a href="https://github.com/microsoft/autogen">Code</a></p>
+<p><strong><a href="https://arxiv.org/abs/2308.08155">AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation</a></strong> · COLM 2024 · <a href="https://arxiv.org/pdf/2308.08155">PDF</a> · <a href="https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/">Venue</a> · <a href="https://github.com/microsoft/autogen">Code</a></p>
 <p>Authors: Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, Erkang Zhu, Li Jiang, Xiaoyun Zhang, Shaokun Zhang, Jiale Liu, Ahmed Hassan Awadallah, Ryen W White, Doug Burger, Chi Wang.</p>
 <p><strong>Mechanism.</strong> Unifies send/receive/generate_reply and registered natural-language/code reply functions. Assistant/user-proxy roles and dynamic group speakers combine tools and human intervention.</p>
 <p><strong>Experimental protocol.</strong> Original2023 study: GPT4 for MATH, GPT3.5 for NaturalQuestions,134 unseen ALFWorld tasks and 100 balanced safe/unsafe OptiGuide items. ReAct uses text-davinci-003 on ALFWorld while AutoGen uses GPT3.5.</p>
@@ -459,6 +459,16 @@ th{color:#202124;background:#F6F8FA}hr{display:none!important}
 <p><strong>Results.</strong> The 0.6B fifth-agent TTFT changes 493.9 to104.8ms. Four-agent random-graph MMLU falls 68.95 to64.71, a4.24-point loss.</p>
 <p><strong>Comparison conditions.</strong> 4.71-fold improvement is controlled TTFT, not complete main-task latency. Transfer is measured by throttling NVLink to InfiniBand-equivalent bandwidth, not a real multinode cluster. Compatible backbone/cache access is required.</p>
 <p>Version: ICML 2026 proceedings PDF. Read-body methods/experiments; PDF pp. 3, 4, 5, 6, 7, 9.</p>
+<span id="p-agent-echo"></span><h2 id="agentecho">AgentEcho</h2>
+<p><strong><a href="https://arxiv.org/abs/2612.24280">More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows</a></strong> · arXiv 2026 · <a href="https://arxiv.org/pdf/2612.24280v1">PDF</a> · <a href="https://github.com/EonHao/AgentEcho">Code</a></p>
+<p>Authors: Enhao Huang, Nanjun Zhou, Yiming Li, Mengze Hong, Benying Tan, Zhan Qin, Kui Ren.</p>
+<p><strong>Mechanism.</strong> The study measures how often a message repeats evidence its recipient already holds. An eight-byte fingerprint per fact lets senders identify missing evidence before they share the text.</p>
+<p><strong>Experimental protocol.</strong> Table 1 compares the back-channel with ten baselines across four models. Each task has five sessions. The scaling experiment adds agents with shared facts only.</p>
+<p><strong>Data.</strong> HiddenBench has 65 tasks, 58 with four agents and seven with three. A separate web-document experiment uses a subset of BrowseComp-Plus.</p>
+<p><strong>Metrics.</strong> Share of individual votes for the correct option, vote share for the common-knowledge option and tokens per decision.</p>
+<p><strong>Results.</strong> On HiddenBench, Gemma 4 E4B gives 30.0% correct votes under Default and 93.8% with the back-channel. Qwen3.6-Plus goes from 20.7% to 96.6%.</p>
+<p><strong>Comparison conditions.</strong> The scaling experiment holds the number of private clues fixed as the team grows. Exact fingerprints miss paraphrases. The paper tests reworded evidence separately.</p>
+<p>Version: arXiv 2612.24280v1. Sections 3–4, Tables 1, 2, 6 and 9.</p>
 <h2 id="hiddenbench">HiddenBench</h2>
 <p><strong><a href="https://proceedings.mlr.press/v306/li26ej.html">Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs</a></strong> · ICML 2026 · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26ej/li26ej.pdf">PDF</a> · <a href="https://github.com/Yassellee/HiddenBench_ICML">Code</a></p>
 <p>Authors: Yuxuan Li, Aoi Naito, Hirokazu Shirado.</p>

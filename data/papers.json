@@ -414,9 +414,9 @@
     "date": "2023-08",
     "date_kind": "first_submission",
     "first_submitted": "2023-08-16",
-    "venue": "arXiv 2023",
-    "venue_month": "",
-    "publication_status": "Preprint",
+    "venue": "COLM 2024",
+    "venue_month": "2024-10",
+    "publication_status": "Conference paper",
     "paper_url": "https://arxiv.org/abs/2308.08155",
     "pdf_url": "https://arxiv.org/pdf/2308.08155",
     "code": "https://github.com/microsoft/autogen",
@@ -439,7 +439,7 @@
     "implementation_type": "author_source",
     "earlier_publication": "",
     "earlier_publication_url": "",
-    "venue_url": ""
+    "venue_url": "https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/"
   },
   {
     "id": "latentmas",
@@ -6762,5 +6762,54 @@
     "body_version_date_basis": "undated proceedings copy",
     "quota_scope": "direct_llm_role_collaboration",
     "doi": "10.18653/2026.emnlp-main.398"
+  },
+  {
+    "id": "agent-echo",
+    "slug": "agent-echo",
+    "short_name": "AgentEcho",
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "authors": [
+      "Enhao Huang",
+      "Nanjun Zhou",
+      "Yiming Li",
+      "Mengze Hong",
+      "Benying Tan",
+      "Zhan Qin",
+      "Kui Ren"
+    ],
+    "category": "Evaluation and collaboration boundaries",
+    "date": "2026-12",
+    "date_kind": "first_submission",
+    "first_submitted": "2026-12-15",
+    "venue": "arXiv 2026",
+    "venue_month": "",
+    "publication_status": "Preprint",
+    "paper_url": "https://arxiv.org/abs/2612.24280",
+    "pdf_url": "https://arxiv.org/pdf/2612.24280v1",
+    "code": "https://github.com/EonHao/AgentEcho",
+    "code_commit": "c82d4d5c14785ca36d19d061e9c5aa5ddc4bca50",
+    "awesome_summary": "Shared facts dominate discussion when only one agent holds a decisive clue. Agents exchange short fingerprints of their evidence, then send the facts their peers lack.",
+    "contribution": "The study measures how often a message repeats evidence its recipient already holds. An eight-byte fingerprint per fact lets senders identify missing evidence before they share the text.",
+    "protocol": "Table 1 compares the back-channel with ten baselines across four models. Each task has five sessions. The scaling experiment adds agents with shared facts only.",
+    "datasets": "HiddenBench has 65 tasks, 58 with four agents and seven with three. A separate web-document experiment uses a subset of BrowseComp-Plus.",
+    "metrics": "Share of individual votes for the correct option, vote share for the common-knowledge option and tokens per decision.",
+    "results": "On HiddenBench, Gemma 4 E4B gives 30.0% correct votes under Default and 93.8% with the back-channel. Qwen3.6-Plus goes from 20.7% to 96.6%.",
+    "limitation": "The scaling experiment holds the number of private clues fixed as the team grows. Exact fingerprints miss paraphrases. The paper tests reworded evidence separately.",
+    "evidence_sections": "Sections 3–4, Tables 1, 2, 6 and 9.",
+    "reviewed_version": "arXiv 2612.24280v1",
+    "project": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.24280",
+    "updated": "",
+    "proceedings_published": "",
+    "code_paths": [
+      "scripts/run.py",
+      "configs/experiments/main.yaml",
+      "paper/make_tables.py"
+    ],
+    "implementation_note": "Discussion experiments, main comparison settings and paper tables. Model access and inference costs depend on the backend.",
+    "implementation_type": "author_source",
+    "earlier_publication": "",
+    "earlier_publication_url": "",
+    "venue_url": ""
   }
 ]

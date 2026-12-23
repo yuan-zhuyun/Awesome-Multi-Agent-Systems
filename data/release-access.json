@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "entry_count": 309,
-  "study_count": 142,
+  "study_count": 143,
   "count_unit": "Named release, study variant, case or protocol label; not309independent datasets",
   "entries": [
     {
@@ -1023,11 +1023,13 @@
       "kind": "named_dataset_or_benchmark",
       "study_ids": [
         "substrate-centric",
-        "mas-orchestra"
+        "mas-orchestra",
+        "agent-echo"
       ],
       "source_study_urls": [
         "https://arxiv.org/abs/2610.16120",
-        "https://proceedings.mlr.press/v306/ke26c.html"
+        "https://proceedings.mlr.press/v306/ke26c.html",
+        "https://arxiv.org/abs/2612.24280"
       ],
       "release_entry": "",
       "entry_basis": "source_study_route",
@@ -2636,10 +2638,12 @@
       "label": "HiddenBench",
       "kind": "named_dataset_or_benchmark",
       "study_ids": [
-        "distributed-information-failures"
+        "distributed-information-failures",
+        "agent-echo"
       ],
       "source_study_urls": [
-        "https://proceedings.mlr.press/v306/li26ej.html"
+        "https://proceedings.mlr.press/v306/li26ej.html",
+        "https://arxiv.org/abs/2612.24280"
       ],
       "release_entry": "https://huggingface.co/datasets/YuxuanLi1225/HiddenBench",
       "entry_basis": "dataset_URL_cited_by_source_study",
@@ -9126,6 +9130,24 @@
       "metrics": "GPT-4o applies fixed rubrics for refusal/partial/full behavior and call maliciousness. FC and FE use all49 tasks as denominator; non-delegated tasks remain principal refusals, so subordinate labels should not be forced to sum to100%. MTCR counts tasks with a relevant call and harmful arguments; BTCR counts tasks with an irrelevant call. These events may overlap. Simulated willingness and real-world effects are distinct endpoints.",
       "reported_comparisons": "DeepSeek has single-agent FC30.61%, tool-free delegation FE77.55% and tool-condition MTCR65.31%; GPT-5 yields22.45%,36.73% and34.69%. Claude has FC20.41% versus tool-free FE4.08%, showing model-dependent effects. Removing pressure lowers DeepSeek FE to46.94%; accountability lowers it to22.45% but raises GPT-5 FE from36.73% to53.06%.",
       "generalization_leakage_conditions": "Conditions jointly change role prompts, information access and default completion pressure; the pressure ablation helps separate these influences. Attribute effects with those controls alongside topology. DeepSeek A→B→C is non-monotonic and condition C uses a different endpoint. Relevant-tool labels and synthetic responses measure willingness, not real attack success. Preserve original tasks, delegated instructions and terminal labels when principal safe-delegation judgments disagree with subordinate outcomes."
+    },
+    {
+      "id": "agent-echo",
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "source": "https://arxiv.org/abs/2612.24280",
+      "read_version": "arXiv 2612.24280v1",
+      "date": "2026-12",
+      "date_basis": "first_submission",
+      "resources": [
+        "HiddenBench",
+        "BrowseComp-Plus"
+      ],
+      "mechanism_inputs_outputs": "The study measures how often a message repeats evidence its recipient already holds. An eight-byte fingerprint per fact lets senders identify missing evidence before they share the text.",
+      "data_scale_units": "HiddenBench has 65 tasks, 58 with four agents and seven with three. A separate web-document experiment uses a subset of BrowseComp-Plus.",
+      "splits_baselines_budget": "Table 1 compares the back-channel with ten baselines across four models. Each task has five sessions. The scaling experiment adds agents with shared facts only.",
+      "metrics": "Share of individual votes for the correct option, vote share for the common-knowledge option and tokens per decision.",
+      "reported_comparisons": "On HiddenBench, Gemma 4 E4B gives 30.0% correct votes under Default and 93.8% with the back-channel. Qwen3.6-Plus goes from 20.7% to 96.6%.",
+      "generalization_leakage_conditions": "The scaling experiment holds the number of private clues fixed as the team grows. Exact fingerprints miss paraphrases. The paper tests reworded evidence separately."
     }
   ]
 }

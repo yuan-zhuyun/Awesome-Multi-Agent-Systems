@@ -166,7 +166,7 @@ Version: ICLR 2024 proceedings PDF. Read-body methods/experiments; PDF pp. 1,3�
 
 ## AutoGen
 
-**[AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155)** · arXiv 2023 · [PDF](https://arxiv.org/pdf/2308.08155) · [Code](https://github.com/microsoft/autogen)
+**[AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155)** · COLM 2024 · [PDF](https://arxiv.org/pdf/2308.08155) · [Venue](https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/) · [Code](https://github.com/microsoft/autogen)
 
 Authors: Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, Erkang Zhu, Li Jiang, Xiaoyun Zhang, Shaokun Zhang, Jiale Liu, Ahmed Hassan Awadallah, Ryen W White, Doug Burger, Chi Wang.
 
@@ -887,6 +887,26 @@ Authors: Yingsheng Geng, Yuchong Gao, Weihong Wu, Guyue Liu, Jiang Liu.
 **Comparison conditions.** 4.71-fold improvement is controlled TTFT, not complete main-task latency. Transfer is measured by throttling NVLink to InfiniBand-equivalent bandwidth, not a real multinode cluster. Compatible backbone/cache access is required.
 
 Version: ICML 2026 proceedings PDF. Read-body methods/experiments; PDF pp. 3, 4, 5, 6, 7, 9.
+
+## AgentEcho
+
+**[More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows](https://arxiv.org/abs/2612.24280)** · arXiv 2026 · [PDF](https://arxiv.org/pdf/2612.24280v1) · [Code](https://github.com/EonHao/AgentEcho)
+
+Authors: Enhao Huang, Nanjun Zhou, Yiming Li, Mengze Hong, Benying Tan, Zhan Qin, Kui Ren.
+
+**Mechanism.** The study measures how often a message repeats evidence its recipient already holds. An eight-byte fingerprint per fact lets senders identify missing evidence before they share the text.
+
+**Experimental protocol.** Table 1 compares the back-channel with ten baselines across four models. Each task has five sessions. The scaling experiment adds agents with shared facts only.
+
+**Data.** HiddenBench has 65 tasks, 58 with four agents and seven with three. A separate web-document experiment uses a subset of BrowseComp-Plus.
+
+**Metrics.** Share of individual votes for the correct option, vote share for the common-knowledge option and tokens per decision.
+
+**Results.** On HiddenBench, Gemma 4 E4B gives 30.0% correct votes under Default and 93.8% with the back-channel. Qwen3.6-Plus goes from 20.7% to 96.6%.
+
+**Comparison conditions.** The scaling experiment holds the number of private clues fixed as the team grows. Exact fingerprints miss paraphrases. The paper tests reworded evidence separately.
+
+Version: arXiv 2612.24280v1. Sections 3–4, Tables 1, 2, 6 and 9.
 
 ## HiddenBench
 

@@ -14,6 +14,7 @@ Figure 2 · Eric Hanchen Jiang et al. · [Paper](https://aclanthology.org/2026.a
 
 ## News
 
+- **2026-12-23**: Added [AgentEcho](https://arxiv.org/abs/2612.24280) alongside HiddenBench to compare repeated and missing evidence. Updated AutoGen’s publication record to COLM 2024.
 - **2026-12-11**: Added the named data, slice and protocol access/terms register, together with Hanabi registryv0.1.0 source and distinct single-turn/full-game reward conventions.
 - **2026-12-10**: Added interview-release versions, CC BY/CC0 terms and Hanabi turn/game counts; distinguished MMLU-Pro dataset-card, code and experimental-artifact terms, and clarified context, role-reward and evaluation comparisons.
 - **2026-12-10**: Added role-visible context boards, heterogeneous knowledge synchronization, cross-role group-relative training, perspective-based qualitative refinement and delegation-safety evaluation; expanded matched-input latency, shared-interview counts and simulated-action denominators.
@@ -165,7 +166,7 @@ Technical sections use descending stated dates; classics are chronological. Date
 
 ### Classics and earlier representatives
 
-- **[2023-08 · first submission][AutoGen] AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation** [arXiv 2023] [Paper](https://arxiv.org/abs/2308.08155) · [PDF](https://arxiv.org/pdf/2308.08155) · [Code](https://github.com/microsoft/autogen)
+- **[2023-08 · first submission][AutoGen] AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation** [COLM 2024] [Paper](https://arxiv.org/abs/2308.08155) · [PDF](https://arxiv.org/pdf/2308.08155) · [Code](https://github.com/microsoft/autogen) · [Venue](https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/)
   Conversable agents and registered reply functions combine models, tools and human feedback into reusable control flows.
 
 - **[2023-10 · conference month][Generative Agents] Generative Agents: Interactive Simulacra of Human Behavior** [UIST 2023] [Paper](https://arxiv.org/abs/2304.03442) · [PDF](https://arxiv.org/pdf/2304.03442) · [Code](https://github.com/joonspk-research/generative_agents)
@@ -234,6 +235,9 @@ Technical sections use descending stated dates; classics are chronological. Date
 
 - **[2026-07 · conference month][HiddenBench] Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs** [ICML 2026] [Paper](https://proceedings.mlr.press/v306/li26ej.html) · [PDF](https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26ej/li26ej.pdf) · [Code](https://github.com/Yassellee/HiddenBench_ICML)
   Hidden-profile tasks distribute critical evidence while shared information distracts, diagnosing systematic collective-reasoning failures.
+
+- **[2026-12 · first submission][AgentEcho] More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows** [arXiv 2026] [Paper](https://arxiv.org/abs/2612.24280) · [PDF](https://arxiv.org/pdf/2612.24280v1) · [Code](https://github.com/EonHao/AgentEcho)
+  Shared facts dominate discussion when only one agent holds a decisive clue. Agents exchange short fingerprints of their evidence, then send the facts their peers lack.
 
 - **[2026-07 · conference month][Expertise Gap] Multi-Agent Teams Hold Experts Back** [ICML 2026] [Paper](https://proceedings.mlr.press/v306/pappu26a.html) · [PDF](https://raw.githubusercontent.com/mlresearch/v306/main/assets/pappu26a/pappu26a.pdf) · [Code](https://github.com/apappu97/multi-agent-teams-hold-experts-back)
   Separates expert information, identity and discussion to measure correct answers lost during team integration.

@@ -53,7 +53,7 @@ First submission, arXiv revision, meeting month and proceedings publication are 
 | --- | --- | --- | --- | --- |
 | 2023-04-07 | 2023-08-06 | 2023-10 · UIST 2023 | — | [Generative Agents](https://arxiv.org/abs/2304.03442) |
 | 2023-08-01 | 2024-11-01 | 2024-05 · ICLR 2024 | 2024-05-31 | [MetaGPT](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html) |
-| 2023-08-16 | 2023-10-03 | 2023-08 · arXiv 2023 | — | [AutoGen](https://arxiv.org/abs/2308.08155) |
+| 2023-08-16 | 2023-10-03 | 2024-10 · COLM 2024 | — | [AutoGen](https://arxiv.org/abs/2308.08155) |
 | 2024-04-15 | 2026-10-04 | 2026-11 · AACL 2026 | 2026-11 | [INMS](https://aclanthology.org/2026.aacl-long.108/) |
 | 2025-02-04 | 2026-01-31 | 2026-04 · ICLR 2026 | — | [MASS](https://arxiv.org/abs/2502.02533) |
 | 2025-02-06 | 2025-06-09 | 2025-07 · ICML 2025 | 2025-10-06 | [MaAS](https://proceedings.mlr.press/v267/zhang25bi.html) |
@@ -188,6 +188,7 @@ First submission, arXiv revision, meeting month and proceedings publication are 
 | 2026-11-30 | — | 2026-11 · arXiv 2026 | — | [CRT](https://arxiv.org/abs/2611.41382) |
 | 2026-12-02 | — | 2026-12 · arXiv 2026 | — | [COS](https://arxiv.org/abs/2612.03504) |
 | 2026-12-02 | — | 2026-12 · arXiv 2026 | — | [LatentCommBench](https://arxiv.org/abs/2612.03355) |
+| 2026-12-15 | — | 2026-12 · arXiv 2026 | — | [AgentEcho](https://arxiv.org/abs/2612.24280) |
 | — | — | 2026-10 · EMNLP2026 | 2026-10 | [DCA](https://aclanthology.org/2026.emnlp-main.1785/) |
 | — | — | 2026-07 · ACL2026 | 2026-07 | [ExtAgents](https://aclanthology.org/2026.acl-long.468/) |
 | — | — | 2026-07 · ACL2026 | 2026-07 | [MHGPO](https://aclanthology.org/2026.acl-long.1399/) |
