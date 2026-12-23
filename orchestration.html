@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>orchestration</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><p><a href="README.html">Papers</a></p>
+<h1 id="structure-and-orchestration-what-changes-and-when">Structure and orchestration: what changes, and when</h1>
+<p>Separate interfaces/procedures, offline search and execution-time routing. The same agent cap permits different inference, search and training costs.</p>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Decision object</th>
+  <th>Feedback timing</th>
+  <th>Comparison conditions</th>
+  <th>Claim boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html">MetaGPT</a></td>
+  <td>Role procedures, artifact dependencies/subscriptions</td>
+  <td>Code revision after executable tests</td>
+  <td>GPT4/tools; seven software comparisons</td>
+  <td>Structured artifacts do not certify semantics;541s/31255 tokens.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2308.08155">AutoGen</a></td>
+  <td>Reply functions, tools/humans and next speaker</td>
+  <td>Each conversational response</td>
+  <td>Historical models/tools differ; source has evolved</td>
+  <td>Three-agent ALFWorld also adds knowledge and compute.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1320d2e2842169c6fc89dcbd80e94d0-Abstract-Conference.html">Puppeteer</a></td>
+  <td>Next agent/stopping during execution</td>
+  <td>Trajectory quality/cost REINFORCE</td>
+  <td>Separate Titan/Mimas and Mono/heterogeneous;70B policy initialization</td>
+  <td>Some Mimas tasks regress; cycles are correlational observations.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2502.02533">MASS</a></td>
+  <td>Local prompts, topology, global prompts</td>
+  <td>Offline validation search</td>
+  <td>Three evaluations/topology; ten candidates; up to ten agents</td>
+  <td>Prompt/topology ablations separate optimization from headcount.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.75/">Grammar Search</a></td>
+  <td>Typed grammar composition and forced coverage</td>
+  <td>Offline validation search</td>
+  <td>Thirty candidates/five repeats per validation item; AFlow twenty</td>
+  <td>Zero LM candidate-generation cost still requires$8.37 validation per valid candidate.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a></td>
+  <td>Task-conditioned sparse adjacency</td>
+  <td>Offline surrogate labels; fifty-step inference denoising</td>
+  <td>Fifty pre-executed questions/about 400k one-time tokens</td>
+  <td>Not execution-time evolution; restricted noncritical-node failure tests.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1735/">Gated-Memory Routing</a></td>
+  <td>Role/model, read/write gates and stopping</td>
+  <td>Relative utility over six trajectories/question</td>
+  <td>Five frozen backbones, depth at most six</td>
+  <td>Parameter-weighted token prices differ from deployment costs.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v267/zhang25bi.html">MaAS</a></td>
+  <td>Query-conditioned operator distributions/early exit</td>
+  <td>Monte Carlo feedback/textual gradients</td>
+  <td>MATH617subset; optimization$3.38/deployment$0.42</td>
+  <td>Distribution search differs from within-instance reorganization.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a></td>
+  <td>Joint node/edge score diffusion</td>
+  <td>Energy trained on300graph labels; successful graphs train denoising</td>
+  <td>4o-mini; fifty steps plus team execution</td>
+  <td>Low predicted energy does not certify global task optimality.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zhang26ji.html">RADAR</a></td>
+  <td>Effective-size-biased masking/recovery</td>
+  <td>Reconstruction and sampled real-task utility</td>
+  <td>Five-agent main results; varied three/four-node training graphs</td>
+  <td>Printed Equation10 denominator is incomplete; pinned code normalizes adjusted logits.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/yao26h.html">HieraMAS</a></td>
+  <td>Within-role model mixtures and whole-graph classification</td>
+  <td>LM selector first, then GCN graph scoring</td>
+  <td>200prebuilt DAGs/two proposers; routing uses larger model pools</td>
+  <td>Bounded graph selection; HumanEval++ does not beat every baseline.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/huang26by.html">MAS-Architect</a></td>
+  <td>Declarative schemas/guards/topology apart from implementation</td>
+  <td>Executed-teacher SFT, then SAPO</td>
+  <td>30B orchestration/4B execution;2533 counts input tokens</td>
+  <td>Model audits leave shortcuts possible; some backbones differ.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/wang26fk.html">AgentConductor</a></td>
+  <td>YAML layered DAGs revised after failure in the same instance</td>
+  <td>4500-example SFT and multi-turn GRPO</td>
+  <td>3B orchestrator/4o-mini execution; at most two rounds</td>
+  <td>APPS table advantage is7.5 points, not the prose14.6.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/hong26l.html">MASPOB</a></td>
+  <td>Joint prompts within a fixed DAG</td>
+  <td>GAT prediction, ellipsoidal exploration and coordinate search</td>
+  <td>Fifty validation executions/method; three tests</td>
+  <td>Fixed prompt domain/topology; complexity can hurt.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/ruan26e.html">AOrchestra</a></td>
+  <td>On-demand instruction/context/tool/model subagents</td>
+  <td>Delegation, with separate SFT/prompt-routing optimization</td>
+  <td>10x50 steps versus 500; Terminal70/SWE100subsets</td>
+  <td>DeepSeek SWE76 below mini-SWE84; steps do not equal total compute.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/hu26bg.html">EvoMAS</a></td>
+  <td>Joint evolution of roles/prompts/models/tools/graphs</td>
+  <td>Cross-query pool, model judging and experiences</td>
+  <td>About29Mtokens across meta-model/evaluation/execution</td>
+  <td>Separate fixed/dynamic pools; query and eight-worker ordering matter.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/ke26c.html">MAS-Orchestra</a></td>
+  <td>Whole agent/workflow orchestration</td>
+  <td>Final-correctness GRPO with frozen executors</td>
+  <td>Five-axis synthetic MASBENCH; reported Avg@8</td>
+  <td>Stronger executors reduce team gains; training and structure differ.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.13144">Competence-Aware</a></td>
+  <td>Capability fingerprints selecting roles/edges</td>
+  <td>Probe/repeat supervision and graph REINFORCE</td>
+  <td>240independent questions are not240calls;14backbones/ten repeats</td>
+  <td>Question matching leaves offline compute unmatched; AQuA trails CARD.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/shao26e.html">MonoScale</a></td>
+  <td>Routing memory after pool expansion</td>
+  <td>About fifty new tasks/four plans for familiarization</td>
+  <td>Three-to-ten workers; clean/faulty pools</td>
+  <td>Monotonicity assumes exact conservative lift/population objectives, not every finite sample.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/li26bf.html">OMAC</a></td>
+  <td>Five axes of role strength, membership, participation and edges</td>
+  <td>Candidate comparisons/axis-wise optimization</td>
+  <td>Default four/seven agents; three candidates/three rounds; GPT3.5</td>
+  <td>Separate training search from deployment; stronger nodes are not topology-only gains.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/kim26ba.html">MAS Component Attribution</a></td>
+  <td>Roles, planning, retrieval, memory and iteration</td>
+  <td>Engineering execution/leaderboard feedback</td>
+  <td>75historical/25new competitions;24h A100/three seeds</td>
+  <td>A fixed pipeline can cost more and score less; this does not invalidate every team.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.19677">GoAgent</a></td>
+  <td>Fixed within-group templates, group choice and inter-group edges</td>
+  <td>Offline graph execution and teacher-graph SFT</td>
+  <td>GPT4group pool/GPT4o execution;40/60training queries</td>
+  <td>The bottleneck constrains graph features, not malicious runtime messages; search costs remain.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/park26h.html">Multi²</a></td>
+  <td>Shared backbone with role-specific LoRA</td>
+  <td>High-level SFT; low-level offline Q/V then online replay</td>
+  <td>Qwen/Mistral/Llama; main pass@1</td>
+  <td>Llama ScienceWorld OOD regresses; Reflexion pass@6 has another budget.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/wu26an.html">MulFCoder</a></td>
+  <td>UI binding, subtree tasks and framework contracts</td>
+  <td>Lightweight gates trigger local patches</td>
+  <td>Matched screenshot backbone plus UIED/OCR/repair calls</td>
+  <td>CSR is actual building; CLIP covers successful cases; some modules are not LMs.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/fang26d.html">GAPG / Device–Cloud</a></td>
+  <td>Local completion or unknown/cloud escalation</td>
+  <td>Grouped RL jointly trains answering/help requests</td>
+  <td>Fixed cloud; main cap30%, excess returns local</td>
+  <td>Conditional local accuracy includes selection; shorter local output is not fewer system tokens.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/miao26b.html">SDR</a></td>
+  <td>Remote escalation after local generation</td>
+  <td>Hidden-state regression of remote quality gain</td>
+  <td>SQuAD normalized AUC0.9165; simulated latency</td>
+  <td>Local generation is already paid; AUC differs from accuracy; remote cost estimates output length.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.2214/">CARL</a></td>
+  <td>Full collaboration protocol versus SOLO</td>
+  <td>15%probes, DR-derived targets and predicted lower bound</td>
+  <td>Math utility0.61/CHR0.08; Code300/100denominators separate</td>
+  <td>After shrinkage the target is not DR; predicted rollout gain is not a CATE confidence bound.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zhou26bx.html">EngiAgent</a></td>
+  <td>Role-specific routing of semantic/modeling/execution failures</td>
+  <td>Error history and forced role switching</td>
+  <td>GPT4o feasibility64.15 versus fixed47.17</td>
+  <td>GPT4o time/tokens increase; execution, original-constraint feasibility and text quality differ.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.findings-acl.787/">DataSeer</a></td>
+  <td>A Manager maintains short-term execution observations and long-term plans/reflections, retrieves memories for the Planner and rewrites action prompts. The Planner revises subgoals; the Executor resets its history for each subgoal. The Manager synthesizes two discovery branches, and later branches may consume earlier findings.</td>
+  <td>Main tables use DeepSeek-V3-250324 at temperature 0. The appendix also lists GPT-4o configurations, while Aime retains its default model. Limits are ten planning rounds and ten execution steps per subgoal, two branches, top-five long-term retrieval and a .7 insight-acceptance threshold. Memory consolidation separately uses similarity .7. GPT-4o-2024-11-20 judges each output twice and the scores are averaged.</td>
+  <td>InsightBench Table 1 reports .5117/.6048 average insight/summary scores, against best comparator values .4311/.5417. InsightEval Table 2 reports .5537/.6901 versus .4937/.6257. Removing Manager–Planner–Executor collaboration lowers InsightBench summary score to .5011. On InsightEval Hard summaries, removing branching gives .6685 versus the full system's .6683.</td>
+  <td>The named Table 2 value .5537 differs from .5460 in the prose. Printed aggregates are retained because difficulty weights are unspecified. Information flow between branches requires caution with independent-sampling assumptions. Self-evaluation and LLM synthesis do not establish factual or causal validity. Extra branching and loops incur additional tokens and latency.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.findings-acl.1393/">CollabCoder</a></td>
+  <td>Planning, coding and debugging roles analyze the plan, code and their alignment. CDM aggregates diagnoses with fixed trust weights .4/.3/.3 to select a plan or code update. RT retains debugging strategies across iterations. Confidence and cross-analysis consistency scores are jointly produced by one LLM call.</td>
+  <td>Backbones are Seed-Coder-8B, Qwen2.5-Coder-32B and GPT-4o-mini. CollabCoder allows five iterations, MapCoder/CodeSIM use five plans by five debugging rounds, and ThinkCoder uses one by twenty. API-budget curves provide another control. Debugging uses public examples; final programs run on hidden tests. Zero-shot Pass@1 can include iterative debugging.</td>
+  <td>GPT-4o-mini averages 83.25 across four basic tests versus CodeSIM 81.52. LiveCodeBench/xCodeEval Pass@1 is 41.96%/47.16% versus 36.61%/42.45%. Contest tasks use 15155.93 input and 4491.37 output tokens per problem with 12.27 calls, versus 20907.82/13151.10 and 17.16 calls. Removing CDM lowers Qwen's average from 82.50 to 77.91; removing RT gives 80.74.</td>
+  <td>A common backbone leaves total budgets different; retain equal-API curves alongside each method's iteration settings. Example feedback has limited edge-case coverage, and the appendix includes persistent failures after an overly restrictive interpretation of the specification. LiveCodeBench slicing and dates follow the paper's version description. Separating sample and hidden tests does not remove all pretraining contamination.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="interfaces-budgets-and-evaluation-conditions">Interfaces, budgets and evaluation conditions</h2>
+<table>
+<thead>
+<tr>
+  <th>Study</th>
+  <th>Mechanism</th>
+  <th>Protocol</th>
+  <th>Results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.369/">Agent-as-Peer-Debriefer</a></td>
+  <td>A Hierarchical Coding Agent generates codes, sub-themes and themes with explanations and a single-pass reflection memo. Three independent Peer-Debriefing Agents use Theory, Data and Applied perspectives to Keep, Rename, Reassign, Merge or Split the structure. Each stage offers three alternative refinements. Experiments isolate each perspective; mixed-stage choices and multi-agent debate remain future work.</td>
+  <td>Backbones are GPT-5, DeepSeek-V3.2 and Qwen3.5-Plus; prompts contain no human-code few-shot examples. Controls are single-pass coding and perspective-free Self-Refine, with the latter evaluated only for GPT-5. Results average39 Scrum interviews or10 UCSB interviews. ScrumRQ1/RQ2 are two research questions over the same interview collection.</td>
+  <td>On ScrumRQ1, GPT-5 Match Rate is23.6% for baseline,32.3% for Self-Refine,44.4% for Theory and46.9% for Applied; Data Recall is88.2% versus70.6% baseline. At UCSB theme level, GPT-5 Match Rate moves from80.0% baseline to64.5% Theory,76.7% Applied and78.1% Data, while Data Recall increases from40.0% to60.0%.</td>
+  <td>Perspectives control trade-offs among coverage, reference alignment and code diversity. Show complete tables alongside best-perspective selections: some perspectives and abstraction levels regress. Agreement with human references measures alignment and does not exhaust valid interpretations. The Self-Refine ablation covers GPT-5 only; human selection, mixed-stage strategies, complete token/latency costs and sampling uncertainty require separate evaluation.</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

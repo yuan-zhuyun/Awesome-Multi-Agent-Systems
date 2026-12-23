@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>collaboration-evaluation</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><p><a href="README.html">Papers</a></p>
+<h1 id="collaboration-evaluation-evidence-experts-and-unfamiliar-partners">Collaboration evaluation: evidence, experts and unfamiliar partners</h1>
+<p>Compare information permissions, attainable reference ceilings and partner distributions. Individual accuracy, team votes and question-wise oracles answer different questions.</p>
+<table>
+<thead>
+<tr>
+  <th>Work</th>
+  <th>Mechanism</th>
+  <th>Experimental comparison</th>
+  <th>Reported results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/li26ej.html">HiddenBench</a></td>
+  <td>Pre/post-discussion and Full Profile comparisons isolate missing-information failures. Interventions separately vary first-round disclosure, secretary summaries, dissent proportions and team size.</td>
+  <td>HiddenBench has 65 scenarios, fifteen models and ten conversations per scenario. Fifty-seven generated scenarios are selected using GPT-4.1 pre-discussion Full Profile accuracy at least .8 and Hidden Profile at most .2. Interventions use three- or eighteen-question subsets.</td>
+  <td>On eighteen questions, GPT-4.1's baseline is .037, mechanical Reveal-All .926 and secretary summarization .241. A 25% dissent condition lowers Gemini Flash from .889 to .306.</td>
+  <td>Model-dependent scenario selection limits population generalization. Asking agents to share everything and mechanically injecting all facts are different interventions. Team-size experiments also change question subsets.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/pappu26a.html">Expertise Gap</a></td>
+  <td>Ranking tasks distribute or concentrate expert information. Machine-learning tasks use ALOC, the question-wise oracle that succeeds whenever any member is correct, and explicitly disclose expert identities.</td>
+  <td>Four agents discuss for four rounds. Ranking tasks use homogeneous and mixed teams. Each machine-learning benchmark uses one hundred questions, with task-dependent model combinations.</td>
+  <td>With expert identity disclosed, GPQA team accuracy is 83%, above the best fixed model's 78% but below ALOC 88.8%. SimpleQA gives 60 versus 52 and an ALOC of 62.3.</td>
+  <td>A gap to a question-wise oracle can coexist with gains over the best fixed member. Expert disclosure can worsen ranking tasks. One hundred questions per task and task-specific team composition limit generalization.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.06409">ZSC / CFD</a></td>
+  <td>Text-per-action and whole-policy-code scaffolds compare independently developed same/different-LLM strategies. Shared CFD conventions and evolved conventions address incompatible coordination choices.</td>
+  <td>Main code cross-play covers five models; text cross-model analysis mainly uses Cat&amp;Dog. Meta-training uses two games, Grok code agents and a GPT-5.4 meta-optimizer, followed by transfer tests.</td>
+  <td>Handwritten CFD reduces failures in six of nine Grok text environments and five of nine GPT-5.2 text environments. Some ad-hoc-convention tasks regress when safe fallbacks dominate.</td>
+  <td>Text/code scaffolds differ in budgets and evaluation coverage. Meta-learned conventions do not improve cross-seed play for other LLMs. An ICLR2026 MALGAI Workshop version also exists; the reported science uses the listed arXiv version.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/qian26c.html">CollabBench</a></td>
+  <td>Big Five-induced trajectories are clustered and consistency-filtered into partner profiles. GIGPO combines full-trajectory efficiency rewards with stepwise format, communication and LLM interaction rewards.</td>
+  <td>Full-parameter Qwen2.5-7B RL uses DeepSeek-V3.1 as simulated partner and partial scorer. CWAH has forty training and ten test scenarios; all five Cook layouts appear in training.</td>
+  <td>CWAH Agent2 steps fall from 90.03 to 63.65. Cook Agent2 score rises from 85.87 to 102.40, while standard deviation rises from 33.73 to 34.76.</td>
+  <td>LLM affect ratings are proxies. The human study is small; test profiles perturb training neighbors and Cook does not establish new-layout transfer. Reward exploitation remains an open issue.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.31590">AgentWorld</a></td>
+  <td>One hundred authored tasks plus one hundred augmentations use thirteen high-level tools. Turn-based black-box teammates share only explicit chat. CCE traces backward from successful actions to purported contributions.</td>
+  <td>Tasks span 25–55 turns, averaging 38, with four main models. High-level APIs encapsulate navigation/combat, defining an abstraction above real-time low-level robot control.</td>
+  <td>Gemini3Flash has primary-set SR 52 and CCE .320, with augmented SR 24. Claude's primary SR is 45; conditional on success its CCE .653 exceeds Gemini's .609.</td>
+  <td>Failure CCE is forced to zero, coupling its overall mean to success rate. LLM-labeled causal edges and permissive contribution labels limit causal interpretation. One human checks 84 judgments with kappa .64.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/tewolde26a.html">CoopEval</a></td>
+  <td>Repetition, reputation, third-party mediation and contracts change incentives. Cross-model matches feed replicator dynamics and deviation scoring.</td>
+  <td>Six model settings, four dilemmas and mechanisms use three repetitions per combination, exceeding fifty thousand decisions. Repetition probability is .8 with three-round history; prompts ask agents to maximize their own points.</td>
+  <td>Uniform-population mean payoff is .072 without a mechanism, .587 with repetition, .695 with mediation and .801 with contracts. Reputation reaches only .227.</td>
+  <td>Equilibrium existence leaves the LLM's actual choice empirical. Population composition and mechanism parameters shape payoffs. Reputation lacks comparable fitness/deviation-rating results. Rationale labels provide behavioral descriptions, not internal causal identification.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.04672">MASBench-PO</a></td>
+  <td>Reasoning distributes evidence; five-person scheduling maintains candidate states; four- to eight-agent exploration uses communication gates and structured messages, compared with random recipients.</td>
+  <td>Three hundred reasoning, two hundred scheduling and one hundred map tasks use five backbones. Framework comparisons use a stratified 30% subset. Games repeat five times per map configuration; Llama8B covers reasoning only.</td>
+  <td>GPT-5-nano Game Memory+Gate gives 58.98 with 3916 message tokens; adding Protocol gives 60.71 with 2105. Scheduling success is 2% with Memory alone and 42% with the protocol.</td>
+  <td>Message tokens exclude local reasoning, limiting full-cost efficiency claims. Mechanism configurations vary across tasks. This benchmark is distinct from the repository's ranking MAS-Bench and MAS-Orchestra's synthetic MASBENCH.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/okawa26a.html">Biased Consensus</a></td>
+  <td>Discrete answers, peer influence, task priors and bias become external fields and interactions. Fitted one-step dynamics examine sparse links, sampling noise and heterogeneous populations.</td>
+  <td>Eleven API models use twenty controlled repetitions. Heterogeneous temperatures are also tested on investment-advice and LLM-judging tasks; the latter retains one-step dialogue memory.</td>
+  <td>A three-member GPT-4.1/Llama405B/DeepSeek mixture reduces bias relative to homogeneous populations. Temperature heterogeneity reduces bias and improves performance in the tested practical tasks.</td>
+  <td>Finite-population behavior is a smooth crossover. Short memory and discrete answers simplify language dynamics. Lower agreement alone leaves correctness unresolved; the thermodynamic analogy is a model of the observed setting.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/pitre26a.html">Debate Diagnostics</a></td>
+  <td>Four process measures combine answer/stance changes with LLM-scored rationale quality, then undergo targeted pathological prompts, subjective-preference comparisons and objective-correctness checks.</td>
+  <td>GPT-4o, Qwen2.5-14B and Gemini1.5Pro debate for up to five rounds. MMLU-Pro uses one hundred questions; urban/political settings each have sixty dialogue pairs with three raters per pair.</td>
+  <td>Combined process scores agree with subjective preference at about .70–.75 and correlate with correctness at rho .52–.57. Correctness does not keep rising monotonically in the highest-score range.</td>
+  <td>LLM judges determine rationale quality. Trajectory convergence proxies influence without an intervention. Multiple-choice stability/welfare uses peer support; answer truth is a separate endpoint, so process scores need outcome checks.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.22245">Evidence Handoff</a></td>
+  <td>Seventy-three numerical-conflict pairs are inserted into documents. None/Optional/Required delegation is compared, separating Same-source fact pairs from Split pairs assembled from multiple contributors.</td>
+  <td>Eleven HarveyLAB tasks run twice per model/strategy, totaling 198 executions. Common dollar allowances include leads, workers and compaction, excluding judges. Actual spending is about .95–1.02 times the allowance.</td>
+  <td>Required delegation raises merged-source Pair Recall from 50.2 to 68.7%, but conflict identification falls 16.2 to 13.2%. Optional delegation reaches 24.2%. Of 301 complete fact pairs read, only 106 enter worker reports.</td>
+  <td>Required delegation also changes document partitioning and lead source access. Matched source groups are observational conditions. Conflicts cluster within eleven tasks, and human inspection questions three semantic-judge labels.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/seo26a.html">OG-MAR</a></td>
+  <td>An ontology has twelve broad/sixty-four fine categories and 150 reviewed relations. Five demographically similar WVS profiles receive ontology context, simulate answers separately and feed an adjudicator that sees persona outputs only.</td>
+  <td>Six independent regional surveys supply two thousand cluster-sampled instances. Four backbones use temperature zero; ValuesRAG shares retrieval settings.</td>
+  <td>Gemini2.5FlashLite mean is .6308 versus ValuesRAG .5731; GPT-4o-mini .6007 versus .5961. GSS/ISD/AFRO are not uniformly improved; K=10 regresses against K=5.</td>
+  <td>Survey prediction differs from normative cultural correctness. Evidence priority is a prompt, not an enforced ontology constraint. Node similarity and whole-triple embedding descriptions differ. A single-profile variant can outperform GPT-4o-mini and all-model GSS results, limiting agent-count attribution.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/sun26v.html">CyberJurors</a></td>
+  <td>Each juror extracts issues, selectively perceives evidence, conducts adversarial analysis and rules. Neighbor opinions and a global summary enter subsequent rounds; precedents match personas before majority voting.</td>
+  <td>Non-thinking Gemini2.5FlashLite uses seventeen jurors, up to three discussion rounds, consensus threshold .8 and at most thirty frames per video.</td>
+  <td>Main accuracy is .7292 versus AgentCourt .6673. One hundred random cases consume 62.33M versus 75.28M tokens, exceeding a single model. Validation ablation gives seventeen-juror .7252 versus single-agent IV-CoT .6734.</td>
+  <td>Agreement with platform majority leaves independent judicial fairness untested. Text rationales are not causal interventions. Adding precedents worsens validation RMSE 6.2106 to 6.3234. Main and validation tables have distinct samples; seventeen-juror and single-model budgets differ.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.2642/">AgentAuditor / ACPO</a></td>
+  <td>Step embeddings cluster trajectories into a shared-prefix tree, packaging short branch suffixes for auditing. Optional beams reduce premature pruning. ACPO applies DPO to correct/wrong branches; final selection may still fall back to majority vote.</td>
+  <td>Four MAS architectures and Llama3/Qwen2.5 backbones replace aggregation only, preserving generation. Training uses gold-labeled consensus traps.</td>
+  <td>Debate mean changes 56.31 to 59.92. MinC GSM/AMC scores are 65.35%/81.82%. Auditing uses 973 tokens versus Judge 1762.</td>
+  <td>MinC already contains a correct minority, making majority-vote zero by definition. MajC still drops from 100 to 97.28/91.67. The 973 tokens exclude generation, representation and training. Semantic clustering can merge distinct steps; LLM auditing leaves formal correctness unestablished.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="interfaces-budgets-and-evaluation-conditions">Interfaces, budgets and evaluation conditions</h2>
+<table>
+<thead>
+<tr>
+  <th>Study</th>
+  <th>Mechanism</th>
+  <th>Protocol</th>
+  <th>Results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.468/">ExtAgents</a></td>
+  <td>Seeking Agents read chunks of external knowledge and synchronize ranked messages. A Reasoning Agent accumulates1,2,4,8 and finally all messages. Defaults allow five synchronization steps, with KAR triggered only at the first step; QA stops on self-assessed answerability or iteration limits. Long-document messages use ratings, whereas HotpotQA uses retrieval priorities. Logical bandwidth denotes the accessible agent pool.</td>
+  <td>Models include GPT-4o-mini-2024-07-18, GPT-4o-2024-08-06, Llama3.1-8B and Llama3.2-3B, at temperatures0 for closed models and0.1 for open models. Results are medians of three runs. The main table permits each method to select its best input/chunk sizes. A separate heterogeneous-role comparison fixes512K input,32K chunks and four A100 GPUs without parallel execution.</td>
+  <td>GPT-4o-mini obtains HotpotQA F1 .534 at1024K versusDRAG .482 at128K; English/Chinese F1 is.382/.482. At matched512K input,8B in both roles yields.383/115.87 seconds,3B in both roles.328/36.06 seconds, and3B Seeking plus8B Reasoning.363/36.52 seconds. Of279 cases judged answerable in the ablation,149 are correct and130 incorrect.</td>
+  <td>Heterogeneous roles reduce latency relative to8B with an F1 trade-off. Separate per-method optimal settings from matched-input controls. The survey comparison removes AutoSurvey reflection/refinement; QA Helmet scores can move differently from F1. Self-assessment permits wrong answers:130/201 describes the share of all errors, not the error rate among accepted answers. Reintroduced long examples prevent extending the multi-hop filtering claim to the entire final ∞Bench+ set.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.369/">Agent-as-Peer-Debriefer</a></td>
+  <td>A Hierarchical Coding Agent generates codes, sub-themes and themes with explanations and a single-pass reflection memo. Three independent Peer-Debriefing Agents use Theory, Data and Applied perspectives to Keep, Rename, Reassign, Merge or Split the structure. Each stage offers three alternative refinements. Experiments isolate each perspective; mixed-stage choices and multi-agent debate remain future work.</td>
+  <td>Backbones are GPT-5, DeepSeek-V3.2 and Qwen3.5-Plus; prompts contain no human-code few-shot examples. Controls are single-pass coding and perspective-free Self-Refine, with the latter evaluated only for GPT-5. Results average39 Scrum interviews or10 UCSB interviews. ScrumRQ1/RQ2 are two research questions over the same interview collection.</td>
+  <td>On ScrumRQ1, GPT-5 Match Rate is23.6% for baseline,32.3% for Self-Refine,44.4% for Theory and46.9% for Applied; Data Recall is88.2% versus70.6% baseline. At UCSB theme level, GPT-5 Match Rate moves from80.0% baseline to64.5% Theory,76.7% Applied and78.1% Data, while Data Recall increases from40.0% to60.0%.</td>
+  <td>Perspectives control trade-offs among coverage, reference alignment and code diversity. Show complete tables alongside best-perspective selections: some perspectives and abstraction levels regress. Agreement with human references measures alignment and does not exhaust valid interpretations. The Self-Refine ablation covers GPT-5 only; human selection, mixed-stage strategies, complete token/latency costs and sampling uncertainty require separate evaluation.</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

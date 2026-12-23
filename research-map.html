@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>research-map</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><p><a href="README.html">Papers</a></p>
+<h1 id="research-map">Research map</h1>
+<p>Organize work by coordination mechanisms and acceptance targets. Compare the contribution of organization alongside model capability, information and total resources.</p>
+<table>
+<thead>
+<tr>
+  <th>Research axis</th>
+  <th>Question</th>
+  <th>Representative approaches</th>
+  <th>Comparison controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Structure/orchestration</td>
+  <td>Static SOP/conversation interfaces, offline prompt/grammar/graph search and execution routing</td>
+  <td>MetaGPT, AutoGen, Puppeteer, MASS, Grammar, GTD</td>
+  <td>Fix module competence and count optimization costs.</td>
+</tr>
+<tr>
+  <td>Messages/error propagation</td>
+  <td>Directed messages, intent and edge clarification</td>
+  <td>BusMA, AgentAsk</td>
+  <td>Specify sender permissions and repair before downstream propagation.</td>
+</tr>
+<tr>
+  <td>Latent communication</td>
+  <td>Trained hidden adapters and training-free same-backbone KV</td>
+  <td>Interlat, LatentMAS</td>
+  <td>Separate compatibility, weight access, capacity and task correctness.</td>
+</tr>
+<tr>
+  <td>Asynchrony</td>
+  <td>Step-level downstream pipelines</td>
+  <td>StreamMA</td>
+  <td>Define message time, complete time and estimated-serial denominators.</td>
+</tr>
+<tr>
+  <td>Shared memory/state</td>
+  <td>Cross-role experience pools and selective trajectory memory</td>
+  <td>INMS, GMR</td>
+  <td>Isolate sharing from additional retrieved context.</td>
+</tr>
+<tr>
+  <td>Collaboration training</td>
+  <td>Data synthesis, validation-gain selection and DPO</td>
+  <td>DITS</td>
+  <td>High-reward training data need not produce the most useful update.</td>
+</tr>
+<tr>
+  <td>Verification/resilience</td>
+  <td>Cross-reflection, timeouts and role failover</td>
+  <td>MA-Mesh</td>
+  <td>Separate task-layer and control-layer failures.</td>
+</tr>
+<tr>
+  <td>Consensus/group behavior</td>
+  <td>Society simulation, persuasion and global agreement</td>
+  <td>Generative Agents, Seed Alignment, Local/Global</td>
+  <td>Believability, cooperation, agreement and truth have different endpoints.</td>
+</tr>
+<tr>
+  <td>Evaluation boundaries</td>
+  <td>Privacy, distributed sorting and strong single-agent controls</td>
+  <td>PAC-Bench, MAS-Bench</td>
+  <td>Match models, tokens/tools/information and training budgets.</td>
+</tr>
+<tr>
+  <td>Model pools/graphs</td>
+  <td>Query-conditioned role mixtures, inter-role graphs and declarative implementations</td>
+  <td>HieraMAS, MAS-Architect, AgentConductor</td>
+  <td>Separate orchestrators/executors and candidate/search feedback costs.</td>
+</tr>
+<tr>
+  <td>Shared substrates/isolation</td>
+  <td>Memory evidence, reference ranking and concurrent versions</td>
+  <td>EvoCF, ScaleMAS, Concurrency Position</td>
+  <td>Memory correctness, retrieval relevance and transactional consistency are distinct.</td>
+</tr>
+<tr>
+  <td>Collaborative post-training</td>
+  <td>Centralized TD critics, fresh-rollout trust regions and shared-role rewards</td>
+  <td>CoLLM, TeamTR, DECOR</td>
+  <td>State global training access, extra judges and total team budgets.</td>
+</tr>
+<tr>
+  <td>Homogeneous teams/public information</td>
+  <td>Same-model roles can take different task-conditioned actions</td>
+  <td>Theory of Scene, Zero-cost Cooperation</td>
+  <td>No messages leaves public priors available; competence does not ensure sharing.</td>
+</tr>
+<tr>
+  <td>Architecture security/games</td>
+  <td>Split responsibility, anomalous propagation, reciprocity and nonexcludable benefits</td>
+  <td>Architecture &amp; Security, BPD, Communication Games</td>
+  <td>Measure ordinary success, refusals, collective gain and individual incentives.</td>
+</tr>
+<tr>
+  <td>Collaboration evidence</td>
+  <td>Disclosure, expert retention and unfamiliar-partner compatibility</td>
+  <td>HiddenBench, Expertise Gap, ZSC/CFD</td>
+  <td>Separate individual averages, majority teams, best fixed members and question-wise oracles.</td>
+</tr>
+<tr>
+  <td>Scientific collaboration</td>
+  <td>Retrieval, ideas, abstracts and scored scientific QA</td>
+  <td>VirSci, FIG-MAC, COS</td>
+  <td>Track corpora, feedback, executed work and novelty proxies.</td>
+</tr>
+<tr>
+  <td>Mechanism diagnosis</td>
+  <td>Message existence, perturbation and actual semantic use</td>
+  <td>LatentCommBench, Interlat, LatentMAS</td>
+  <td>Use single-agent/text controls and other-question messages with sampling-noise references.</td>
+</tr>
+<tr>
+  <td>Evidence retention/arbitration</td>
+  <td>Retrieval, summary handoff, provenance merge and abstention</td>
+  <td>Evidence Handoff, CRT, AIM</td>
+  <td>Separate coverage, visibility, selective/strict accuracy and concurrent consistency.</td>
+</tr>
+<tr>
+  <td>Engineering components</td>
+  <td>Iteration, roles, plans, logs and retrieval</td>
+  <td>Component Attribution, OMAC</td>
+  <td>Isolate modules and distinguish search/training/deployment costs.</td>
+</tr>
+<tr>
+  <td>Serving</td>
+  <td>DAG merging, long-job scheduling and predictive caching</td>
+  <td>HeraSys, ScaleSim, MOSAIC</td>
+  <td>Include inference, tools, prefetch and failed actions in end-to-end time.</td>
+</tr>
+<tr>
+  <td>Credit</td>
+  <td>Prompt rules, round aggregation, counterfactuals and model updates</td>
+  <td>TRUCE, Temporal–Structural Credit, CCPO, PrivAct</td>
+  <td>Proxy attribution, independent counterfactuals and downstream means have different meanings.</td>
+</tr>
+<tr>
+  <td>Memory governance</td>
+  <td>Raw evidence, conflicts, semantic retraction and access</td>
+  <td>E-mem, StateFuse, AMU, GateMem</td>
+  <td>Validate retention, visible consistency, authorization and truth separately.</td>
+</tr>
+<tr>
+  <td>Diversity/selection</td>
+  <td>Homogeneity, representations, replicas and visual evidence</td>
+  <td>Representation–Interaction, TIPEX, Debate with Images</td>
+  <td>Novelty can trade off with cooperation; include screening costs/error transmission.</td>
+</tr>
+<tr>
+  <td>Training/deployment cooperation</td>
+  <td>Teacher trajectories, training refiners and deployed roles</td>
+  <td>Search-R2, MAS-TTS, Retro-Expert</td>
+  <td>Control teacher, finetuning and inference organization separately.</td>
+</tr>
+<tr>
+  <td>Acceptance/explanation</td>
+  <td>Simulators, Lean, Z3, numerical constraints and social labels</td>
+  <td>Debate2Create, BFS, MAC-Reasoner, EngiAgent, CyberJurors</td>
+  <td>Acceptance holds inside the formalized/modelled setting; test language fidelity and real-world validity separately.</td>
+</tr>
+<tr>
+  <td>Abstention/human boundaries</td>
+  <td>Independent action without benefit and preservation of correct judgments</td>
+  <td>CARL, Online Collaboration Calibration</td>
+  <td>Mean utility, random execution risk and cumulative rule errors differ; label autonomous and human–assistant settings.</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

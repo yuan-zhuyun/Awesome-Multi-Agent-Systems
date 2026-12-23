@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>communication</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><p><a href="README.html">Papers</a></p>
+<h1 id="communication-payload-timing-and-receiver-access">Communication: payload, timing and receiver access</h1>
+<p>Text, structured messages, hidden states and KV caches need task-level comparisons alongside adaptation, access, compatibility and full time.</p>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Payload/routing</th>
+  <th>Training/access</th>
+  <th>Measurements/cost</th>
+  <th>Applicability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Directed discuss/question/guide/clarify messages; bus registry/FIFO</td>
+  <td>Black-box LMs/tools; shared messages/private reasoning</td>
+  <td>Serial main activation; GAIA48.5versus44.2</td>
+  <td>Traceable messages still permit growing chair history.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.1294/">AgentAsk</a></td>
+  <td>Whether/whom/what to ask at handoff edges</td>
+  <td>Additional4B clarifier trained with SFT/E-GRPO</td>
+  <td>Fixed orchestration; GSM8K latency100to108</td>
+  <td>Training and clarification calls cost resources.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.1248/">Interlat</a></td>
+  <td>Final hidden states through attention/projection; trained short sender</td>
+  <td>Receiver/adapter training and white-box access; trained heterogeneity</td>
+  <td>Eight latents/0.20s message generation; unseen60.45 versus full65.42</td>
+  <td>Cross-model adaptation is required; not arbitrary black-box messaging.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a></td>
+  <td>Compatible hidden reasoning/layerwise KV memory</td>
+  <td>No extra training; hidden/KV/embedding access</td>
+  <td>Qwen14B HumanEval+86.5versus81.1; some ARC regressions</td>
+  <td>Same-model/input cache equivalence does not establish semantic truth.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a></td>
+  <td>END_STEP arrivals invoke downstream DAG computation</td>
+  <td>Streaming APIs; optional prefix caching</td>
+  <td>FanOutQA29.1versus34.1s,1.17-fold</td>
+  <td>Serial may win with late corrections; step theory differs from final scores.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/guan26i.html">MOC</a></td>
+  <td>Deduplicated K-hop originals merged by semantics/topology</td>
+  <td>Black-box executors plus9B merger/five candidates per pair</td>
+  <td>About80s merging for a seven-agent item; some counts exclude merging</td>
+  <td>Original evidence helps, but target-model input savings omit added work.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Separate perceptual/reasoning pools; entropy triggers eight latents</td>
+  <td>Frozen VLM with three-stage compressor/gate training</td>
+  <td>Qwen thinking72.5to76.5;6154to3473output tokens</td>
+  <td>White-box memory training has costs; some model/dataset pairs regress.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a></td>
+  <td>Dense seq2seq edges bypass intermediate vocabulary layers</td>
+  <td>Trainable edges/shared nodes; final-output supervision</td>
+  <td>Fourteen node forwards/about 0.6B new edges; smaller adaptation structures</td>
+  <td>Model-module composition differs from black-box heterogeneous agent messaging.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/geng26a.html">RelayCaching</a></td>
+  <td>Same-model KV reuse and layer/token recomputation</td>
+  <td>Weights/cache access and offline profiling</td>
+  <td>Controlled0.6B TTFT4.71-fold; main MMLU loses4.24 points</td>
+  <td>Cache compatibility conditions the result; no whole-system4.71-fold claim.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/jin26c.html">Agent Primitives</a></td>
+  <td>Latent review/voting/planning compositions</td>
+  <td>Compatible KV plus GPT5.2 organizer</td>
+  <td>Variable composition size; online tokens include organizer</td>
+  <td>Approximate input/output alignment does not generalize directly to black-box heterogeneity.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/pei26a.html">CLSR / LSF</a></td>
+  <td>Routable LSF symbolic cards/intermediate reasoning</td>
+  <td>Offline multiworker protocol evolution; online LM routing</td>
+  <td>GPQA49.1to47.7 and1085to228 tokens</td>
+  <td>Protocol inputs/offline search add costs; compression is not semantically lossless.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.25851">ACTS</a></td>
+  <td>Communication mode and role-directed partners</td>
+  <td>Frozen LMs; trained GNN/GRU/value mixer</td>
+  <td>Three roles, matched round cap, three seeds</td>
+  <td>Fixed-context Q monotonicity is not global environment optimality; empirical IG is diagnostic.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/du26l.html">ProtocolBench</a></td>
+  <td>Native A2A/ACP/ANP/Agora SDKs and bridges</td>
+  <td>Matched models/workflows; native retry semantics retained</td>
+  <td>ACP/A2A streaming latencies similar; lower route mean can have greater variance</td>
+  <td>Deployment probes limit safety conclusions; field translation does not transfer end-to-end guarantees.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.04672">MASBench-PO</a></td>
+  <td>Typed messages, gated recipients and state memory</td>
+  <td>Task-specific allowed mechanisms</td>
+  <td>Game58.98to60.71; message tokens3916to2105</td>
+  <td>Message cost excludes local reasoning; information permissions must match.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2612.03355">LatentCommBench</a></td>
+  <td>Compatible KV, trained heterogeneous bridges and text controls</td>
+  <td>1.7B/4B,two A100s,batch32; some methods require training</td>
+  <td>Text81.27 versus Dense69.45; payload differs about 12700-fold</td>
+  <td>GPU-seconds/sample differ from request wall time; Interlat is outside the seven-method comparison.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/xiong26p.html">FusionRoute</a></td>
+  <td>Token-wise experts plus router logits</td>
+  <td>Aligned accessible vocabularies/logits; SFT/CDPO</td>
+  <td>Llama mean 0.566 versus similarly trained single0.536</td>
+  <td>Domain regressions persist; training/decoding cost exceeds one output stream.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/wang26jo.html">BACO</a></td>
+  <td>Word-boundary base/aligned switching</td>
+  <td>Standard entropy/max-probability/token-class heuristics</td>
+  <td>Coverage0.403; overall dominance32.7%below aligned39.0%</td>
+  <td>Two-model forwards and vocabulary handling cost resources; quality proxies differ from role communication.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.979/">MACRO-LLM</a></td>
+  <td>Neighborhood proposals and group means/variances</td>
+  <td>No LM weight update; feedback revises semantic strategies</td>
+  <td>Following-distance stability improves; braking velocity error can worsen</td>
+  <td>Model consequences are not environment validation; first-order cancellation/ideal ranking condition theory.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/ramesh26a.html">Hanabi Cooperation</a></td>
+  <td>Each seat in two- to five-player Hanabi is an independent LLM instance cooperating through legal clues and actions. Watson supplies basic state, Sherlock adds engine deductions and probabilistic reasoning prompts, and Mycroft asks each player to maintain its own deductions across turns. Action-rated data then supports 4B SFT or GRPO, with a mixed-backbone cross-play test.</td>
+  <td>Seventeen evaluation LLMs usually play ten fixed seeds per player count. Reasoning effort is High where applicable; Gemini reasoning budgets are 20K tokens. Post-trained Qwen3-4B models use disjoint seeds 4/6/8/10/12, five games per player count. RL uses eight A100s, sixteen rollouts, batch 512 and rank-32 LoRA, continuing Mycroft training from a Sherlock checkpoint. The SFT branch is separate.</td>
+  <td>Qwen3-4B improves from 4.8 to 12.3 in Sherlock and from 1.7 to 8.3 in Mycroft. Group Guessing win rates change 61.0 to 73.0 and 60.5 to 71.5 in two repetitions. EventQA's 800K retrieval setting changes 37.2 to 43.6. Mycroft output grows from 5435 to 6801 tokens per turn across two to five players, versus Sherlock's 4707 to 5022.</td>
+  <td>Cross-play tests one Grok-3-mini among o4-mini teammates, limiting claims to that pairing. Engine-provided state and autonomous tracking supply different information. Disjoint seeds reduce trajectory reuse while retaining the same rules. Comparing 160 source games with MAPPO interaction counts also changes pretrained and teacher priors, so it does not establish a total-data-efficiency ratio.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="interfaces-budgets-and-evaluation-conditions">Interfaces, budgets and evaluation conditions</h2>
+<table>
+<thead>
+<tr>
+  <th>Study</th>
+  <th>Mechanism</th>
+  <th>Protocol</th>
+  <th>Results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.468/">ExtAgents</a></td>
+  <td>Seeking Agents read chunks of external knowledge and synchronize ranked messages. A Reasoning Agent accumulates1,2,4,8 and finally all messages. Defaults allow five synchronization steps, with KAR triggered only at the first step; QA stops on self-assessed answerability or iteration limits. Long-document messages use ratings, whereas HotpotQA uses retrieval priorities. Logical bandwidth denotes the accessible agent pool.</td>
+  <td>Models include GPT-4o-mini-2024-07-18, GPT-4o-2024-08-06, Llama3.1-8B and Llama3.2-3B, at temperatures0 for closed models and0.1 for open models. Results are medians of three runs. The main table permits each method to select its best input/chunk sizes. A separate heterogeneous-role comparison fixes512K input,32K chunks and four A100 GPUs without parallel execution.</td>
+  <td>GPT-4o-mini obtains HotpotQA F1 .534 at1024K versusDRAG .482 at128K; English/Chinese F1 is.382/.482. At matched512K input,8B in both roles yields.383/115.87 seconds,3B in both roles.328/36.06 seconds, and3B Seeking plus8B Reasoning.363/36.52 seconds. Of279 cases judged answerable in the ablation,149 are correct and130 incorrect.</td>
+  <td>Heterogeneous roles reduce latency relative to8B with an F1 trade-off. Separate per-method optimal settings from matched-input controls. The survey comparison removes AutoSurvey reflection/refinement; QA Helmet scores can move differently from F1. Self-assessment permits wrong answers:130/201 describes the share of all errors, not the error rate among accepted answers. Reintroduced long examples prevent extending the multi-hop filtering claim to the entire final ∞Bench+ set.</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

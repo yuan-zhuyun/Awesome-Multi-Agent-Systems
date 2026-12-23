@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>training</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><p><a href="README.html">Papers</a></p>
+<h1 id="collaboration-training-updates-credit-and-trajectories">Collaboration training: updates, credit and trajectories</h1>
+<p>Separate training a team from adding inference roles. Shared parameters, independent actors and centralized critics have different costs, access permissions and theoretical assumptions.</p>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Updated object</th>
+  <th>Credit signal</th>
+  <th>Trajectory/budget</th>
+  <th>Claim boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.296/">DITS</a></td>
+  <td>Generator/agent LoRA</td>
+  <td>One-step validation influence selects preference data</td>
+  <td>Static/dynamic workflows separate; twenty validation questions</td>
+  <td>Local influence is heuristic, not an LM global-optimality guarantee.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/liu26k.html">CoLLM-CC / DC</a></td>
+  <td>Independent actors and centralized/decentralized critics</td>
+  <td>Complete-reply probability and TD team returns</td>
+  <td>Critic training accesses global state; execution retains private histories</td>
+  <td>Unbiasedness requires critic convergence; decentralized coding results regress.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a></td>
+  <td>Sequential independent-member updates</td>
+  <td>Group-normalized advantage/token-KL trust regions</td>
+  <td>Resample intermediate teams after updates; about 11%extra training tokens</td>
+  <td>Single-active-agent theorem; proxy estimation errors enter certificates.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/chen26gp.html">DECOR</a></td>
+  <td>Three roles sharing one8B model</td>
+  <td>Format, team F1/judge and local judge rewards</td>
+  <td>Role-normalized groups,G8,top-five/four searches</td>
+  <td>Shared training/evaluation judge couples preferences; roles are not three parameter copies.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a></td>
+  <td>Shared nodes and trainable seq2seq edges</td>
+  <td>Final-output supervision/end-to-end gradients</td>
+  <td>Edges first, then joint training; fourteen1/4/4/4/1forwards</td>
+  <td>Parameter sharing differs from compute sharing;16-sample SC is not FLOPs-matched.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>External memory compressor/gate</td>
+  <td>Three-stage memory synthesis, routing and joint RL</td>
+  <td>GQA training; visual, multimage and video tests</td>
+  <td>Frozen VLM still entails memory training.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/wang26ew.html">MASPO</a></td>
+  <td>Role prompts and interaction context</td>
+  <td>Local/downstream/final preferences</td>
+  <td>Interleaved topology/beam refresh/mismatch replay; fifty questions; Gemini optimization/evaluation and Qwen8B execution</td>
+  <td>Weight-free optimization still incurs offline search; scores proxy preferences.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/qiao26a.html">UMAD</a></td>
+  <td>Two debater response policies</td>
+  <td>Verifiable returns, partner gain and NLL advantage weights</td>
+  <td>7500MATH; two training/five test rounds; five evaluation seeds</td>
+  <td>Conditional information theory differs from NLL/gain proxies; strong models need not benefit.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/he26u.html">Strat-Reasoner</a></td>
+  <td>Opponent prediction/strategic reasoning</td>
+  <td>Returns and self-reported CoT similarity</td>
+  <td>Qwen3-4B; MiniHanabi80.19 versus MARSHAL77.14</td>
+  <td>Candidates face the same main-trajectory opponent action, not counterfactual future values.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/ran26a.html">MCCE</a></td>
+  <td>Frozen API and trainable local molecular search</td>
+  <td>Similarity-window score preferences/DPO</td>
+  <td>Five repeats; GPT4o/Qwen7B;50/32calls</td>
+  <td>Higher top-one with lower hypervolume; predicted drug metrics differ from wet experiments.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/li26jc.html">StitchCUDA</a></td>
+  <td>Generation and feedback-repair skills</td>
+  <td>400 examples; rule/rubric GRPO plus deployment tool loop</td>
+  <td>32BCoder/GPT5.2 planning-checking; four H200s/about 20h</td>
+  <td>Best of15and ten level3 items; program speedup omits generation/training.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zhou26i.html">LLawCo</a></td>
+  <td>Readable rules and embodied behavior</td>
+  <td>Failure rules/success-action explanations for SFT</td>
+  <td>PARTNR-Dialog/TDW-MAT, four backbones</td>
+  <td>Small models can trail noncommunicating/heuristic baselines; rules lack formal guarantees.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/mishra26a.html">CORE</a></td>
+  <td>Same-question recovery/complementary correctness</td>
+  <td>Correct partner hints, dropout, exploration/rescue rewards</td>
+  <td>Up to 1000training examples/dataset; no test hints</td>
+  <td>Oracle teams have more candidates and need nonoracle selection; training microsamples add cost.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/he26o.html">Search-R2</a></td>
+  <td>Shared Actor/MetaRefiner parameters</td>
+  <td>Early-cut regeneration and correctness-gated information density</td>
+  <td>Qwen7B mean 40.4versus35.0; Actor-only deployment</td>
+  <td>Refinement/judging costs are training costs; cut points are model proxies, not proven causal roots.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/li26gs.html">Retro-Expert</a></td>
+  <td>Chemical candidate experts and7B answer selection/generation</td>
+  <td>Structure/reaction rewards and KGPO correction</td>
+  <td>Graph2Edits top-one67.2to75.7/top-ten93.8to94.1</td>
+  <td>All-wrong-candidate denominator, four-choice OOD and two wet-lab cases remain separate.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.427/">MAS-TTS / M500</a></td>
+  <td>Role-trajectory SFT and CEO budget adjustment</td>
+  <td>500teacher-cooperation questions filtered by agreement/correctness</td>
+  <td>Qwen team mean 82.5; CEO83.7</td>
+  <td>Teacher synthesis, fine-tuning and deployment organization differ; CommonGen measures concept coverage.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.878/">MASCOT</a></td>
+  <td>Persona-reward training first aligns the speakers. The speakers and simulated user are then frozen while a director learns the next speaker and interaction strategy. Its trajectory-level reward combines socio-collaborative quality with speaker diversity, separating role consistency from global turn control.</td>
+  <td>The main director, speakers and frozen user use Qwen3-8B. ED uses three roles and QMSum four, with the same role configurations across comparisons. Policy LoRA uses rank 16, alpha 32, dropout .1, batch 16 and one epoch per phase on an A100 80GB. Preference construction uses eight candidates per context and GPT-4o ratings. Speaker format reward requires more than 448 reasoning tokens and fewer than 64 answer tokens.</td>
+  <td>On ED-positive, persona consistency is 80.0 versus MultiAgentESC's 65.9. Removing persona alignment lowers overall consistency from 76.6 to 72.3. Human preference is 138/200 (69%) and 137/200 (68.5%); the second study gives 151/200 (75.5%). NLI contradiction is .133 versus .008 for Few-Shot CoT, exposing a diversity–consistency trade-off.</td>
+  <td>Comparisons retain simulated users, English short dialogues, teacher/judge choices and extra reasoning costs. Judgments cluster by conversation and rater; 200 judgments are not 200 independent conversations. The second helpfulness stream gives 4.28 versus 4.36 for the comparator. Preserve these regressions and contradiction rates when assessing use in longer interactions or clinical settings.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/yang26dh.html">MARS-SQL</a></td>
+  <td>Three 7B roles prune schemas, interactively generate SQL and validate trajectories. GRPO trains table/column grounding and a Think–Act–Observe generator using execution rewards. An SFT verifier ranks trajectories by the probability of generating Yes. The default uses eight generation trajectories and eight verification samples per trajectory.</td>
+  <td>Three specialized Qwen2.5-Coder-7B-Instruct models total about 21B parameters. Training on four H800s is reported as about thirteen hours. Main end-to-end inference profiling uses an A6000 and 32 CPUs. Generation rewards are 1 for correct execution, 0 for valid but incorrect SQL and -1 for invalid SQL. Training prose uses batch 64 while Table 4 lists 128; implementation reuse requires a fixed configuration.</td>
+  <td>BIRD-dev/Spider-test/Spider-DK EX is 77.84%/89.75%/78.13%. BIRD-dev self-consistency gives 72.93%. The 8×8 setting takes about 22.1 seconds; 4×4 gives 11.5 seconds/74.90%, and 1×1 gives 3.1 seconds/68.71%. At about 22 seconds, Qwen-SFT with sixteen samples gives 64.2% and GPT-5 with four calls 69.3%.</td>
+  <td>Include the full parameter count and the cost of three resident models. Sequential single-active-model peak memory is a separate measure. Training counts, batch settings and latency tables contain reporting differences, limiting exact efficiency comparisons. Pipelined throughput in Table 17 and the projected fifteen million SFT examples are estimates.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="interfaces-budgets-and-evaluation-conditions">Interfaces, budgets and evaluation conditions</h2>
+<table>
+<thead>
+<tr>
+  <th>Study</th>
+  <th>Mechanism</th>
+  <th>Protocol</th>
+  <th>Results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1785/">DCA</a></td>
+  <td>Before concurrent Workers act, a Context Allocator edits a shared board through WRITE, UPDATE, DELETE and SCOPE. Slots store content and role visibility; least-recently-edited eviction maintains slot capacity, and a deterministic interface appends Worker actions and environment feedback. The main MAGRPO setting jointly trains Allocator and Workers; frozen Workers form a separate ablation.</td>
+  <td>CoopHumanEval and MultiWebGen use two Workers; CRM assigns four Workers to BANT criteria. Each of three fixed rounds edits the board before parallel execution. LoRA uses rank32, alpha32 and zero dropout, with five independent runs. CoopHumanEval tests the first16 problems and trains on the remainder; MultiWebGen uses80/20/20 tasks; CRM uses ordered70/10/20 lead splits.</td>
+  <td>CoopHumanEval reaches80.0±2.8 versus73.8±2.8 for CoLLM-CC; MultiWebGen reaches51.7±0.5 versus35.5±0.6 for MAGRPO. Frozen Workers yield67.5/40.7. Random SCOPE reduces Web passing to23.5; broadcast yields40.0. Three-round CRM takes11.80 seconds/24 generations serially,5.05 seconds/24 concurrently and8.50 seconds/27 with DCA.</td>
+  <td>Context editing improves interface consistency while adding Allocator calls; compare latency against both serial and concurrent schedules. Stronger role-decomposed single-agent GPT-5.5 achieves49.0 on CRM, matching4B DCA;8B DCA achieves54.0. Existing frameworks are adapted to a fixed concurrent interface. Evidence covers2/4 Workers and transfer within the same task distribution. Visibility controls have no formal privacy guarantee.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.1399/">MHGPO</a></td>
+  <td>Rewriter, Reranker and Answerer share one LLM backbone. Terminal answer F1 is averaged backward through dependencies, then combined with role-format penalties. MHGPO computes relative advantages across grouped rollouts with different local inputs and removes the critic. IS retains homogeneous groups, FoF branches at the first role, RR randomizes the fork role, and FoF(os) adds terminal sampling.</td>
+  <td>Llama3.1-8B-Instruct receives one epoch of RL on90,447 HotpotQA questions, without task-specific SFT warm-up: batch512,176 steps, default group4 and RR probabilities(.7,.1,.2). Retrieval fixes Wikipedia and Contriever; hardware is eight80GB H100 GPUs. A fixed500-question validation subset is evaluated every five steps. Role-training and reward ablations report three random seeds.</td>
+  <td>HotpotQA F1 is50.858 for FoF(os),46.400 for MAPPO and21.452 for the untrained MAS; FoF(os) reaches40.368/22.677 on2Wiki/MuSiQue. RR yields49.724/39.388/21.144. Removing format penalties lowers RR F1 from49.72 to45.14 and raises invalid selections from0.01% to2.80%. Training only the FoF Answerer yields29.027 versus49.534 for joint training.</td>
+  <td>Global rewards and homogeneous/heterogeneous grouping jointly change optimization; role ablations should retain interface-format controls. FoF(os) uses additional terminal rollouts, so compare performance and training cost separately. Equivalence to single-context GRPO assumes parameter sharing, deterministic prompt construction and strong context sufficiency; it is an idealized anchor when local prompts compress history. Rising within-group similarity accompanies validation gains but does not rule out entropy collapse or establish larger-team generalization.</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

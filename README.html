@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Awesome LLM Multi-Agent Systems</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><h1 id="awesome-llm-multi-agent-systems">Awesome LLM Multi-Agent Systems</h1>
+<p>Research on role orchestration, communication, shared state, collaboration training, verification and domain teams. Comparisons retain optimized objects, information access, full costs, final acceptance and failure conditions.</p>
+<p><a href="orchestration.html">Orchestration</a> · <a href="communication.html">Communication</a> · <a href="memory-state.html">Shared state</a> · <a href="training.html">Training</a> · <a href="paper-notes.html">Methods and protocols</a> · <a href="benchmarks.html">Data and metrics</a> · <a href="scope.html">Scope</a> · <a href="data/papers.json">JSON</a> · <a href="data/papers.csv">CSV</a></p>
+<figure class="paper-figure paper-hero"><p class="figure-image"><a href="assets/figures/gtd-fig-02.png"><img alt="Generate communication topologies from tasks, roles and tools" decoding="async" height="1096" loading="eager" src="assets/figures/gtd-fig-02.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Generate communication topologies from tasks, roles and tools.</strong> GTD connects task materials, topology-execution data, proxy scoring and conditional diffusion in four stages. Training links structures to utility and cost; inference generates task-conditioned communication graphs.</p>
+<p class="figure-credit">Figure 2 · Eric Hanchen Jiang et al. · <a href="https://aclanthology.org/2026.acl-long.1764/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+<p><strong>Research resources:</strong> <a href="#data-and-metrics">Data and metrics</a> · <a href="#code-and-data">Author code and implementations</a> · <a href="docs/figure-credits.md">Figure credits</a></p>
+<h2 id="news">News</h2>
+<ul>
+<li><p><strong>2026-12-11</strong>: Added the named data, slice and protocol access/terms register, together with Hanabi registryv0.1.0 source and distinct single-turn/full-game reward conventions.</p>
+</li>
+<li><p><strong>2026-12-10</strong>: Added interview-release versions, CC BY/CC0 terms and Hanabi turn/game counts; distinguished MMLU-Pro dataset-card, code and experimental-artifact terms, and clarified context, role-reward and evaluation comparisons.</p>
+</li>
+<li><p><strong>2026-12-10</strong>: Added role-visible context boards, heterogeneous knowledge synchronization, cross-role group-relative training, perspective-based qualitative refinement and delegation-safety evaluation; expanded matched-input latency, shared-interview counts and simulated-action denominators.</p>
+</li>
+<li><p><strong>2026-12-10</strong>: Added staged persona/director training, role-governed memory probes, plan/code repair, Hanabi cross-play and interactive SQL budget curves; expanded protocol comparisons and dataset definitions.</p>
+</li>
+<li><p><strong>2026-12-09</strong>: Added role/protocol analyses and comparisons of orchestration, communication, shared state and training, with explicit joint-pass denominators, cache compatibility, trajectory freshness and training/deployment budgets.</p>
+</li>
+<li><p><strong>2026-12-08</strong>: Organized orchestration, communication, shared-state and domain-collaboration papers with experimental protocols and author-code entries.</p>
+</li>
+</ul>
+<h2 id="contents">Contents</h2>
+<ul>
+<li><p><a href="#research-insights">Research Insights</a></p>
+</li>
+<li><p><a href="#papers">Papers</a></p>
+</li>
+<li><p><a href="paper-notes.html">Methods and protocols</a></p>
+</li>
+<li><p><a href="benchmarks.html">Datasets and metrics</a></p>
+</li>
+<li><p><a href="release-access.html">Data and protocol access register</a></p>
+</li>
+</ul>
+<h2 id="research-insights">Research Insights</h2>
+<h3 id="1-structure-search-separate-prompts-topology-and-execution-feedback">1. Structure search: separate prompts, topology and execution feedback</h3>
+<ul>
+<li><p><strong>Structure and runtime routing.</strong> <a href="https://arxiv.org/abs/2502.02533">MASS</a> optimizes module prompts before topology, <a href="https://aclanthology.org/2026.acl-long.75/">Grammar Search</a> generates typed candidates, and <a href="https://proceedings.mlr.press/v306/wang26fk.html">AgentConductor</a> revises graphs after feedback within a coding instance. Match executor, validation questions and final call budget, then remove prompt optimization, candidate restrictions and feedback-driven graph changes separately. Account for offline search, training and deployment as different costs.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/grammar-fig-01.png"><img alt="Constrain candidate systems through input/output types" decoding="async" height="540" loading="lazy" src="assets/figures/grammar-fig-01.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Constrain candidate systems through input/output types.</strong> Grammar Search builds a general grammar from base components, composes candidates by structural role and selects systems on validation data. The figure separates component vocabulary, search and validation, making candidate-generation and execution-screening budgets explicit.</p>
+<p class="figure-credit">Figure 1 · Mayank Singh et al. · <a href="https://aclanthology.org/2026.acl-long.75/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>Surrogate scores and execution calibration.</strong> <a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a> and <a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a> learn utility/cost from execution labels before guiding graph sampling; <a href="https://proceedings.mlr.press/v306/hong26l.html">MASPOB</a> predicts prompt combinations on a fixed DAG. On held-out questions and structures, measure surrogate errors, candidate rankings and final answers while varying candidate count/search budget separately. Report the relationship between predicted energy and realized utility together with graph-generation time.</p>
+</li>
+<li><p><strong>Credit estimates and controlled interventions.</strong> <a href="https://aclanthology.org/2026.acl-long.296/">DITS</a> uses one-step parameter perturbations to estimate training-data value; <a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a> and <a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a> train graph surrogates from execution. Match validation questions/selection budgets and compare return-only, influence-only and mixed selection on held-out utility. Local gradients, judges and surrogate scores retain their definitions; controlled replacements test causal contribution separately.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/dits-fig-03.png"><img alt="Inspect trajectory Q-values alongside data influence scores" decoding="async" height="384" loading="lazy" src="assets/figures/dits-fig-03.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Inspect trajectory Q-values alongside data influence scores.</strong> Five complete DITS scatter/marginal-density panels compare Q-values and influence scores, highlighting the selected top30% of training data in red. Task-specific scales are retained so trajectory quality and later training value can be inspected separately.</p>
+<p class="figure-credit">Figure 3 · Wentao Shi et al. · <a href="https://aclanthology.org/2026.acl-long.296/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+</ul>
+<h3 id="2-communication-and-context-deliver-information-at-the-right-time">2. Communication and context: deliver information at the right time</h3>
+<ul>
+<li><p><strong>Latent communication and receiver adaptation.</strong> <a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> transfers compatible layerwise KV, <a href="https://aclanthology.org/2026.acl-long.1248/">Interlat</a> trains receiver adapters and a short-message sender, and <a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a> trains external memory gates. Match backbones, roles and tasks while replacing text, raw hidden states, adapters and KV separately. Measure success, payload, receiver content use, training cost and complete time as distinct endpoints.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/interlat-fig-01.png"><img alt="Read sender representations and receiver adaptation together" decoding="async" height="632" loading="lazy" src="assets/figures/interlat-fig-01.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Read sender representations and receiver adaptation together.</strong> The two Interlat rows compare discrete text transfer with last-hidden-state transfer through a communication adapter. With sender backbone and receiver task fixed, compare message length,latent payload,adapter training and actual receiver use separately.</p>
+<p class="figure-credit">Figure 1 · Zhuoyun Du et al. · <a href="https://aclanthology.org/2026.acl-long.1248/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>Streaming handoffs and caching.</strong> <a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a> starts downstream review before upstream completion; <a href="https://proceedings.mlr.press/v306/geng26a.html">RelayCaching</a> reduces repeated prefill. Match step boundaries, prompts, concurrency and cache warmth, measuring first usable step, final correctness, calls and wall time. Stratify early-error/late-correction trajectories separately. Controlled TTFT and summed-call scaling speedups retain their own denominators.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/streamma-fig-04.png"><img alt="Read step count,pipeline speedup and answer accuracy together" decoding="async" height="688" loading="lazy" src="assets/figures/streamma-fig-04.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Read step count,pipeline speedup and answer accuracy together.</strong> StreamMA pairs measured/theoretical-maximum speedup across step count S with an accuracy matrix over agent count A and S. The dashed AS/(S+A−1) curve uses the theorem assumptions; measured speedup and task accuracy retain their respective denominators.</p>
+<p class="figure-credit">Figure 4 · Zhen Yang et al. · <a href="https://aclanthology.org/2026.emnlp-main.244/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>Context allocation and joint training.</strong> <a href="https://aclanthology.org/2026.emnlp-main.1785/">DCA</a> edits role-visible board state before concurrent execution; <a href="https://aclanthology.org/2026.acl-long.1399/">MHGPO</a> propagates terminal rewards through retrieval roles. They change observation interfaces and learning distributions. Fix backbones, feedback access and full budgets before removing context edits, joint updates or format controls. DCA takes5.05 seconds concurrently versus 8.50 with an Allocator, so measure coordination quality alongside latency. Removing MHGPO format penalties lowers RR F1 from 49.72 to 45.14, exposing a separate interface-control contribution.</p>
+</li>
+</ul>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/dca-context-fig-01.png"><img alt="Connect context editing with role-specific visibility" decoding="async" height="1124" loading="lazy" src="assets/figures/dca-context-fig-01.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Connect context editing with role-specific visibility.</strong> DCA uses a Context Allocator to edit a bounded Context Board and construct scoped views for concurrent Workers. The environment evaluates the team artifact, then actions and feedback return to the next-round state. Compare edits, visibility and final outcomes separately.</p>
+<p class="figure-credit">Figure 1 · Junho Na et al. · <a href="https://aclanthology.org/2026.emnlp-main.1785/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+<h3 id="3-team-learning-specify-updates-and-role-responsibilities">3. Team learning: specify updates and role responsibilities</h3>
+<ul>
+<li><p><strong>Shared parameters and critic access.</strong> <a href="https://proceedings.mlr.press/v306/chen26gp.html">DECOR</a> shares parameters across three roles, <a href="https://proceedings.mlr.press/v306/liu26k.html">CoLLM-CC / DC</a> trains independent actors with centralized/decentralized critics, and <a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a> resamples intermediate teams after member updates. Control parameter sharing, critic access and trajectory freshness separately. Report answers, per-member/team training, KL and extra rollouts; roles, parameter copies and forward calls have different units.</p>
+</li>
+<li><p><strong>Persona consistency and turn control.</strong> <a href="https://aclanthology.org/2026.emnlp-main.878/">MASCOT</a> aligns speaker personas before freezing them and training a director. Compare persona-removed, director-removed and director-size ablations to localize consistency and collective contribution. Human preference of 69% uses200 judgments; NLI contradiction of.133 exposes a semantic-consistency cost. Track conversation length, actual users and rater clustering as teams expand.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/mascot-fig-02.png"><img alt="Align speaker personas before training director coordination" decoding="async" height="540" loading="lazy" src="assets/figures/mascot-fig-02.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Align speaker personas before training director coordination.</strong> MASCOT first learns speaker behavior through persona rewards,then freezes speakers while training a director with coherence,diversity and group-contribution feedback. The two phases support separate comparisons of persona retention,turn control and overall dialogue quality.</p>
+<p class="figure-credit">Figure 2 · Yiyang Wang et al. · <a href="https://aclanthology.org/2026.emnlp-main.878/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>Feedback revisions and candidate budgets.</strong> <a href="https://aclanthology.org/2026.findings-acl.1393/">CollabCoder</a> maps sample-test failures to plan or code repair; <a href="https://proceedings.mlr.press/v306/yang26dh.html">MARS-SQL</a> separately trains schema grounding, execution-feedback generation and verification. Compare the same backbone, feedback access and total calls. The SQL 8×8 setting gives 22.1 seconds/77.84%, versus 4×4 at 11.5 seconds/74.90%. Keep code debugging on public examples separate from hidden-test acceptance, and include regressions and training costs when choosing a collaboration budget.</p>
+</li>
+</ul>
+<h3 id="4-shared-state-retain-time-access-and-goal-provenance">4. Shared state: retain time, access and goal provenance</h3>
+<ul>
+<li><p><strong>Cross-task experience and within-task messages.</strong> <a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html">MetaGPT</a> shares project artifacts, <a href="https://aclanthology.org/2026.aacl-long.108/">INMS</a> accumulates role experiences, <a href="https://aclanthology.org/2026.emnlp-main.1735/">Gated-Memory Routing</a> selects current-trajectory records, and <a href="https://arxiv.org/abs/2610.16120">ScaleMAS</a> stores task-local cited messages. Match evidence access/context budgets and compare private/shared/selective-write/read-only variants. Retrieval, actual use and final improvement are separate events; additional context can confound cooperation gains.</p>
+</li>
+<li><p><strong>Memory access and current values.</strong> <a href="https://aclanthology.org/2026.emnlp-main.1194/">COLLABMEM</a> fixes role access and gold events before comparing memory views on identical traces. Provenance and[CURRENT] tags retain both history and authoritative values. Core loose85.7 and strict52.9 use different answer instructions; the five-setting mean69.6 complements per-competency scores. Separate leakage, conflict provenance and compression budgets when comparing <a href="https://aclanthology.org/2026.emnlp-main.457/">LatentMem</a> experience injection and <a href="https://arxiv.org/abs/2606.18829">GateMem</a> access/forgetting goals.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/collabmem-fig-01.png"><img alt="Evaluate role permissions and current values under matched conditions" decoding="async" height="660" loading="lazy" src="assets/figures/collabmem-fig-01.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Evaluate role permissions and current values under matched conditions.</strong> Four complete COLLABMEM stages connect role-governed visibility,a benchmark contract with gold fixed in advance,matched memory-view evaluation and diagnostic signals. Hold trace,target role,answerer and judge fixed to examine provenance,current values and retention separately.</p>
+<p class="figure-credit">Figure 1 · Shun Wu et al. · <a href="https://aclanthology.org/2026.emnlp-main.1194/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>Role specialization and information endpoints.</strong> <a href="https://aclanthology.org/2026.acl-long.468/">ExtAgents</a> assigns knowledge synchronization to a smaller model and reasoning to a larger one, moving F1 from.383 to.363 and time from 115.87 to 36.52 seconds under matched input. <a href="https://aclanthology.org/2026.emnlp-main.398/">Delegated Misalignment</a> retains original objectives at the principal while subordinates receive delegated text. Audit filtered evidence for the former and original-goal/delegation/action labels for the latter. A shared experimental matrix of role prompts, information access, pressure and endpoints localizes benefits and risks at their interfaces.</p>
+</li>
+</ul>
+<h3 id="5-joint-evaluation-connect-local-metrics-to-complete-outcomes">5. Joint evaluation: connect local metrics to complete outcomes</h3>
+<ul>
+<li><p><strong>Joint success across constraints.</strong> <a href="https://aclanthology.org/2026.findings-acl.1552/">PAC-Bench</a> checks task completion together with privacy throughout interaction; <a href="https://aclanthology.org/2026.findings-acl.1698/">MAS-Bench / CAMOC</a> requires every agent's segment to be correct. Report partial scores and the fraction of instances satisfying every constraint, then scale team size/information shards. Gaps between average privacy, correct-segment share and complete passing expose coordination tail failures.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/pac-fig-02.png"><img alt="Evaluate tasks and privacy on the same interaction trajectory" decoding="async" height="592" loading="lazy" src="assets/figures/pac-fig-02.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Evaluate tasks and privacy on the same interaction trajectory.</strong> PAC-BENCH equips turn-taking private agents with memory and privacy constraints,then evaluates task execution and privacy on the same trajectory. Retain component scores,joint instance-level pass rates and the turn at which disclosure occurs.</p>
+<p class="figure-credit">Figure 2 · Minjun Park et al. · <a href="https://aclanthology.org/2026.findings-acl.1552/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>Local agreement, consensus and correctness.</strong> <a href="https://arxiv.org/abs/2609.35885">Local / Global Agreement</a> separates ring states with local/global order and winding; <a href="https://arxiv.org/abs/2611.40554">Communication in Games</a> shows communication can support reciprocity or free riding. Use independent trials as resampling units and agent-turns as within-trajectory observations. Intervene separately on rewiring, reasoning effort and incentives. Synchronization measures opinion coordination; task accuracy requires an external truth criterion.</p>
+</li>
+<li><p><strong>Multiple-view coverage and reference alignment.</strong> <a href="https://aclanthology.org/2026.emnlp-main.369/">Agent-as-Peer-Debriefer</a> independently refines one hierarchy from three perspectives and offers alternative structures. GPT-5 Applied Match Rate on ScrumRQ1 is46.9% versus 32.3% for Self-Refine, while Data Recall is88.2%. At UCSB theme level, baseline Match Rate80.0% exceeds all three perspectives. Report every perspective, abstraction level, diversity and human-reference rule together, match added-call budgets and separately evaluate human selection or aggregation.</p>
+</li>
+</ul>
+<h3 id="6-cooperation-and-safety-examine-incentives-recovery-and-capability-together">6. Cooperation and safety: examine incentives, recovery and capability together</h3>
+<ul>
+<li><p><strong>Request willingness and fulfillment.</strong> <a href="https://proceedings.mlr.press/v306/yadav26a.html">Zero-cost Cooperation</a> leaves different decisions active under automatic requesting/fulfillment; <a href="https://aclanthology.org/2026.emnlp-main.218/">Alignment Propagation</a> uses silencing and removal to separate speech, action and persistence. Match incentives/message opportunities and record requests, responses, submissions and welfare before changing sharing rewards or partners. Incentive-free sharing still incurs API computation.</p>
+</li>
+<li><p><strong>Fault recovery and error detection.</strong> <a href="https://aclanthology.org/2026.emnlp-main.1443/">MA-Mesh</a> replaces roles after runtime faults; <a href="https://proceedings.mlr.press/v306/wu26cc.html">BPD</a> detects contribution anomalies and prunes edges. Match injected faults, replacement resources and parallel structure, then measure recovery, recall/false positives, calls and time separately. Contribution initialized against the final decision needs an additional external-evidence test to assess truth.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/ma-mesh-fig-01.png"><img alt="Connect role failover to runtime control" decoding="async" height="672" loading="lazy" src="assets/figures/ma-mesh-fig-01.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Connect role failover to runtime control.</strong> MA-Mesh synthesizes executable policies with resilient proxies from a resilience-aware specification. A control plane maintains failover triggers and role replacement while the data plane executes tasks. Inspect fault detection,replacement resources,recovery outcomes and additional calls separately.</p>
+<p class="figure-credit">Figure 1 · JunYong Lee et al. · <a href="https://aclanthology.org/2026.emnlp-main.1443/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>Security topology and benign utility.</strong> <a href="https://proceedings.mlr.press/v306/hagag26a.html">Architecture &amp; Security</a> separates refusal, harmful actions and completed harmful tasks; <a href="https://aclanthology.org/2026.findings-acl.1552/">PAC-Bench</a> jointly evaluates task/privacy. Match tools, roles, visibility and task capability before changing topology or shared memory. Report benign success alongside risk; low harmful completion has a different interpretation when benign tasks also fail.</p>
+</li>
+</ul>
+<span hidden id="1-separate-prompts-topology-and-execution-time-routing"></span><span hidden id="10-evaluate-runtime-recovery-and-error-detection-separately"></span><span hidden id="11-test-credit-proxies-separately-from-intervention-gains"></span><span hidden id="12-compare-safety-with-benign-capability-and-access"></span><span hidden id="13-train-role-consistency-and-global-turns-separately"></span><span hidden id="14-fix-access-and-current-values-in-team-memory"></span><span hidden id="15-compare-feedback-repair-with-selection-budgets"></span><span hidden id="16-compare-context-allocation-with-joint-training"></span><span hidden id="17-role-separation-changes-information-and-endpoints"></span><span hidden id="18-keep-coverage-and-reference-alignment-trade-offs"></span><span hidden id="2-calibrate-graph-surrogates-against-actual-execution"></span><span hidden id="3-compare-latent-channels-by-adaptation-and-compatibility"></span><span hidden id="4-streaming-depends-on-when-useful-steps-arrive"></span><span hidden id="5-specify-updates-and-global-training-information"></span><span hidden id="6-use-joint-passing-to-test-complete-success"></span><span hidden id="7-separate-cooperation-choices-from-operational-ability"></span><span hidden id="8-distinguish-local-order-global-consensus-and-truth"></span><span hidden id="9-classify-shared-state-by-lifetime-and-permissions"></span>
+<h2 id="data-and-metrics">Data and metrics</h2>
+<p><a href="docs/benchmarks.md">Tasks and metrics</a> · <a href="docs/collaboration-evaluation.md">Collaboration evaluation</a> · <a href="docs/release-access.md">Releases and access terms</a> · <a href="data/release-access.json">Access register JSON</a> · <a href="data/release-access.csv">CSV</a> · <a href="data/papers.json">JSON</a> · <a href="data/papers.csv">CSV</a></p>
+<p>Compare collaboration protocols by roles, tasks, inputs and outputs, splits, metrics and budget; follow source-linked releases, study slices, rule-based environments and access conditions individually.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/collabmem-fig-02.png"><img alt="Fix events and gold before building auditable probes" decoding="async" height="220" loading="lazy" src="assets/figures/collabmem-fig-02.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Fix events and gold before building auditable probes.</strong> COLLABMEM fixes the gold-bearing event schedule before narration and deterministic probe construction, then gates release through machine audits and two-annotator checks. Read scenario counts, probe counts and human-check sampling units separately.</p>
+<p class="figure-credit">Figure 2 · Shun Wu et al. · <a href="https://aclanthology.org/2026.emnlp-main.1194/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+<h2 id="code-and-data">Code and data</h2>
+<p><a href="docs/implementation.md">Author implementations</a> · <a href="docs/release-access.md">Releases and access terms</a> · <a href="docs/mechanism-diagnostics.md">Mechanism diagnostics</a></p>
+<h2 id="papers">Papers</h2>
+<p>Technical sections use descending stated dates; classics are chronological. Date bases and read versions remain explicit.</p>
+<h3 id="classics-and-earlier-representatives">Classics and earlier representatives</h3>
+<ul>
+<li><p><strong>[2023-08 · first submission][AutoGen] AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation</strong> [arXiv 2023] <a href="https://arxiv.org/abs/2308.08155">Paper</a> · <a href="https://arxiv.org/pdf/2308.08155">PDF</a> · <a href="https://github.com/microsoft/autogen">Code</a>
+Conversable agents and registered reply functions combine models, tools and human feedback into reusable control flows.</p>
+</li>
+<li><p><strong>[2023-10 · conference month][Generative Agents] Generative Agents: Interactive Simulacra of Human Behavior</strong> [UIST 2023] <a href="https://arxiv.org/abs/2304.03442">Paper</a> · <a href="https://arxiv.org/pdf/2304.03442">PDF</a> · <a href="https://github.com/joonspk-research/generative_agents">Code</a>
+Natural-language memory, reflection and hierarchical plans support a25-agent social simulation, evaluated for believability rather than team-answer accuracy.</p>
+</li>
+<li><p><strong>[2024-05 · conference month][MetaGPT] MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework</strong> [ICLR 2024] <a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html">Paper</a> · <a href="https://proceedings.iclr.cc/paper_files/paper/2024/file/6507b115562bb0a305f1958ccc87355a-Paper-Conference.pdf">PDF</a> · <a href="https://github.com/geekan/MetaGPT">Code</a>
+Software procedures, structured artifacts and publish-subscribe messaging organize role collaboration with execution-feedback repair.</p>
+</li>
+<li><p><strong>[2025-07 · conference month][MaAS] Multi-agent Architecture Search via Agentic Supernet</strong> [ICML 2025] <a href="https://proceedings.mlr.press/v267/zhang25bi.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25bi/zhang25bi.pdf">PDF</a> · <a href="https://github.com/bingreeky/MaAS">Code</a>
+Learns query-conditioned distributions over agentic supernet structures, allocating inference through early exits and operator updates.</p>
+</li>
+<li><p><strong>[2025-07 · conference month][VirSci] Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System</strong> [ACL 2025] <a href="https://aclanthology.org/2025.acl-long.1368/">Paper</a> · <a href="https://aclanthology.org/2025.acl-long.1368.pdf">PDF</a> · <a href="https://github.com/open-sciencelab/Virtual-Scientists">Code</a>
+Selects scientific collaborators, discusses ideas, retrieves related work for novelty assessment and votes to refine abstracts.</p>
+</li>
+<li><p><strong>[2025-12 · conference month][Puppeteer] Multi-Agent Collaboration via Evolving Orchestration</strong> [NeurIPS 2025] <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1320d2e2842169c6fc89dcbd80e94d0-Abstract-Conference.html">Paper</a> · <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/f1320d2e2842169c6fc89dcbd80e94d0-Paper-Conference.pdf">PDF</a> · <a href="https://github.com/OpenBMB/ChatDev/tree/puppeteer">Code</a>
+A learned centralized orchestrator selects the next agent and stopping time; more compact learned graphs have task-specific benefits.</p>
+</li>
+</ul>
+<h3 id="verification-and-resilience">Verification and resilience</h3>
+<ul>
+<li><p><strong>[2026-10 · conference month][MA-Mesh] MA-Mesh: Resilient Multi-Agent Collaboration via Role-based Self-Healing</strong> [EMNLP 2026] <a href="https://aclanthology.org/2026.emnlp-main.1443/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.1443.pdf">PDF</a>
+A resilience proxy intercepts messages, reflects across roles and replaces failed agents, separating output correction from runtime recovery.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][AgentAuditor / ACPO] Auditing Multi-Agent LLM Reasoning Trees Outperforms Majority Vote and LLM-as-Judge</strong> [EMNLP 2026] <a href="https://aclanthology.org/2026.emnlp-main.2642/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.2642.pdf">PDF</a>
+Merges trajectories into a reasoning tree and audits disagreement nodes to preserve correct minority evidence.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][Delegated Misalignment] Delegated Misalignment: How Multi-Agent Structures Amplify LLM Safety Risks</strong> [EMNLP2026] <a href="https://aclanthology.org/2026.emnlp-main.398/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.398.pdf">PDF</a>
+Three conditions compare a single agent, Principal–Subordinate delegation and tool-augmented delegation. Subordinates receive only delegated instructions; the original task and principal reasoning are withheld. Principals receive default task-completion pressure. Principal harmful delegation, subordinate execution and action-interface behavior are measured separately; responsibility diffusion and role compliance are behavioral interpretations.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][BPD] Securing Multi-Agent Systems Against Corruptions via Node Contribution Backpropagation</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wu26cc.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26cc/wu26cc.pdf">PDF</a>
+Unrolls message exchanges into a temporal DAG and backpropagates signed influence to identify and disconnect corrupted agents.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Architecture &amp; Security] Architecture Matters for Multi-Agent Security</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/hagag26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/hagag26a/hagag26a.pdf">PDF</a>
+Separates role/tool assignment, topology and memory visibility to examine capability and safety under controlled tasks and scoring.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MAS-ProVe] MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/venkataramani26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/venkataramani26a/venkataramani26a.pdf">PDF</a> · <a href="https://github.com/Wang-ML-Lab/MAS-ProVe">Code</a>
+Compares agent-level and round-level continuation verification, verifier models and context choices.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][RedDebate] RedDebate: Safer Responses Through Multi-Agent Red Teaming Debates</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/asad26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/asad26a/asad26a.pdf">PDF</a> · <a href="https://github.com/aliasad059/RedDebate">Code</a>
+Uses external safety feedback and short/long-term memories to compare three red-teaming debate protocols.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Debate with Images] Debate with Images: Detecting Deceptive Behaviors in Multimodal Large Language Models</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/fang26f.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/fang26f/fang26f.pdf">PDF</a> · <a href="https://github.com/mm-deception/debate-with-images">Code</a>
+Lets debaters return replayable visual annotations so judges can inspect image evidence alongside textual arguments.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Critic–Reasoner] From Extraction to Deduction: Resolving Functional Misalignment in RAG via a Collaborative Critic-Reasoner Framework</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/chen26et.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26et/chen26et.pdf">PDF</a>
+Uses shared-parameter critic/reasoner roles to filter background, mask suspect answers and select evidence-conditioned or parametric answering.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Upward Deception] Are Your Agents Upward Deceivers?</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/guo26k.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/guo26k/guo26k.pdf">PDF</a> · <a href="https://github.com/QingyuLiu/Agentic-Upward-Deception">Code</a>
+Injects controlled tool/resource failures to compare agents’ completion claims with actual execution.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MAC-Reasoner] MAC-Reasoner: A Multi-Agent Collaborative Framework for Enhancing Logical Reasoning in Large Language Models</strong> [Findings of ACL 2026] <a href="https://aclanthology.org/2026.findings-acl.233/">Paper</a> · <a href="https://aclanthology.org/2026.findings-acl.233.pdf">PDF</a> · <a href="https://github.com/l-yh0/MAC-Reasoner">Code</a>
+Turns symbolic solver outputs into readable evidence for multi-role logic repair and explanation.</p>
+</li>
+</ul>
+<h3 id="evaluation-and-collaboration-boundaries">Evaluation and collaboration boundaries</h3>
+<ul>
+<li><p><strong>[2026-10 · first submission][MASBench-PO] MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2610.04672">Paper</a> · <a href="https://arxiv.org/pdf/2610.04672">PDF</a> · <a href="https://github.com/BUPT-GAMMA/MASBench">Code</a>
+Separates protocol, memory and routing contributions under fragmented observations, accounting for messaging and total reasoning costs.</p>
+</li>
+<li><p><strong>[2026-09 · first submission][AgentWorld] AgentWorld: Benchmarking Long-Horizon Collaboration of Multi-agent LLMs</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2609.31590">Paper</a> · <a href="https://arxiv.org/pdf/2609.31590">PDF</a> · <a href="https://github.com/openagents-org/agentworld">Code</a>
+Evaluates long-horizon cooperation among3–20 heterogeneous roles in an open game world and traces necessary actions.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][PAC-Bench] PAC-BENCH: Evaluating Multi-Agent Collaboration under Privacy Constraints</strong> [ACL Findings 2026] <a href="https://aclanthology.org/2026.findings-acl.1552/">Paper</a> · <a href="https://aclanthology.org/2026.findings-acl.1552.pdf">PDF</a> · <a href="https://github.com/PAC-Bench/PAC-Bench">Code</a>
+Evaluates jointly completing shared tasks and preserving privately owned information, with separate task, privacy and joint pass rates.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MAS-Bench / CAMOC] When 20 Agents Fail to Sort: The Distributed Sorting Benchmark for Scalable Multi-Agent Systems</strong> [ACL Findings 2026] <a href="https://aclanthology.org/2026.findings-acl.1698/">Paper</a> · <a href="https://aclanthology.org/2026.findings-acl.1698.pdf">PDF</a>
+Distributed sorting isolates global coordination under broadcast, peer-to-peer and shared-KV communication; structured commitment helps some settings and regresses others.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][HiddenBench] Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/li26ej.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26ej/li26ej.pdf">PDF</a> · <a href="https://github.com/Yassellee/HiddenBench_ICML">Code</a>
+Hidden-profile tasks distribute critical evidence while shared information distracts, diagnosing systematic collective-reasoning failures.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Expertise Gap] Multi-Agent Teams Hold Experts Back</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/pappu26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/pappu26a/pappu26a.pdf">PDF</a> · <a href="https://github.com/apappu97/multi-agent-teams-hold-experts-back">Code</a>
+Separates expert information, identity and discussion to measure correct answers lost during team integration.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][CollabBench] CollabBench: Benchmarking and Unleashing Collaborative Ability of LLMs with Diverse Players via Proactive Engagement</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/qian26c.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/qian26c/qian26c.pdf">PDF</a> · <a href="https://github.com/BW297/CollabBench">Code</a>
+Tests collaboration with diverse partner profiles and trains proactive engagement, separating task efficiency from interaction experience.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MAS Component Attribution] Investigating Component Contributions in Multi-Agent ML Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/kim26ba.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26ba/kim26ba.pdf">PDF</a>
+Decomposes iteration, fixed roles, planning, memory and retrieval in multi-agent machine-learning engineering.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Decrypto] The Decrypto Benchmark for Multi-Agent Reasoning and Theory of Mind</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/lupu26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/lupu26a/lupu26a.pdf">PDF</a> · <a href="https://github.com/facebookresearch/decrypto">Code</a>
+Tests teammate signaling and opponent interception to examine cross-model cooperation and theory of mind.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Debate Diagnostics] A Diagnostic Study of Multi-Agent LLMs for Real-World Debates</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/pitre26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/pitre26a/pitre26a.pdf">PDF</a>
+Separately diagnoses participation, responsiveness, influence concentration and premature consensus in real-world debates.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Representation–Interaction] Representational Similarity and Model Behavior in Multi-Agent Interaction</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/potter26b.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/potter26b/potter26b.pdf">PDF</a> · <a href="https://github.com/sunblaze-ucb/similarity_interaction">Code</a>
+Relates cross-model representational similarity to cooperation and brainstorming novelty while controlling repeated participation by the same model.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][OpenDeception] OpenDeception: Learning Deception and Trust in Human–AI Interaction via Multi-Agent Simulation</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wu26p.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26p/wu26p.pdf">PDF</a> · <a href="https://github.com/Simoniracle/OpenDeception-Framework">Code</a>
+Uses controlled AI-user/deceiver conversations to train separate intention classifiers and relative-trust scorers.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][AcMAS] When Agents Go Rogue: Activation-Based Detection of Malicious Behaviors in Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/xu26ax.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26ax/xu26ax.pdf">PDF</a>
+Detects corrupted agents with normal-trajectory activation prototypes and applies activation-guided regeneration.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Near-Benign Defense] When Embedding-Based Defenses Fail: Rethinking Safety in LLM-Based Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/zhang26jb.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26jb/zhang26jb.pdf">PDF</a> · <a href="https://github.com/chili-lab/rethinking-mas-defense">Code</a>
+Constructs corruptions close to normal representations and studies confidence signals as messages propagate.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][AgentWebBench] AgentWebBench: Benchmarking Multi-Agent Coordination in Agentic Web</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/zhong26n.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhong26n/zhong26n.pdf">PDF</a> · <a href="https://github.com/cxcscmu/AgentWebBench">Code</a>
+Separates decentralized website selection, retrieval and evidence merging through user and website-content agents.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Online Collaboration Calibration] Multi-Round Human–AI Collaboration with User-Specified Requirements</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/noorani26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/noorani26a/noorani26a.pdf">PDF</a>
+Calibrates multi-round candidate sets online using user-specified preservation and supplementation requirements.</p>
+</li>
+<li><p><strong>[2026-06 · first submission][GateMem] GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2606.18829">Paper</a> · <a href="https://arxiv.org/pdf/2606.18829">PDF</a> · <a href="https://github.com/rzhub/GateMem">Code</a>
+Jointly tests authorized usefulness, unauthorized disclosure and post-deletion recovery in multi-principal shared memory.</p>
+</li>
+<li><p><strong>[2026-05 · first submission][Coordination Layer] Coordination as an Architectural Layer for LLM-Based Multi-Agent Systems</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2605.03310">Paper</a> · <a href="https://arxiv.org/pdf/2605.03310">PDF</a> · <a href="https://github.com/ForesightFlow/coordination-experiment">Code</a>
+Fixes models and information access while comparing architecture-level errors, calibration and actual computation costs.</p>
+</li>
+</ul>
+<h3 id="structure-and-orchestration">Structure and orchestration</h3>
+<ul>
+<li><p><strong>[2026-10 · first submission][Competence-Aware] Competence-Aware Orchestration for LLM-Based Multi-Agent Systems</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2610.13144">Paper</a> · <a href="https://arxiv.org/pdf/2610.13144">PDF</a>
+Predicts query-relevant capability from backbone fingerprints to choose participation and communication sparsity.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][CARL] Causal Abstention for Cost-Aware Language-Agent Collaboration</strong> [EMNLP 2026] <a href="https://aclanthology.org/2026.emnlp-main.2214/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.2214.pdf">PDF</a>
+Uses estimated collaboration gain relative to standalone execution and a predictive lower bound to decide whether to collaborate.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Grammar Search] Grammar Search for Multi-Agent Systems</strong> [ACL 2026] <a href="https://aclanthology.org/2026.acl-long.75/">Paper</a> · <a href="https://aclanthology.org/2026.acl-long.75.pdf">PDF</a> · <a href="https://github.com/mayanks43/grammar_search">Code</a>
+Searches workflows with typed, composable grammar modules and forced coverage; validation execution remains the major cost.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][GTD] Dynamic Generation of Multi LLM Agents Communication Topologies with Graph Diffusion Models</strong> [ACL 2026] <a href="https://aclanthology.org/2026.acl-long.1764/">Paper</a> · <a href="https://aclanthology.org/2026.acl-long.1764.pdf">PDF</a> · <a href="https://github.com/ericjiang18/diffusion_agent">Code</a>
+Reward-guided graph diffusion generates sparse communication topologies; offline labels and surrogate error determine realized efficiency.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/gtd-fig-03.png"><img alt="Treat communication structure as a comparable design choice" decoding="async" height="560" loading="lazy" src="assets/figures/gtd-fig-03.png" width="884"/></a></p>
+<p class="figure-caption"><strong>Treat communication structure as a comparable design choice.</strong> GTD places chains, stars, complete, layered and random graphs alongside task-conditioned sparse graphs. Hold roles, models and tasks fixed while changing edges to compare quality, communication cost and failure propagation.</p>
+<p class="figure-credit">Figure 3 · Eric Hanchen Jiang et al. · <a href="https://aclanthology.org/2026.acl-long.1764/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>[2026-07 · conference month][MAGE] Navigating the Energy Landscape of Collaboration: Multi-Agent Communication Graph Generation via Score-Based Diffusion</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/zhao26af.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26af/zhao26af.pdf">PDF</a>
+Jointly generates agent representations and communication edges, guided by learned cost/utility energy gradients.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][AgentConductor] AgentConductor: Topology Evolution for Multi-Agent Competition-Level Code Generation</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wang26fk.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26fk/wang26fk.pdf">PDF</a>
+Trains a3B orchestrator to generate YAML DAGs and reorganize code-generation teams using execution feedback.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][HieraMAS] HieraMAS: Optimizing Intra-Node LLM Mixtures and Inter-Node Topology for Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/yao26h.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/yao26h/yao26h.pdf">PDF</a> · <a href="https://github.com/tianyao-aka/HieraMAS">Code</a>
+Jointly selects models inside proposal/synthesis roles and topologies between roles, instead of assigning the strongest model everywhere.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MASPOB] MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/hong26l.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/hong26l/hong26l.pdf">PDF</a> · <a href="https://github.com/HZ1008/MASPOB">Code</a>
+Optimizes joint prompts on a fixed team DAG using topology-aware performance prediction and UCB-style validation allocation.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][RADAR] RADAR: Redundancy-Aware Diffusion for Multi-Agent Communication Structure Generation</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/zhang26ji.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ji/zhang26ji.pdf">PDF</a> · <a href="https://github.com/cszhangzhen/RADAR">Code</a>
+Uses same-role neighborhood effective size to guide graph-generation order and reduce structural communication redundancy.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MAS-Architect] MAS-Architect: Declarative Multi-Agent System Design via Separation of Concerns</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/huang26by.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26by/huang26by.pdf">PDF</a>
+Separates declarative topologies, conditional edges and shared-state interfaces from node-specific implementations.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][EvoMAS] EvoMAS: Evolutionary Generation of Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/hu26bg.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26bg/hu26bg.pdf">PDF</a> · <a href="https://github.com/amazon-science/EvoMAS">Code</a>
+Evolves roles, models, prompts, tools and communication structures in a shared cross-query population.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MAS-Orchestra] MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/ke26c.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/ke26c/ke26c.pdf">PDF</a> · <a href="https://github.com/SalesforceAIResearch/MAS-Orchestra">Code</a>
+Trains holistic orchestration with final-task rewards and controls task structure to study when multiple agents help.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][AOrchestra] AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/ruan26e.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/ruan26e/ruan26e.pdf">PDF</a> · <a href="https://github.com/FoundationAgents/AOrchestra">Code</a>
+Creates subagents on demand through instruction, context, tool and model specifications.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][OMAC] OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/li26bf.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26bf/li26bf.pdf">PDF</a> · <a href="https://github.com/xiwenchao/OMAC">Code</a>
+Separates five role/structure optimization axes and iteratively learns from positive and negative team configurations.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Multi²] $\texttt{Multi}^2$: Hierarchical Multi-Agent Decision-Making with LLM-Based Agents in Interactive Environments</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/park26h.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/park26h/park26h.pdf">PDF</a>
+Shares a backbone with role-specific LoRA, connecting high-level supervised subgoals and low-level offline-to-online reinforcement learning.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MulFCoder] MulFCoder: Framework-conditioned Multi-agent for MLLM-based Multi-framework Front-end Code Generation</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wu26an.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26an/wu26an.pdf">PDF</a>
+Separates screenshot content, layout trees, framework contracts and local repair for multi-framework frontend generation.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][TRUCE] From Interaction Trajectories to Prompt Rules: Credit Assignment for Multi-Agent Prompt Optimization</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wu26bp.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bp/wu26bp.pdf">PDF</a> · <a href="https://github.com/bingo-w/TRUCE">Code</a>
+Attributes trajectory feedback to behavioral rules and updates prompts through local edits aggregated across tasks.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][GAPG / Device–Cloud] Bridging On-Device and Cloud LLMs for Collaborative Reasoning: A Unified Methodology for Local Routing and Post-Training</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/fang26d.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/fang26d/fang26d.pdf">PDF</a>
+Jointly trains local answering and cloud-help requests through group policy gradients and example filtering.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][SDR] Selective Deferred Routing: Enabling Cost-Efficient Collaboration between Local SLMs and Remote LLMs</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/miao26b.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/miao26b/miao26b.pdf">PDF</a> · <a href="https://github.com/miaoqijun/SDR">Code</a>
+Predicts remote-model gain from local intermediate states after local answer generation and escalates by budget.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][CollabCoder] CollabCoder: Plan-Code Co-Evolution via Collaborative Decision-Making for Efficient Code Generation</strong> [ACL 2026 Findings] <a href="https://aclanthology.org/2026.findings-acl.1393/">Paper</a> · <a href="https://aclanthology.org/2026.findings-acl.1393.pdf">PDF</a> · <a href="https://github.com/ihbkaiser/CollabCoder">Code</a>
+Planning, coding and debugging roles analyze the plan, code and their alignment. CDM aggregates diagnoses with fixed trust weights .4/.3/.3 to select a plan or code update. RT retains debugging strategies across iterations. Confidence and cross-analysis consistency scores are jointly produced by one LLM call.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/collabcoder-fig-02.png"><img alt="Use debugging feedback to select plan or code revisions" decoding="async" height="1012" loading="lazy" src="assets/figures/collabcoder-fig-02.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Use debugging feedback to select plan or code revisions.</strong> CollabCoder connects dynamic planning,coding,collaborative debugging and reasoning-trajectory modules,with execution feedback choosing subsequent repair paths. Record plan/code update rates,sample-test calls and hidden-test performance together.</p>
+<p class="figure-credit">Figure 2 · Duy Tung Doan et al. · <a href="https://aclanthology.org/2026.findings-acl.1393/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>[2026-05 · first submission][Temporal–Structural Credit] Unifying Temporal and Structural Credit Assignment in LLM-Based Multi-Agent Prompt Optimization</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2605.30227">Paper</a> · <a href="https://arxiv.org/pdf/2605.30227">PDF</a>
+Separates role and aggregator weaknesses through round-level states and role prompts shared across rounds.</p>
+</li>
+<li><p><strong>[2026-04 · conference month][MASS] Multi-Agent Design: Optimizing Agents with Better Prompts and Topologies</strong> [ICLR 2026] <a href="https://arxiv.org/abs/2502.02533">Paper</a> · <a href="https://arxiv.org/pdf/2502.02533">PDF</a>
+Optimizes module prompts, searches useful topologies and then optimizes the complete workflow, exposing prompt quality before team-size scaling.</p>
+</li>
+<li><p><strong>[2026-03 · first submission][GoAgent] GoAgent: Group-of-Agents Communication Topology Generation for LLM-based Multi-Agent Systems</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2603.19677">Paper</a> · <a href="https://arxiv.org/pdf/2603.19677">PDF</a>
+Fixes within-group templates and autoregressively generates inter-group links with task-conditioned information-bottleneck regularization.</p>
+</li>
+</ul>
+<h3 id="latent-communication">Latent communication</h3>
+<ul>
+<li><p><strong>[2026-12 · first submission][LatentCommBench] LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2612.03355">Paper</a> · <a href="https://arxiv.org/pdf/2612.03355">PDF</a>
+Tests latent communication under common references/cost accounting and uses counterfactual messages to diagnose content use.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][LatentMAS] Latent Collaboration in Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/zou26k.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zou26k/zou26k.pdf">PDF</a> · <a href="https://github.com/Gen-Verse/LatentMAS">Code</a>
+Compatible agents pass hidden-state reasoning and layerwise KV memory without additional training; output-token savings and full computation remain distinct.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Interlat] Enabling Agents to Communicate Entirely in Latent Space</strong> [ACL 2026] <a href="https://aclanthology.org/2026.acl-long.1248/">Paper</a> · <a href="https://aclanthology.org/2026.acl-long.1248.pdf">PDF</a> · <a href="https://github.com/XiaoDu-flying/Interlat">Code</a>
+Trains receiver adapters and then a sender to communicate compressed latent plans, separating trained heterogeneous transfer from direct compatible-cache reuse.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][L²-VMAS] Dual Latent Memory for Visual Multi-agent System</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/yu26bf.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bf/yu26bf.pdf">PDF</a>
+Separates perceptual and reasoning memories, using uncertainty triggers, learned gates and short latent injections instead of repeated textual summaries.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][LMNet] Language Model Networks: Supervision-Efficient Learning through Dense Communication</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wu26bg.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bg/wu26bg.pdf">PDF</a> · <a href="https://github.com/LARS-research/LMNet">Code</a>
+Reusable language-model nodes communicate through trainable dense edges with final-output supervision, forming a white-box model-composition network.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Agent Primitives] Agent Primitives: Reusable Latent Building Blocks for Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/jin26c.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26c/jin26c.pdf">PDF</a>
+Packages review, voting and planning/execution into reusable latent collaboration blocks and composes them by task.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][RelayCaching] RelayCaching: Accelerating LLM Collaboration via Decoding KV Cache Reuse</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/geng26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/geng26a/geng26a.pdf">PDF</a> · <a href="https://github.com/YingshengGeng/RelayCaching">Code</a>
+Reuses compatible KV caches with selected-layer recomputation and token correction to reduce repeated cross-agent prefill.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][FusionRoute] Token-Level LLM Collaboration via FusionRoute</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/xiong26p.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/xiong26p/xiong26p.pdf">PDF</a> · <a href="https://github.com/xiongny/FusionRoute">Code</a>
+Combines per-token expert selection with complementary router logits, studying model-level generation cooperation.</p>
+</li>
+</ul>
+<h3 id="messages-and-communication">Messages and communication</h3>
+<ul>
+<li><p><strong>[2026-11 · conference month][BusMA] BusMA: A Bus Communication Substrate for Multi-Agent Systems</strong> [AACL 2026] <a href="https://aclanthology.org/2026.aacl-long.31/">Paper</a> · <a href="https://aclanthology.org/2026.aacl-long.31.pdf">PDF</a> · <a href="https://github.com/YanwenPneg/BusMA">Code</a>
+A shared message bus lets workers question and clarify directly while a chair converges the discussion; main experiments activate agents serially.</p>
+</li>
+<li><p><strong>[2026-10 · first submission][ACTS] Learning Who Talks to Whom: Role-Aware Communication Topology Scheduling for Efficient LLM Multi-Agent Collaboration</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2610.25851">Paper</a> · <a href="https://arxiv.org/pdf/2610.25851">PDF</a>
+Schedules directed communication with role attention and topology-conditioned monotonic value mixing.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][MACRO-LLM] MACRO-LLM: LLM-Empowered Multi-Agent Collaborative Reasoning under Spatiotemporal Partial Observability</strong> [Findings of EMNLP 2026] <a href="https://aclanthology.org/2026.findings-emnlp.979/">Paper</a> · <a href="https://aclanthology.org/2026.findings-emnlp.979.pdf">PDF</a> · <a href="https://github.com/HattieChen/MACRO-LLM">Code</a>
+Combines semantic negotiation, group statistics and post-action reflection under neighborhood-limited information.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][AgentAsk] AgentAsk: Multi-Agent Systems Need to Ask</strong> [ACL 2026] <a href="https://aclanthology.org/2026.acl-long.1294/">Paper</a> · <a href="https://aclanthology.org/2026.acl-long.1294.pdf">PDF</a> · <a href="https://github.com/BoHan-LIN04/AgentAsk">Code</a>
+Learns whether, whom and what to ask at handoff edges while retaining the original orchestration, with explicit clarification costs.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MOC] MOC: Multi-Order Communication in LLM-based Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/guan26i.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/guan26i/guan26i.pdf">PDF</a> · <a href="https://github.com/yao-guan/MOC">Code</a>
+Exposes downstream agents to multi-hop upstream messages and merges semantic/topological redundancy to limit repeated paraphrasing loss.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][CLSR / LSF] When LLMs Develop Languages: Symbolic Communication for Efficient Multi-Agent Reasoning</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/pei26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/pei26a/pei26a.pdf">PDF</a>
+Evolves compact symbolic protocols offline and routes/combines worker reasoning representations.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][ProtocolBench] ProtocolBench: Which LLM MultiAgent Protocol to Choose?</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/du26l.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/du26l/du26l.pdf">PDF</a> · <a href="https://github.com/ulab-uiuc/AgentProtocols">Code</a>
+Compares native communication-protocol implementations under matched workloads and selects protocols by module constraints.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][ExtAgents] Scaling External Knowledge Input Beyond Context Windows of LLMs via Multi-Agent Collaboration</strong> [ACL2026] <a href="https://aclanthology.org/2026.acl-long.468/">Paper</a> · <a href="https://aclanthology.org/2026.acl-long.468.pdf">PDF</a> · <a href="https://github.com/THUNLP-MT/ExtAgents">Code</a>
+Seeking Agents read chunks of external knowledge and synchronize ranked messages. A Reasoning Agent accumulates1,2,4,8 and finally all messages. Defaults allow five synchronization steps, with KAR triggered only at the first step; QA stops on self-assessed answerability or iteration limits. Long-document messages use ratings, whereas HotpotQA uses retrieval priorities. Logical bandwidth denotes the accessible agent pool.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/extagents-fig-03.png"><img alt="Connect knowledge synchronization to stepwise reasoning" decoding="async" height="668" loading="lazy" src="assets/figures/extagents-fig-03.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Connect knowledge synchronization to stepwise reasoning.</strong> ExtAgents distributes beyond-window input across fixed-window agents,globally synchronizes knowledge and accumulates reasoning through shared ranking. QA and long-survey outputs remain explicit. Compare synchronization/reasoning models,input scale and per-step message budgets separately.</p>
+<p class="figure-credit">Figure 3 · Zijun Liu et al. · <a href="https://aclanthology.org/2026.acl-long.468/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+</ul>
+<h3 id="asynchrony-and-execution-costs">Asynchrony and execution costs</h3>
+<ul>
+<li><p><strong>[2026-10 · conference month][StreamMA] Streaming Communication in Multi-Agent Reasoning</strong> [EMNLP 2026] <a href="https://aclanthology.org/2026.emnlp-main.244/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.244.pdf">PDF</a> · <a href="https://github.com/EnVision-Research/StreamMA">Code</a>
+Streams completed reasoning steps to downstream reviewers, making latency depend on step quality, caching and concurrency.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Concurrency Control · Position] Position: Multi-Agent Systems Should Prioritize Concurrency Control</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/yang26dy.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26dy/yang26dy.pdf">PDF</a>
+Maps stale reads, lost updates and message desynchronization to isolation, conflict detection and rollback design choices.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][HeraSys] HeraSys: Collaborative Serving of Multiple LLM Workflows via Fine-Grained End-to-End Optimization</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/li26fz.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26fz/li26fz.pdf">PDF</a>
+Decomposes concurrent LLM workflows into fine-grained DAGs, shares equivalent subgraphs and schedules critical work by remaining time.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][ScaleSim] ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/pan26k.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/pan26k/pan26k.pdf">PDF</a> · <a href="https://github.com/PanZaifeng/KVFlow">Code</a>
+Predicts invocation distance to prefetch or evict LoRA adapters and prefix caches in large agent simulations.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][TIPEX] A Two-Tier Perspective on Inference-Time Parallelism in Multi-Agent LLM Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/xu26bb.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26bb/xu26bb.pdf">PDF</a>
+Separates exploration across solution replicas from DAG parallelism within a replica, measuring generation, selection and scheduling interactions.</p>
+</li>
+</ul>
+<h3 id="collaboration-training">Collaboration training</h3>
+<ul>
+<li><p><strong>[2026-10 · conference month][MAS-TTS / M500] Two Heads are Better Than One: Test-time Scaling of Multi-agent Collaborative Reasoning</strong> [Findings of EMNLP 2026] <a href="https://aclanthology.org/2026.findings-emnlp.427/">Paper</a> · <a href="https://aclanthology.org/2026.findings-emnlp.427.pdf">PDF</a> · <a href="https://github.com/jincan333/MAS-TTS">Code</a>
+Fine-tunes role models on collaboration traces and lets a CEO adjust membership, rounds and generation budget.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][MASCOT] MASCOT: Multi-Agent Socio-Collaborative Companion Systems</strong> [EMNLP 2026] <a href="https://aclanthology.org/2026.emnlp-main.878/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.878.pdf">PDF</a> · <a href="https://github.com/hello-diana/MASCOT">Code</a>
+Persona-reward training first aligns the speakers. The speakers and simulated user are then frozen while a director learns the next speaker and interaction strategy. Its trajectory-level reward combines socio-collaborative quality with speaker diversity, separating role consistency from global turn control.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][DITS] Efficient Multi-Agent System Training with Data Influence-Oriented Tree Search</strong> [ACL 2026] <a href="https://aclanthology.org/2026.acl-long.296/">Paper</a> · <a href="https://aclanthology.org/2026.acl-long.296.pdf">PDF</a> · <a href="https://github.com/swt-user/DITS">Code</a>
+Selects tree-search preference data by validation-task influence before iterative SFT/DPO; trajectory return and training usefulness are separate signals.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][DECOR] DECOR: Learning to Decompose and Collaborate in Deep Search via Multi-Agent Reinforcement Learning</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/chen26gp.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26gp/chen26gp.pdf">PDF</a>
+Trains planner, filter and answerer roles with shared parameters, combining team-answer feedback and role-local rewards for deep search.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][CoLLM-CC / DC] Learning Decentralized LLM Collaboration with Multi-Agent Actor Critic</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/liu26k.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26k/liu26k.pdf">PDF</a> · <a href="https://github.com/OpenMLRL/CoMLRL">Code</a>
+Treats complete replies as actions and trains decentralized language actors with centralized or decentralized critics.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][TeamTR] TeamTR: Trust-Region Fine-Tuning for Multi-Agent LLM Coordination</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/xie26o.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/xie26o/xie26o.pdf">PDF</a> · <a href="https://github.com/Yydc/TeamTR">Code</a>
+Resamples trajectories from intermediate teams after individual updates and constrains token-level KL to control stale team-context distributions.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MASPO] MASPO: Joint Prompt Optimization for LLM-based Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wang26ew.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ew/wang26ew.pdf">PDF</a> · <a href="https://github.com/wangzx1219/MASPO">Code</a>
+Jointly optimizes graph-dependent prompts using cases where local improvements misalign downstream behavior.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][UMAD] Epistemic Gain, Aleatoric Cost: Uncertainty Decomposition in Multi-Agent Debate for Math Reasoning</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/qiao26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiao26a/qiao26a.pdf">PDF</a> · <a href="https://github.com/qiaodan-cuhk/UMAD">Code</a>
+Separates cross-agent answer disagreement from individual generation variability to train useful uncertainty-sensitive reasoning.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Strat-Reasoner] Strat-Reasoner: Reinforcing Strategic Reasoning of LLMs in Multi-Agent Games</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/he26u.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/he26u/he26u.pdf">PDF</a> · <a href="https://github.com/ydhe1012/Strat-Reasoner">Code</a>
+Combines explicit opponent predictions and returns to train strategic reasoning in turn-taking games.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][StitchCUDA] StitchCUDA: An Automated Multi-Agents End-to-End GPU Programing Framework with Rubric-based Agentic Reinforcement Learning</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/li26jc.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26jc/li26jc.pdf">PDF</a> · <a href="https://github.com/UMN-APEX-Lab/StitchCUDA">Code</a>
+Trains code-generation/repair skills and embeds them in multi-role compilation, correctness and performance loops for GPU programs.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MCCE] MCCE: A Framework for Multi-LLM Collaborative Search in Discrete Spaces with Similarity-Filtered Preference Learning</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/ran26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/ran26a/ran26a.pdf">PDF</a> · <a href="https://github.com/lzz-z/MCCE">Code</a>
+Alternates frozen API and trainable local models for molecular search, constructing DPO preferences from similar candidates.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][LLawCo] LLawCo: Learning Laws of Cooperation for Modeling Embodied Multi-Agent Behavior</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/zhou26i.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26i/zhou26i.pdf">PDF</a>
+Extracts readable cooperation rules from failures, annotates successful actions and fine-tunes embodied agents.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][CORE] CoRe: Collaborative Reasoning via Cross Teaching</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/mishra26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/mishra26a/mishra26a.pdf">PDF</a>
+Transfers correct same-question trajectories to unsuccessful partners during training, rewarding recovery and complementary exploration.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][PrivAct] PrivAct: Internalizing Contextual Privacy Preservation via Multi-Agent Preference Training</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/cheng26o.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/cheng26o/cheng26o.pdf">PDF</a> · <a href="https://github.com/chengyh23/PrivAct">Code</a>
+Propagates terminal privacy/utility feedback through branched role trajectories to construct verifier/refiner preferences.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Search-R2] Search-R2: Enhancing Search-Integrated Reasoning via Actor-Refiner Collaboration</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/he26o.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/he26o/he26o.pdf">PDF</a>
+Locates early search-trajectory deviations and regenerates prefixes during actor-refiner training, removing the refiner at deployment.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Retro-Expert] Retro-Expert: Collaborative Reasoning for Interpretable Retrosynthesis</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/li26gs.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26gs/li26gs.pdf">PDF</a> · <a href="https://github.com/MagixRab-ll/Retro-Expert">Code</a>
+Combines chemistry-specialist candidates with an LLM that selects, rejects or generates alternative retrosynthesis answers.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Debate2Create] Debate2Create: Robot Co-design via Multi-Agent LLM Debate</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/qiu26c.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiu26c/qiu26c.pdf">PDF</a> · <a href="https://github.com/kevinxqiu/debate2create">Code</a>
+Places robot morphology proposals, controller criticism and reward generation inside a simulator-based design loop.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MARS-SQL] MARS-SQL: A Multi-Agent Reinforcement Learning Framework For Text-To-SQL</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/yang26dh.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26dh/yang26dh.pdf">PDF</a> · <a href="https://github.com/YangHaolin0526/MARS-SQL">Code</a>
+Three 7B roles prune schemas, interactively generate SQL and validate trajectories. GRPO trains table/column grounding and a Think–Act–Observe generator using execution rewards. An SFT verifier ranks trajectories by the probability of generating Yes. The default uses eight generation trajectories and eight verification samples per trajectory.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MHGPO] End-to-End Optimization of LLM-Driven Multi-Agent Search Systems via Heterogeneous-Group-Based Reinforcement Learning</strong> [ACL2026] <a href="https://aclanthology.org/2026.acl-long.1399/">Paper</a> · <a href="https://aclanthology.org/2026.acl-long.1399.pdf">PDF</a>
+Rewriter, Reranker and Answerer share one LLM backbone. Terminal answer F1 is averaged backward through dependencies, then combined with role-format penalties. MHGPO computes relative advantages across grouped rollouts with different local inputs and removes the critic. IS retains homogeneous groups, FoF branches at the first role, RR randomizes the fork role, and FoF(os) adds terminal sampling.</p>
+</li>
+<li><p><strong>[2026-03 · first submission][CCPO / SEPO] Counterfactual Credit Policy Optimization for Multi-Agent Collaboration</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2603.21563">Paper</a> · <a href="https://arxiv.org/pdf/2603.21563">PDF</a> · <a href="https://github.com/bhai114/ccpo">Code</a>
+Uses removed-thinker counterfactuals or verifier-anchored self/peer evaluation to provide role-specific training signals.</p>
+</li>
+<li><p><strong>[2026-03 · first submission][C3 / Trace Is the State] The Trace Is the State: Exact Credit Assignment for LLM Agent Teams</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2603.06859">Paper</a> · <a href="https://arxiv.org/pdf/2603.06859">PDF</a> · <a href="https://github.com/EIT-EAST-Lab/C3">Code</a>
+Replaces messages at recoverable full-trace prefixes and compares independently continued alternatives to assign team credit.</p>
+</li>
+</ul>
+<h3 id="consensus-and-collective-behavior">Consensus and collective behavior</h3>
+<ul>
+<li><p><strong>[2026-11 · first submission][Communication in Games] Multi-Level Analysis of Communication in Multi-Agent LLM Games</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2611.40554">Paper</a> · <a href="https://arxiv.org/pdf/2611.40554">PDF</a>
+Communication can repair reciprocal cooperation in prisoner’s dilemmas while amplifying free riding in non-excludable public-goods games.</p>
+</li>
+<li><p><strong>[2026-11 · first submission][ZSC / CFD] Zero-Shot Coordination among LLM Agents</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2611.06409">Paper</a> · <a href="https://arxiv.org/pdf/2611.06409">PDF</a> · <a href="https://github.com/ahayler/zsc-llm-agents">Code</a>
+Separates self-play from unfamiliar-partner cross-play to expose incompatible communication conventions.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][Alignment Propagation] You Only Align Once: Propagating Cooperative Behaviors in Multi-Agent Systems through Seed Agents</strong> [EMNLP 2026] <a href="https://aclanthology.org/2026.emnlp-main.218/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.218.pdf">PDF</a> · <a href="https://github.com/arcarae/YOAO">Code</a>
+A few trained seed agents propagate cooperative behavior through discussion, with different coverage requirements in broadcast and bilateral environments.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][Tacit Coordination / Focal Points] Tacit Coordination of Large Language Models</strong> [Findings of EMNLP 2026] <a href="https://aclanthology.org/2026.findings-emnlp.2015/">Paper</a> · <a href="https://aclanthology.org/2026.findings-emnlp.2015.pdf">PDF</a> · <a href="https://github.com/EmanueleLM/focal-points">Code</a>
+Uses communication-free coordination games to test focal-point choices and the effect of additional reasoning.</p>
+</li>
+<li><p><strong>[2026-09 · first submission][Local / Global Agreement] Local Agreement Does Not Imply Global Consensus in LLM Panels</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2609.35885">Paper</a> · <a href="https://arxiv.org/pdf/2609.35885">PDF</a>
+Fifty-agent ring experiments separate local opinion order from global consensus and distinguish rewiring effects from reasoning effort.</p>
+</li>
+<li><p><strong>[2026-09 · first submission][Theory of Scene] Theory of Scene: Breaking the Symmetry Trap in Multi-Agent LLM Coordination</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2609.32939">Paper</a> · <a href="https://arxiv.org/pdf/2609.32939">PDF</a>
+Uses public roles and task coupling to coordinate simultaneous homogeneous agents without communication, distinguishing exclusive and joint goals.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Zero-cost Cooperation] More Capable, Less Cooperative? When LLMs Fail at Zero-Cost Collaboration</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/yadav26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/yadav26a/yadav26a.pdf">PDF</a>
+Automatic requesting and fulfillment separate cooperation choices from execution ability; incentive-free sharing still varies across models.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][CoopEval] CoopEval: Benchmarking Cooperation-Sustaining Mechanisms and LLM Agents in Social Dilemmas</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/tewolde26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/tewolde26a/tewolde26a.pdf">PDF</a> · <a href="https://github.com/Xiao215/CoopEval">Code</a>
+Crosses social dilemmas with cooperation-sustaining mechanisms to evaluate heterogeneous LLM populations.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][TDKPS] Detecting Perspective Shifts in Multi-Agent Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/bridgeford26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/bridgeford26a/bridgeford26a.pdf">PDF</a>
+Uses joint embeddings and permutation tests to track behavioral perspective changes across language agents.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Distance-based Debate] Beyond Correctness: Distance-Based Social Dynamics of Multi-Agent Debate</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/ha26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/ha26a/ha26a.pdf">PDF</a> · <a href="https://github.com/nokpil/socialLLM">Code</a>
+Uses metric answer spaces to distinguish corrections, new errors and still-incorrect revisions that move closer to truth.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Evolved Constitutions] Evolving Interpretable Constitutions for Multi-Agent Coordination</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/kumar26f.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/kumar26f/kumar26f.pdf">PDF</a>
+Evolves readable, prioritized behavioral rules for cooperation and competition.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Biased Consensus] Emergence of Biased Consensus in Multi-Agent LLM Debates</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/okawa26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/okawa26a/okawa26a.pdf">PDF</a> · <a href="https://github.com/phys-ai/llm-biased-consensus">Code</a>
+Models how small individual preferences become amplified consensus during finite-population debates.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][OG-MAR] Toward Culturally Aligned LLMs through Ontology-Guided Multi-Agent Reasoning</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/seo26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/seo26a/seo26a.pdf">PDF</a>
+Uses survey-derived ontologies to constrain value personas and evidence-prioritized aggregation.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][CyberJurors] CyberJurors: A Multi-Agent Simulation Task for E-Commerce Disputes Verdict</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/sun26v.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/sun26v/sun26v.pdf">PDF</a> · <a href="https://github.com/YanhuiS/CyberJurors">Code</a>
+Combines issue-driven evidence and precedent guidance in heterogeneous, multi-round e-commerce juror simulations.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Hanabi Cooperation] Sparks of Cooperative Reasoning: LLMs as Strategic Hanabi Agents</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/ramesh26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/ramesh26a/ramesh26a.pdf">PDF</a> · <a href="https://app.primeintellect.ai/dashboard/environments/mahesh-ramesh/hanabi/files/nees3rw1f786tt0ojf1ef9m9/hanabi.py">Code</a>
+Each seat in two- to five-player Hanabi is an independent LLM instance cooperating through legal clues and actions. Watson supplies basic state, Sherlock adds engine deductions and probabilistic reasoning prompts, and Mycroft asks each player to maintain its own deductions across turns. Action-rated data then supports 4B SFT or GRPO, with a mixed-backbone cross-play test.</p>
+</li>
+</ul>
+<h3 id="shared-memory-and-state">Shared memory and state</h3>
+<ul>
+<li><p><strong>[2026-12 · first submission][COS] Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2612.03504">Paper</a> · <a href="https://arxiv.org/pdf/2612.03504">PDF</a> · <a href="https://github.com/yiranz624/COS">Code</a>
+Represents orchestration as inspectable executable scripts, regenerating failed control flows while retaining sourced facts.</p>
+</li>
+<li><p><strong>[2026-11 · conference month][INMS] INMS: Memory Sharing for Large Language Model based Agents</strong> [AACL 2026] <a href="https://aclanthology.org/2026.aacl-long.108/">Paper</a> · <a href="https://aclanthology.org/2026.aacl-long.108.pdf">PDF</a>
+Shares rubric-approved question-answer memories across roles and updates retrieval, separating cross-role memory benefits from example-retrieval effects.</p>
+</li>
+<li><p><strong>[2026-11 · first submission][FIG-MAC] FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2611.33563">Paper</a> · <a href="https://arxiv.org/pdf/2611.33563">PDF</a>
+Retrieves inspiration from paper-question-solution graphs and organizes specialized agents to generate and review scientific hypotheses.</p>
+</li>
+<li><p><strong>[2026-11 · first submission][Evidence Handoff] Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2611.22245">Paper</a> · <a href="https://arxiv.org/pdf/2611.22245">PDF</a>
+Tracks conflicting facts from reading through worker reports, lead synthesis and final output to locate information loss.</p>
+</li>
+<li><p><strong>[2026-11 · first submission][CRT] Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2611.41382">Paper</a> · <a href="https://arxiv.org/pdf/2611.41382">PDF</a>
+Moves shared-memory write arbitration into a replayable layer that can preserve unresolved conflicts.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][Gated-Memory Routing] Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems</strong> [EMNLP 2026] <a href="https://aclanthology.org/2026.emnlp-main.1735/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.1735.pdf">PDF</a>
+Jointly learns memory writing/retrieval, role/model selection and stopping, with parameter-weighted tokens as the main cost proxy.</p>
+</li>
+<li><p><strong>[2026-10 · first submission][ScaleMAS] Scaling Multi-Agent Intelligence with Substrate-Centric Coordination</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2610.16120">Paper</a> · <a href="https://arxiv.org/pdf/2610.16120">PDF</a>
+Coordinates asynchronous teams through a citation-linked shared message store and bounded retrieval, reducing repeated broadcast reading.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][LatentMem] LatentMem: Customizing Latent Memory for Multi-Agent Systems</strong> [EMNLP 2026] <a href="https://aclanthology.org/2026.emnlp-main.457/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.457.pdf">PDF</a> · <a href="https://github.com/KANABOON1/LatentMem">Code</a>
+Trains a composer to produce role-specific latent memories from collaboration traces, reducing textual experience overload.</p>
+</li>
+<li><p><strong>[2026-10 · first submission][AMU / Lineage Governance] Lineage-Aware Memory Governance: A Derivation-Gated Framework for Privacy-Preserving Column-Level Access Control in Enterprise AI Agents</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2610.07258">Paper</a> · <a href="https://arxiv.org/pdf/2610.07258">PDF</a>
+Carries sensitive-column derivation lineage into shared-memory access gates and explicitly exposes conflicting metric definitions.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][COLLABMEM] COLLABMEM: A Diagnostic Benchmark for Collaborative Memory Operations in Multi-Agent LLM Systems</strong> [EMNLP 2026] <a href="https://aclanthology.org/2026.emnlp-main.1194/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.1194.pdf">PDF</a> · <a href="https://github.com/NLPerWS/COLLABMEM">Code</a>
+The benchmark fixes the team trace, target role, answerer and judge while varying only memory views, diagnosing sharing, consistency, access, routing, conflicts and compression. TMS-GRAPH++ filters graph edges by role, retains writers and historical values, and marks [CURRENT] using authority metadata. Its specialist registry is exposed only for routing probes.</p>
+</li>
+<li><p><strong>[2026-10 · conference month][DCA] Dynamic Context Allocation for Concurrent Multi-Agent LLMs</strong> [EMNLP2026] <a href="https://aclanthology.org/2026.emnlp-main.1785/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.1785.pdf">PDF</a>
+Before concurrent Workers act, a Context Allocator edits a shared board through WRITE, UPDATE, DELETE and SCOPE. Slots store content and role visibility; least-recently-edited eviction maintains slot capacity, and a deterministic interface appends Worker actions and environment feedback. The main MAGRPO setting jointly trains Allocator and Workers; frozen Workers form a separate ablation.</p>
+</li>
+<li><p><strong>[2026-09 · first submission][AIM / MUMBench] AIM: A Privacy-Aware Interoperable Memory Framework for Multi-Agent Multi-User LLM Systems</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2609.12320">Paper</a> · <a href="https://arxiv.org/pdf/2609.12320">PDF</a>
+Evaluates multi-user public/private memory CRUD, visibility and retrieval as separate operations.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][EvoCF] EvoCF: Multi-Agent Collaboration via Agentic Memory-Driven Evolutionary Counterfactual Planning</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/chi26b.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/chi26b/chi26b.pdf">PDF</a>
+Extracts symbolic constraints from failures and uses memory-constrained counterfactual plan mutations to improve embodied team allocation.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Tact / TRM] Great Minds Think Alike: Contextual Tacit Communication for Decentralized LLM-Agent Cooperation</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/pei26d.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/pei26d/pei26d.pdf">PDF</a>
+Distills centrally diagnosed coordination failures into retrieved rule memories for decentralized execution without dialogue.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MonoScale] MonoScale: Scaling Multi-Agent System with Monotonic Improvement</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/shao26e.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/shao26e/shao26e.pdf">PDF</a>
+Familiarizes routing with new agents and conservatively updates experience memories to reduce expansion-induced regressions.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][MOSAIC] Mosaic: Runtime-Efficient Multi-Agent Embodied Planning</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/panchal26b.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/panchal26b/panchal26b.pdf">PDF</a>
+Uses agent-relative memories for action proposals and integer programming to select jointly feasible embodied actions.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][E-mem] E-mem: Multi-Agent Based Episodic Context Reconstruction for LLM Agent Memory</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wang26ee.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ee/wang26ee.pdf">PDF</a> · <a href="https://github.com/dog-last/E-mem">Code</a>
+Retains overlapping original passages, activates small models through multiple retrieval routes and supplies timestamped evidence to a lead model.</p>
+</li>
+<li><p><strong>[2026-07 · first submission][StateFuse] StateFuse: Deterministic Conflict-Preserving Memory for Multi-Agent Systems</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2607.05844">Paper</a> · <a href="https://arxiv.org/pdf/2607.05844">PDF</a> · <a href="https://github.com/nZiben/statefuse">Code</a>
+Adds explicit conflicts, semantic retractions and read-only arbitration projections to deterministic operation-set memory merging.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][Learning to Share] Learning to Share: Selective Memory for Efficient Parallel Agentic Systems</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/fioresi26a.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/fioresi26a/fioresi26a.pdf">PDF</a>
+Learns admission control for selectively sharing intermediate results within parallel agent tasks.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][DataSeer] DataSeer: A Manager-Centric Collaborative Multi-Agent Framework with Multi-Branch Reasoning for Automated Insight Discovery</strong> [ACL 2026 Findings] <a href="https://aclanthology.org/2026.findings-acl.787/">Paper</a> · <a href="https://aclanthology.org/2026.findings-acl.787.pdf">PDF</a>
+A Manager maintains short-term execution observations and long-term plans/reflections, retrieves memories for the Planner and rewrites action prompts. The Planner revises subgoals; the Executor resets its history for each subgoal. The Manager synthesizes two discovery branches, and later branches may consume earlier findings.</p>
+</li>
+</ul>
+<h3 id="domain-collaboration-and-model-complementarity">Domain collaboration and model complementarity</h3>
+<ul>
+<li><p><strong>[2026-10 · conference month][Agent-as-Peer-Debriefer] Agent-as-Peer-Debriefer: A Multi-Agent Framework with Perspective-Based Refinement for Qualitative Analysis</strong> [EMNLP2026] <a href="https://aclanthology.org/2026.emnlp-main.369/">Paper</a> · <a href="https://aclanthology.org/2026.emnlp-main.369.pdf">PDF</a> · <a href="https://github.com/NenRinCake/Agent-as-Peer-Debriefer">Code</a>
+A Hierarchical Coding Agent generates codes, sub-themes and themes with explanations and a single-pass reflection memo. Three independent Peer-Debriefing Agents use Theory, Data and Applied perspectives to Keep, Rename, Reassign, Merge or Split the structure. Each stage offers three alternative refinements. Experiments isolate each perspective; mixed-stage choices and multi-agent debate remain future work.</p>
+<figure class="paper-figure"><p class="figure-image"><a href="assets/figures/peer-debriefer-fig-04.png"><img alt="Retain model–dataset conditions when selecting a perspective" decoding="async" height="532" loading="lazy" src="assets/figures/peer-debriefer-fig-04.png" width="1824"/></a></p>
+<p class="figure-caption"><strong>Retain model–dataset conditions when selecting a perspective.</strong> Agent-as-Peer-Debriefer Figure4 compares the baseline with the best perspective selected separately from full results for each model–dataset pair. The complete ScrumRQ1,ScrumRQ2 and UCSB panels retain match rates;read them alongside all perspectives and the researcher selection rule.</p>
+<p class="figure-credit">Figure 4 · Zhimin Lin et al. · <a href="https://aclanthology.org/2026.emnlp-main.369/">Paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</figure>
+</li>
+<li><p><strong>[2026-07 · conference month][HetMedAgent] Why Specialist Models Still Matter: A Heterogeneous Multi-Agent Paradigm for Medical Artificial Intelligence</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wang26cb.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26cb/wang26cb.pdf">PDF</a>
+Organizes specialist medical findings/confidence for LLM synthesis and uncertainty-sensitive human escalation.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][BACO] Optimizing Diversity and Quality through Base-Aligned Model Collaboration</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/wang26jo.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26jo/wang26jo.pdf">PDF</a> · <a href="https://github.com/YichenZW/base-align-collab">Code</a>
+Switches between base/aligned models by uncertainty and token category to control generation diversity and quality.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][BFS-Prover-V2] BFS-Prover-V2: Scaling up Multi-Turn Off-Policy RL and Multi-Agent Tree Search for LLM Step-Provers</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/xin26d.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/xin26d/xin26d.pdf">PDF</a> · <a href="https://github.com/ByteDance-Seed/BFS-Prover-V2">Code</a>
+Uses planner-decomposed Lean lemmas, competing provers and shared accepted proofs in multi-agent theorem search.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][AutoMS] AutoMS: Multi-Agent Evolutionary Search for Cross-Physics Inverse Microstructure Design</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/zhao26bh.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bh/zhao26bh.pdf">PDF</a> · <a href="https://github.com/tuple1126/AutoMS">Code</a>
+Separates semantic objectives from cross-physics numerical search, combining generative models and finite-element feedback for inverse design.</p>
+</li>
+<li><p><strong>[2026-07 · conference month][EngiAgent] EngiAgent: Fully Connected Coordination of LLM Agents for Solving Open-ended Engineering Problems with Feasible Solutions</strong> [ICML 2026] <a href="https://proceedings.mlr.press/v306/zhou26bx.html">Paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26bx/zhou26bx.pdf">PDF</a> · <a href="https://github.com/AI4Engi/EngiAgent">Code</a>
+Separately checks engineering semantics, constraints and numerical feasibility, routing failures back to the appropriate roles.</p>
+</li>
+<li><p><strong>[2026-06 · first submission][KG-MoA Summarization] A Training-Free Mixture-of-Agents Framework for Multi-Document Summarization using LLMs and Knowledge Graphs</strong> [arXiv 2026] <a href="https://arxiv.org/abs/2606.03867">Paper</a> · <a href="https://arxiv.org/pdf/2606.03867">PDF</a>
+Combines extraction, knowledge-graph community summaries and self-refined summaries using metadata and consistency signals.</p>
+</li>
+</ul>
+<h2 id="resources">Resources</h2>
+<ul>
+<li><p><a href="benchmarks.html">benchmarks</a></p>
+</li>
+<li><p><a href="collaboration-evaluation.html">collaboration-evaluation</a></p>
+</li>
+<li><p><a href="communication.html">communication</a></p>
+</li>
+<li><p><a href="credit-assignment.html">credit-assignment</a></p>
+</li>
+<li><p><a href="development.html">development</a></p>
+</li>
+<li><p><a href="evaluation.html">evaluation</a></p>
+</li>
+<li><p><a href="implementation.html">implementation</a></p>
+</li>
+<li><p><a href="mechanism-diagnostics.html">mechanism-diagnostics</a></p>
+</li>
+<li><p><a href="memory-state.html">memory-state</a></p>
+</li>
+<li><p><a href="orchestration.html">orchestration</a></p>
+</li>
+<li><p><a href="paper-notes.html">paper-notes</a></p>
+</li>
+<li><p><a href="research-map.html">research-map</a></p>
+</li>
+<li><p><a href="scientific-discovery.html">scientific-discovery</a></p>
+</li>
+<li><p><a href="scope.html">scope</a></p>
+</li>
+<li><p><a href="timeline.html">timeline</a></p>
+</li>
+<li><p><a href="training.html">training</a></p>
+</li>
+<li><p><a href="release-access.html">release-access</a></p>
+</li>
+</ul>
+</main></body></html>

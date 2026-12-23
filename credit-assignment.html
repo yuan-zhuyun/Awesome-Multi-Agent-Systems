@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>credit-assignment</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><p><a href="README.html">Papers</a></p>
+<h1 id="credit-updated-objects-rewards-and-counterfactuals">Credit: updated objects, rewards and counterfactuals</h1>
+<p>Prompt edits, graph updates and model training optimize different objects. Identify outcome rewards, judge proxies and independent counterfactuals, with search, training and deployment costs separate.</p>
+<table>
+<thead>
+<tr>
+  <th>Work</th>
+  <th>Mechanism</th>
+  <th>Experimental comparison</th>
+  <th>Reported results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://arxiv.org/abs/2502.02533">MASS</a></td>
+  <td>MIPRO optimizes instructions/examples. Relative module gains define softmax sampling, rejecting out-of-budget choices among ten sampled topologies. A predefined summarize-reflect-debate-aggregate order precedes global prompt optimization.</td>
+  <td>Main Gemini1.5 Pro/Flash-002; at most10 agents and 4096 output tokens each; three examples, ten instruction candidates and ten rounds. Topologies are validated three times and tests repeat three times. AFlow uses Claude optimization with Gemini execution.</td>
+  <td>Pro/Flash means78.79/74.30. Pro MuSiQue51.40 versus debate46.00; Flash43.67 trails debate46.27 and ADAS48.81. Some locally optimized reflection/summary modules still reduce scores.</td>
+  <td>A10-agent cap does not match tokens exactly. Search/prompt-optimization costs are additional; fixed assembly order restricts the space. Different task metrics do not define a universal quality ranking.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/wu26bp.html">TRUCE</a></td>
+  <td>Protocol rounds/stages segment trajectories. An LLM assigns natural-language outcome credit, maps suggestions to readable policy units, clusters similar advice and applies highly supported edits while roles/structure stay fixed.</td>
+  <td>GPT-4o-mini execution/GPT-4o optimization or Qwen32B execution/235B optimization use at most five optimization rounds. Training, validation and tests are separate; evaluation additionally uses GPT-4o.</td>
+  <td>The GPT group's mean TS changes 63.36 to 69.00 and CS 80.28 to 88.27. Qwen MBPP regresses from 92.30 to 91.00 despite gains in other code columns.</td>
+  <td>Natural-language credit is a trajectory-attribution proxy. Optimizer capability and offline rounds add costs. Task/collaboration scores require separate scientific or software validation before practical-use claims.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2605.30227">Temporal–Structural Credit</a></td>
+  <td>Fixed roles/rounds/aggregation positions receive judge-based role and round credit. Alternating local edits target low-credit role prompts and aggregation prompts after DSPy initialization.</td>
+  <td>Qwen2.5-7B, Llama3-8B and Gemma7B use one hundred optimization questions per dataset and fixed non-overlapping tests. Task-specific prompt search leaves backbone weights frozen.</td>
+  <td>Llama-Debate MedMCQA rises 55.13 to 64.63, but GPQA falls 39.75 to 36.75 and AQuA 53.16 to 52.30. Qwen-DyLAN GPQA falls 32.83 to 32.37.</td>
+  <td>Specific table regressions qualify the prose's universal-improvement claim. One hundred prompt-search questions constitute optimization. Parsing the first standalone A/B/C/D can be affected by rationale text. Judge credit is separate from exact gradients or causal contributions.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.21563">CCPO / SEPO</a></td>
+  <td>Think–Solve compares a Thinker with an independent Solver-only path; the Solver also uses a fusion signal. SEPO self/peer rubric scores allocate credit while external positive/negative verification remains dominant. GRPO or GSPO can be used.</td>
+  <td>Science uses v5 dated 2026-06-11. Training on MATH7.5K uses six A800s and one run. Counterfactual calls add computation beyond the comparator.</td>
+  <td>Qwen7B GRPO MATH500 changes 75.4 to 77.6, while AMC2023 changes 57.5 to 45.0. Training takes 11.57 versus 15.24 hours, about 31.7% more.</td>
+  <td>An unbiased baseline needs counterfactual independence; variance reduction additionally depends on proximity to the optimal baseline. Clipping differs from a strict KL constraint. Removing the Thinker does not define symmetric Shapley credit or the same Solver counterfactual. Theory does not establish actual GRPO convergence.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/cheng26o.html">PrivAct</a></td>
+  <td>Generation, verification and revision each branch four ways. An LLM checks sensitive-item leaks at leaves. Any leak triggers negative reward, penalizing utility obtained through disclosure; leak-free leaves receive utility reward. Node thresholds create DPO preferences.</td>
+  <td>PrivacyLens splits 394 training/99 held-out items. Four backbones use data collected by an 8B model also for 1B/4B training. Tests sample ten times. Different reward settings retrain separate frontier points; Mistral7B judges.</td>
+  <td>Mistral at b2=.3 has mean leakage 11.414% versus AIFC 23.737%, with utility .863 versus .869. Llama1B at b2=.45 has leak@10 60.606%, above PPE 57.576%.</td>
+  <td>A privacy-first reward does not prove zero model leakage. Bounded branches, ninety-nine held-out items and model judges limit extrapolation. Mean leakage and leak@10 have different denominators; single settings do not universally dominate. ConfAIde E is an error rate, so lower is better.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/mishra26a.html">CORE</a></td>
+  <td>Two micro-sampling stages first draw two independent outputs per model, then one output prompted with a correct strategy block. Answer stripping and hint dropout reduce leakage. Correct/partial scores, trajectory differences and rescue bonuses feed group normalization.</td>
+  <td>Qwen3B+4B and Phi4-mini+Ministral3B use LoRA, at most one thousand training examples per dataset and hint-free tests. MATH/AIME/GPQA use custom 80/20 splits.</td>
+  <td>Qwen GSM8K Team Pass@2 is 99.54 versus independently trained SD-E² oracle 87.20. Three-model AIME majority selection gives 81.20 versus oracle 82.60.</td>
+  <td>Team Pass@2 uses two outputs per model, doubling total candidates relative to one model. It measures correct-answer existence. Include extra sampling/hint/exploration costs. Prose hint probability .75 conflicts with configuration .5, requiring implementation-specific selection.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/he26u.html">Strat-Reasoner</a></td>
+  <td>Structured reports predict past opponent intent, its prediction of self, one's own intent and next actions. Centralized training reads opponent reports/actions. Judge similarities are normalized over same-turn micro-samples and combined with cumulative-return advantages.</td>
+  <td>Qwen3-4B trains in two-player self-play; each evaluation category exceeds five hundred games. Extra micro-rollouts cover only the current turn and share the main trajectory's opponent response, without separate counterfactual futures.</td>
+  <td>MiniHanabi rises 58.47 to 80.19, above MARSHAL 77.14. As second player against MCTS1000, 73.12 is below MARSHAL 81.22.</td>
+  <td>Opponent chain-of-thought is a self-report. Scoring all micro-rollouts against a fixed observed action is a training proxy, separate from exact counterfactual value. Match player order and training sequence; judging and micro-sampling add costs.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.19677">GoAgent</a></td>
+  <td>GPT-4 proposes sixteen candidate groups encoded with MiniLM. A GRU selects groups and incoming edges. Smaller successful search graphs become teachers for teacher forcing and conditional Gaussian KL training.</td>
+  <td>GPT-4o-20240806 executes/aggregates for up to three rounds, with forty or sixty training queries per dataset. Exploratory graph execution and group-pool construction add offline costs.</td>
+  <td>MMLU is 91.50 versus ARG 89.54; GSM8K 95.30 versus 94.37. GSM tokens fall from 4.1M to 3.4M, but MMLU 190K exceeds a fixed Chain's 170K.</td>
+  <td>CIB compresses topology-prediction features, distinct from filtering runtime message content. Fixed within-group templates constrain search. Few unique training queries can still require many graph executions. Tested attacks leave universal message-safety claims unestablished.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/fang26d.html">GAPG / Device–Cloud</a></td>
+  <td>Local agents answer or request help through unknown. Cloud outputs are cached by prompt independently of local reasoning. Independent local correctness earns more than cloud-assisted correctness. A 1/(G−1) correction adjusts the group-mean baseline.</td>
+  <td>Fixed DeepSeek-R1 cloud support serves local Qwen1.5/3B or Llama1/3B. Main comparisons cap cloud requests at 30%, sending excess back locally. Only local tokens update; training cloud calls are cached.</td>
+  <td>Qwen1.5B's five-set mean is 66.7 versus two-stage Router 60.8; retained-subset accuracy is 55.8 versus 49.3. Raising cloud budgets from twenty to fifty lowers raw local accuracy from 55.1 to 41.3.</td>
+  <td>Retained-subset gains include selective offloading of difficult questions. Evaluation truncation helps enforce request limits; training filters alone do not guarantee them. Fewer local tokens leave total cloud costs unresolved.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.06859">C3 / Trace Is the State</a></td>
+  <td>At a fixed behavior-policy version, alternative messages branch from the same decision point and independently continue to terminal rewards. A continuation-count-weighted leave-one-out baseline trains PPO. Results use v4's complete trajectory-state definition.</td>
+  <td>Frozen-model estimator audits cover two to ten decision points with Qwen3-4B/8B. Main training has two roles and eight terminals per example in a 2×4 tree, five training seeds and a 512-generation cap. A separate 2048-cap condition uses single-model repeated sampling.</td>
+  <td>Four continuations correlate .69 with a sixteen-continuation independent reference, versus trained critic .29. MATH500 gives 82.8±.6 versus MAGRPO 74.5±.4. The 2048 setting uses 37% fewer training tokens than MAPPO.</td>
+  <td>Unbiasedness requires all relevant tool/memory/routing state recorded or conditionally resampled, independent alternatives/continuations and nonadaptive counts. The variance formula assumes a single-decision budget and equal variance; deeper trees dilute fixed totals. Ten-role split-half reliability is only .01. Guarantees target the supplied terminal reward.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/fioresi26a.html">Learning to Share</a></td>
+  <td>A shared bank stores summary keys and raw-output values. Orchestrators select keys then retrieve values. Frozen embeddings project into a .6B admission controller trained with final/first-team outcomes, retrieval-use rewards and sparsity penalties.</td>
+  <td>Three Magentic-One teams each take thirty steps using Qwen3-32B or GPT-5.1. Controller LoRA trains only on thirty-three AssistantBench development questions, testing 181; GAIA's 165 validation questions receive no training.</td>
+  <td>GPT-5.1 AssistantBench changes 24.0 to 26.7 and 1389 to 882 seconds. GAIA changes 47.9 to 49.1; sharing everything lowers it to 44.2.</td>
+  <td>The bank is temporary within a task. Retrieval selection proxies utility without identifying causal contribution. Printed speed percentages differ from raw seconds, so use raw times. GAIA time is 781 seconds in Table 1 and 792 in Table 2; preserve table-specific figures.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/he26o.html">Search-R2</a></td>
+  <td>An Actor and Meta-Refiner share weights; a Discriminator accepts/refines and a Trimmer selects cut points. Correctness-gated information-density rewards and meta-actions train through GRPO.</td>
+  <td>Qwen7B/32B and Qwen3-8B train for three hundred steps with 512 prompts and five rollouts, up to four search rounds and normally one revision. Retrieval uses 2018 Wikipedia/E5 top-three. Deployment uses only the Actor.</td>
+  <td>Qwen7B mean is 40.4 versus Search-R1 35.0; Bamboogle 46.2 versus 36.0. The 32B mean is 50.8 versus 45.6.</td>
+  <td>Collaboration occurs during training, with single-Actor deployment. Process reward remains zero for wrong final answers. Cut points are attribution proxies. The prose omits the original-policy term from a revision-gain decomposition and overstates an iff covariance condition; experimental comparisons do not establish the learned refiner's theoretical guarantee. Include extra judging/revision costs.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="interfaces-budgets-and-evaluation-conditions">Interfaces, budgets and evaluation conditions</h2>
+<table>
+<thead>
+<tr>
+  <th>Study</th>
+  <th>Mechanism</th>
+  <th>Protocol</th>
+  <th>Results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.1399/">MHGPO</a></td>
+  <td>Rewriter, Reranker and Answerer share one LLM backbone. Terminal answer F1 is averaged backward through dependencies, then combined with role-format penalties. MHGPO computes relative advantages across grouped rollouts with different local inputs and removes the critic. IS retains homogeneous groups, FoF branches at the first role, RR randomizes the fork role, and FoF(os) adds terminal sampling.</td>
+  <td>Llama3.1-8B-Instruct receives one epoch of RL on90,447 HotpotQA questions, without task-specific SFT warm-up: batch512,176 steps, default group4 and RR probabilities(.7,.1,.2). Retrieval fixes Wikipedia and Contriever; hardware is eight80GB H100 GPUs. A fixed500-question validation subset is evaluated every five steps. Role-training and reward ablations report three random seeds.</td>
+  <td>HotpotQA F1 is50.858 for FoF(os),46.400 for MAPPO and21.452 for the untrained MAS; FoF(os) reaches40.368/22.677 on2Wiki/MuSiQue. RR yields49.724/39.388/21.144. Removing format penalties lowers RR F1 from49.72 to45.14 and raises invalid selections from0.01% to2.80%. Training only the FoF Answerer yields29.027 versus49.534 for joint training.</td>
+  <td>Global rewards and homogeneous/heterogeneous grouping jointly change optimization; role ablations should retain interface-format controls. FoF(os) uses additional terminal rollouts, so compare performance and training cost separately. Equivalence to single-context GRPO assumes parameter sharing, deterministic prompt construction and strong context sufficiency; it is an idealized anchor when local prompts compress history. Rising within-group similarity accompanies validation gains but does not rule out entropy collapse or establish larger-team generalization.</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

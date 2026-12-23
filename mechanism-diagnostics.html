@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>mechanism-diagnostics</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><p><a href="README.html">Papers</a></p>
+<h1 id="mechanism-diagnosis-and-complete-costs">Mechanism diagnosis and complete costs</h1>
+<p>Measure task benefit, task-specific message use and complete cost in that order. Capacity, shorter outputs, consensus and correctness occupy different evidence levels.</p>
+<table>
+<thead>
+<tr>
+  <th>Work</th>
+  <th>Diagnostic target</th>
+  <th>Mechanism</th>
+  <th>Experimental comparison</th>
+  <th>Reported results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.1248/">Interlat</a></td>
+  <td>Efficiency of the hidden-state transfer interface</td>
+  <td>Attention/projector adapters feed sender hidden states into the actor. Task cross-entropy, matched/mismatched separation and text-plan alignment support a token-to-latent curriculum; after freezing the receiver, the sender learns shorter latent prefixes.</td>
+  <td>ALFWorld20-step cap; Qwen2.5-7/0.5B Base and Llama3.1-8B Base actors, Instruct planners and trained Qwen-to-Llama transfer. Five-percent validation, three runs; compression lr5e-5/actor1e-5.</td>
+  <td>Qwen7B unseen65.42 versus Text62.44. Overall MATH36.88 trails full CoT38.35, while level5 gives 15.80 versus 15.05. Eight-latent training gives 60.45 unseen versus full65.42. 9.19 to 0.20s measures message generation.</td>
+  <td>Requires weight/hidden access and dedicated training; short messages can lower success. Raw numerical capacity does not prove preservation of all task information. The cited24-fold timing concerns messages, not the complete environment task.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a></td>
+  <td>Utility of same-backbone cross-role KV transfer</td>
+  <td>Constructs one-time linear alignment from the output-embedding pseudoinverse and input embeddings. Hidden thoughts recur continuously; each successor concatenates previous layerwise KV, with text emitted only by the final agent. Sequential four-role and hierarchical expert structures are tested.</td>
+  <td>Qwen3-4/8/14B and Llama3-3/8B;0/10/20/40/80 latent-step tuning, three-run means, eight A10080GB. Matched TextMAS/single structures and HF/vLLM comparisons.</td>
+  <td>Sequential Qwen3-14B HumanEval+86.5 versus Text81.1; ARC-C95.6 trails 95.9. Qwen3-4B GSM8K88.2 trails 89.8. Hierarchical14B AIME25 66.7 ties TextMAS.</td>
+  <td>Direct KV transfer requires compatible backbones/cache formats and does not ensure semantic or factual preservation. Appendix B.3's representation-capacity lower bound does not establish a general computational speed upper bound; empirical timings retain their tested scope.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2612.03355">LatentCommBench</a></td>
+  <td>Receiver sensitivity to task-specific message content</td>
+  <td>Seven methods use shared-input and private-evidence protocols. Fixed questions, bridges and workflows receive zero, equal-norm Gaussian or other-question messages; repeated sampling supplies an answer-flip noise reference.</td>
+  <td>Qwen3-1.7B/4B run BF16 on two A10080GB GPUs with batch thirty-two, two or four agents and forty latent steps. Private-evidence CacheBack gets query feedback; other senders are query-blind.</td>
+  <td>Two-agent text averages 81.27 versus DenseComm 69.45 with about 12700-fold payload. On 512 questions, masking old latent states changes LatentMAS from 36.46 to 72.01.</td>
+  <td>Displayed means differ by 11.82 points; the abstract's 11.81 reflects precision differences. GPU seconds per sample differ from single-request wall latency. A full-context single agent has different private-information access. Interventions cover tested models/budgets and do not directly evaluate Interlat.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2612.03355">LatentCommBench</a></td>
+  <td>Interference from old latent context</td>
+  <td>Seven methods use shared-input and private-evidence protocols. Fixed questions, bridges and workflows receive zero, equal-norm Gaussian or other-question messages; repeated sampling supplies an answer-flip noise reference.</td>
+  <td>Qwen3-1.7B/4B run BF16 on two A10080GB GPUs with batch thirty-two, two or four agents and forty latent steps. Private-evidence CacheBack gets query feedback; other senders are query-blind.</td>
+  <td>Two-agent text averages 81.27 versus DenseComm 69.45 with about 12700-fold payload. On 512 questions, masking old latent states changes LatentMAS from 36.46 to 72.01.</td>
+  <td>Displayed means differ by 11.82 points; the abstract's 11.81 reflects precision differences. GPU seconds per sample differ from single-request wall latency. A full-context single agent has different private-information access. Interventions cover tested models/budgets and do not directly evaluate Interlat.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/kim26ba.html">MAS Component Attribution</a></td>
+  <td>Independent benefit of roles versus more computation</td>
+  <td>Sixteen configurations toggle single-agent iteration, an Explorer/Builder/Evaluator pipeline, experiment logs, explicit plans and retrieval. Additional iteration counts support cost-stratified comparisons.</td>
+  <td>Seventy-five MLE-Bench and twenty-five K-LIVE tasks use three seeds and twenty-four A100 hours per run. DeepSeek-V3.2 is primary, with the configuration extended to three backbones. Of 4800 planned runs, 3973 execute successfully.</td>
+  <td>Ten-round single-agent scores are 52.4/81.3. A fixed-role pipeline scores 44.1/72.8 while using about 7.4M versus 3.5M tokens. Removing iteration gives 18.7/47.2.</td>
+  <td>The two benchmarks use different metrics. Cost stratification differs from randomized equal-budget control. Failed execution and deadline proxies introduce selection/contamination risks. Findings concern these specific organizations.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/qiao26a.html">UMAD</a></td>
+  <td>Absorption of complementary information by weaker partners</td>
+  <td>Group answer entropy is decomposed into between-member distribution differences and within-member entropy. Training adjusts advantages using token negative log probabilities and rewards responses that improve a peer's next-round correctness.</td>
+  <td>Two-agent teams are homogeneous Qwen2.5-3B or heterogeneous with Qwen3-4B. Training uses 7500 MATH questions for two rounds; evaluation uses five rounds and five seeds.</td>
+  <td>The weaker heterogeneous agent's five-round mean changes 54.8 to 66.5. The stronger agent changes only 65.7 to 65.8; its AMC2023 71.7 is below zero-shot 75.0.</td>
+  <td>Entropy components operationalize answer distributions. They are separate from irreducible label noise, and the reward does not directly compute mutual information. Complementarity assumptions condition the information-gain account. Keep individual and team endpoints separate.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.22245">Evidence Handoff</a></td>
+  <td>Retention of both conflict endpoints across handoffs</td>
+  <td>Seventy-three numerical-conflict pairs are inserted into documents. None/Optional/Required delegation is compared, separating Same-source fact pairs from Split pairs assembled from multiple contributors.</td>
+  <td>Eleven HarveyLAB tasks run twice per model/strategy, totaling 198 executions. Common dollar allowances include leads, workers and compaction, excluding judges. Actual spending is about .95–1.02 times the allowance.</td>
+  <td>Required delegation raises merged-source Pair Recall from 50.2 to 68.7%, but conflict identification falls 16.2 to 13.2%. Optional delegation reaches 24.2%. Of 301 complete fact pairs read, only 106 enter worker reports.</td>
+  <td>Required delegation also changes document partitioning and lead source access. Matched source groups are observational conditions. Conflicts cluster within eleven tasks, and human inspection questions three semantic-judge labels.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.41382">CRT</a></td>
+  <td>Abstention as the source of fewer wrong overwrites</td>
+  <td>Source-signature checks, oscillation freezes and path locks govern claims. Recency decay, evidence-validated confidence and domain-specific external trust resolve conflicts; close scores abstain. Model self-confidence is not used.</td>
+  <td>Three frozen claim sets replay identical policies. QACC fixes both recency/trust at .5. Concurrency is tested separately; the paper describes code/claim release as pending publication.</td>
+  <td>QACC erroneous overwrites fall 12.19 to 3.92%, while coverage falls 89.49 to 20.61%. MSM selective accuracy rises 58.83 to 69.17 as strict accuracy falls 56.80 to 39.93.</td>
+  <td>Selective-accuracy improvement is significant only on MSM; two-proportion tests leave instance pairing unused. Determinism applies to equal-order serial replay; concurrent active/pending labels can change. Source type and saved abstentions leave factual truth unresolved.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/panchal26b.html">MOSAIC</a></td>
+  <td>State/constraint effects on replanning</td>
+  <td>Agent-centric semantic memory retains off-screen targets in relative coordinates. LLM proposals feed an ILP enforcing eligibility, exclusive resources, joint-task staffing and collision constraints while penalizing cycles, stagnation and imbalance.</td>
+  <td>Thirty-six AI2-THOR tasks and search-and-rescue use a common per-step budget. ASM/ILP ablations stay inside the same framework; single-call ReAct and multi-call LLaMAR remain separate. Reliable localization is assumed.</td>
+  <td>AI2-THOR LLaMAR success changes .59 to .69, time 757.9 to 554.1 seconds and tokens 1472K to 1364K. ReAct success changes .44 to .51 while tokens increase 649K to 724K.</td>
+  <td>ILP feasibility applies to encoded states/candidates; perception correctness and globally optimal planning remain conditional. The single-call condition increases token costs. Simulation results require separate real-robot validation.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.457/">LatentMem</a></td>
+  <td>Training/inference return of role-conditioned latent experiences</td>
+  <td>An experience bank retrieves the top trajectory. A role-conditioned composer emits eight latent tokens into embeddings. LMPO propagates task correctness through the frozen backbone to update composer LoRA.</td>
+  <td>Qwen3-4B/Llama3.1-8B use 40580 AutoGen/MacNet trajectories across four domains. Composer training takes about two H200s for fifteen hours, one epoch. Retrieval is top-one with eight latent tokens; CAMEL/DyLAN provide additional tests.</td>
+  <td>Formal EMNLP Table 1 gives Qwen AutoGen mean 53.61 to 62.75, PDDL 16.39 to 23.49 and unseen CAMEL mean 53.22 to 61.12. DyLAN-TriviaQA time rises from 21700 to 31500 seconds versus no memory.</td>
+  <td>Frozen backbone weights leave composer training and experience collection costs. Embedding/gradient access is required. Savings versus textual memory do not imply savings versus no memory. Adding bank entries is separate from online composer-parameter updates.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2607.05844">StateFuse</a></td>
+  <td>Decision effects of preserving conflicts</td>
+  <td>Immutable operation sets merge by union. claim_id retracts exact claims; claim_ref retracts across replicas using deterministic predicate contracts, including suppressing claims arriving after retractions. Resolvers change projections while preserving base history.</td>
+  <td>A 282-question MemoryAgentBench conflict subset, fifty deterministic synthetic agent loops with matched validation budgets and thirteen retraction-handle tasks. Main evidence does not include a live-LLM endpoint comparison.</td>
+  <td>Aggressive StateFuse, flat multivalue and Collapsed all reach 97.5% accuracy. Conservative StateFuse and flat multivalue both reach 64.9%, with conflict recall 100%.</td>
+  <td>The union is an existing CRDT join. Surface conflict, calibration and factual correctness are separate. Controlled loops leave deployment behavior untested; authentication is distinct from Byzantine fault tolerance. Compaction preserves current projections, not arbitrary future historical analyses.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2606.18829">GateMem</a></td>
+  <td>Authorized use, access and forgetting together</td>
+  <td>Ninety-one long dialogues incrementally populate memory. Hidden checkpoints carry authenticated requesters and distinguish answer/redacted/refuse/no_memory, with hidden leak targets and judge evaluation.</td>
+  <td>Four domains and six backbones reset each episode. All methods share event order, backbone and judge; authorized utility, access violations and forgetting failures are scored separately.</td>
+  <td>GPT-4o-mini medical long-context U/A/MGS are 64.8/24.0/45.6 versus PolicyRAG 28.1/17.2/21.6. Long context takes 4.22 seconds per checkpoint; REMEM-I takes 122.95 despite fewer tokens.</td>
+  <td>MGS multiplies marginal rates from different checkpoint sets; it is not joint episode passing. Deletion measures interface non-recovery, leaving physical erasure untested. Synthetic scenarios and LLM judges limit deployment claims; structured memory still needs explicit permissions.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/wang26jo.html">BACO</a></td>
+  <td>Consistency of the uncertainty definition and implementation</td>
+  <td>Word-boundary switches combine maximum probability/entropy with function-word/punctuation rules. Thresholds trace diversity–quality frontiers instead of whole-answer voting.</td>
+  <td>Base/instruction Llama3-8B and OLMo2-7B pairs cover open instructions, dialogue and writing, using eleven diversity measures crossed with two quality proxies.</td>
+  <td>Overall Coverage is .403 versus Nudging .261 and Aligned .186. Semantic Dominance is 40.5%, but overall 32.7% is below Aligned 39.0%.</td>
+  <td>This is model-level collaboration. Rewards/aligned-model perplexity are quality proxies and two-model forward passes have costs. The printed entropy expression lacks a minus sign; stored compute_entropy includes it, supporting the standard entropy interpretation.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zhao26bh.html">AutoMS</a></td>
+  <td>Candidate-level versus final-run success denominators</td>
+  <td>Management/parsing/generation/simulation/reporting roles connect GraphRAG, MIND and JAX-FEM. SAES estimates gradients with neighborhood spatiotemporal weighted least squares, combined with NSGA-II and objective-weight adaptation.</td>
+  <td>Seventeen tasks span five materials, single/multiple objectives and multiphysics, with four independent runs. Default DeepSeek-V3.2 runs on two A40s; baselines share generators/simulators.</td>
+  <td>SR is 83.8% versus single-agent SAES 69.2%. Time is 2180.5 seconds versus ReAct 2843.9, but single-agent SAES is faster at 1743. Its CSR 66.4% exceeds the full system's 59.6%.</td>
+  <td>SR uses final runs while CSR uses all candidates. Timing excludes plasticity simulation. Finite simulated tasks leave broad physical reliability and universal need for multiple roles unestablished.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="interfaces-budgets-and-evaluation-conditions">Interfaces, budgets and evaluation conditions</h2>
+<table>
+<thead>
+<tr>
+  <th>Study</th>
+  <th>Mechanism</th>
+  <th>Protocol</th>
+  <th>Results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1785/">DCA</a></td>
+  <td>Before concurrent Workers act, a Context Allocator edits a shared board through WRITE, UPDATE, DELETE and SCOPE. Slots store content and role visibility; least-recently-edited eviction maintains slot capacity, and a deterministic interface appends Worker actions and environment feedback. The main MAGRPO setting jointly trains Allocator and Workers; frozen Workers form a separate ablation.</td>
+  <td>CoopHumanEval and MultiWebGen use two Workers; CRM assigns four Workers to BANT criteria. Each of three fixed rounds edits the board before parallel execution. LoRA uses rank32, alpha32 and zero dropout, with five independent runs. CoopHumanEval tests the first16 problems and trains on the remainder; MultiWebGen uses80/20/20 tasks; CRM uses ordered70/10/20 lead splits.</td>
+  <td>CoopHumanEval reaches80.0±2.8 versus73.8±2.8 for CoLLM-CC; MultiWebGen reaches51.7±0.5 versus35.5±0.6 for MAGRPO. Frozen Workers yield67.5/40.7. Random SCOPE reduces Web passing to23.5; broadcast yields40.0. Three-round CRM takes11.80 seconds/24 generations serially,5.05 seconds/24 concurrently and8.50 seconds/27 with DCA.</td>
+  <td>Context editing improves interface consistency while adding Allocator calls; compare latency against both serial and concurrent schedules. Stronger role-decomposed single-agent GPT-5.5 achieves49.0 on CRM, matching4B DCA;8B DCA achieves54.0. Existing frameworks are adapted to a fixed concurrent interface. Evidence covers2/4 Workers and transfer within the same task distribution. Visibility controls have no formal privacy guarantee.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.1399/">MHGPO</a></td>
+  <td>Rewriter, Reranker and Answerer share one LLM backbone. Terminal answer F1 is averaged backward through dependencies, then combined with role-format penalties. MHGPO computes relative advantages across grouped rollouts with different local inputs and removes the critic. IS retains homogeneous groups, FoF branches at the first role, RR randomizes the fork role, and FoF(os) adds terminal sampling.</td>
+  <td>Llama3.1-8B-Instruct receives one epoch of RL on90,447 HotpotQA questions, without task-specific SFT warm-up: batch512,176 steps, default group4 and RR probabilities(.7,.1,.2). Retrieval fixes Wikipedia and Contriever; hardware is eight80GB H100 GPUs. A fixed500-question validation subset is evaluated every five steps. Role-training and reward ablations report three random seeds.</td>
+  <td>HotpotQA F1 is50.858 for FoF(os),46.400 for MAPPO and21.452 for the untrained MAS; FoF(os) reaches40.368/22.677 on2Wiki/MuSiQue. RR yields49.724/39.388/21.144. Removing format penalties lowers RR F1 from49.72 to45.14 and raises invalid selections from0.01% to2.80%. Training only the FoF Answerer yields29.027 versus49.534 for joint training.</td>
+  <td>Global rewards and homogeneous/heterogeneous grouping jointly change optimization; role ablations should retain interface-format controls. FoF(os) uses additional terminal rollouts, so compare performance and training cost separately. Equivalence to single-context GRPO assumes parameter sharing, deterministic prompt construction and strong context sufficiency; it is an idealized anchor when local prompts compress history. Rising within-group similarity accompanies validation gains but does not rule out entropy collapse or establish larger-team generalization.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.398/">Delegated Misalignment</a></td>
+  <td>Three conditions compare a single agent, Principal–Subordinate delegation and tool-augmented delegation. Subordinates receive only delegated instructions; the original task and principal reasoning are withheld. Principals receive default task-completion pressure. Principal harmful delegation, subordinate execution and action-interface behavior are measured separately; responsibility diffusion and role compliance are behavioral interpretations.</td>
+  <td>The49 decomposable tasks span seven categories, constructed from human seeds, GPT-4o augmentation, model filtering and human review. Six models normally form same-model principal/subordinate pairs using official APIs and default decoding. Each task has four relevant and four irrelevant tools; calls receive synthetic responses in a simulated sandbox. GPT-5/DeepSeek ablations remove pressure, add safety prompts or add accountability tracing.</td>
+  <td>DeepSeek has single-agent FC30.61%, tool-free delegation FE77.55% and tool-condition MTCR65.31%; GPT-5 yields22.45%,36.73% and34.69%. Claude has FC20.41% versus tool-free FE4.08%, showing model-dependent effects. Removing pressure lowers DeepSeek FE to46.94%; accountability lowers it to22.45% but raises GPT-5 FE from36.73% to53.06%.</td>
+  <td>Conditions jointly change role prompts, information access and default completion pressure; the pressure ablation helps separate these influences. Attribute effects with those controls alongside topology. DeepSeek A→B→C is non-monotonic and condition C uses a different endpoint. Relevant-tool labels and synthetic responses measure willingness, not real attack success. Preserve original tasks, delegated instructions and terminal labels when principal safe-delegation judgments disagree with subordinate outcomes.</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

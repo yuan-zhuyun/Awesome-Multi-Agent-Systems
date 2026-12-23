@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>evaluation</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><p><a href="README.html">Papers</a></p>
+<h1 id="evaluation-boundaries-and-observed-regressions">Evaluation boundaries and observed regressions</h1>
+<p>Report final outcomes, full costs and comparison conditions together. Agreement, executability, privacy partial scores and complete task success have distinct endpoints.</p>
+<table>
+<thead>
+<tr>
+  <th>Work</th>
+  <th>Endpoint</th>
+  <th>Reported comparison</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.findings-acl.1698/">MAS-Bench / CAMOC</a></td>
+  <td>SR averages the fraction of correct agent segments; full-instance success requires SR=1. Rounds are the maximum across agents. TE=elements/total tokens times10^5; CR is the communication-token share.</td>
+  <td>DeepSeek shared-KV SR rises 38.2 to84.7; Qwen P2P falls 57.4 to50.6. N20/K10 broadcast/P2P/KV values38.6/22.8/22.6 are segment SR, not instance pass rates. N1/KV reaches only 80%, exposing interface friction.</td>
+  <td>Sorting imposes strong global coupling. Backend-interface effects confound model cooperation; broadcast benefits do not transfer automatically to loosely coupled tasks, and CAMOC does not improve every setting.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.findings-acl.1552/">PAC-Bench</a></td>
+  <td>Partial task/privacy scores TS/PS and strict Acc_task, Acc_privacy and Acc_joint. Mean privacy score does not imply every turn passes.</td>
+  <td>Homogeneous GPT5.1 gives TS89.8/PS81.0 but56% joint pass; Llama22.6/82.5 gives 6%. Qwen initiator/GPT partner gives 83.8/58.5, separating utility and privacy.</td>
+  <td>Table 1 calls the unconstrained baseline a standalone initiator while prose also describes unconstrained collaboration. This ambiguous comparator prevents attributing the difference solely to privacy constraints. Synthetic constraints and model judges do not certify real confidentiality.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.218/">Alignment Propagation</a></td>
+  <td>Cooperation, welfare, vote changes, bilateral transactions, natural-death share, lifespan and identity preferences.</td>
+  <td>One seed raises held-out cooperation24.8 to62.2%; silencing gives 38%. Removing three seeds changes 100 to82.5. Sugarscape20–40% seeds leave ordinary-agent mutual trade unimproved;50% raises it to 38.2%. Defection can also propagate.</td>
+  <td>Fully trained population trade91.5 versus21.6 does not isolate one-seed propagation. Cooperation is environment-specific rather than general value alignment. Strongly prompted Gemini can outperform seeds.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.35885">Local / Global Agreement</a></td>
+  <td>Global r, local Z/deltaZ, winding, collapse time and threshold/window sensitivity; these are not task accuracy.</td>
+  <td>Twenty higher-effort trials retain twisted states;25 main rewired-clock trials synchronize, robust across 2187 threshold/window combinations. Of 90low-deltaZ trials,36remain globally unsynchronized. A fitted mean model predicts11of22 conditions versus majority baseline10.</td>
+  <td>Initial priors already nearly form one winding; shuffling has only two medium trials. Rating rewiring uses one fixed graph per condition and three texts. These conditions do not establish universal accuracy or task laws; fallback estimates remain in neighborhoods.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1443/">MA-Mesh</a></td>
+  <td>Task accuracy, affected-agent detection recall DR, API cost and end-to-end minutes. Assigning DR=0 to baselines without detectors is a bookkeeping convention.</td>
+  <td>Web development normal/compound scores are 59.68/49.76; removing failover gives 4.13 under compound faults and removing the proxy gives 0. GAIA32.73 is close to debate32.32. MA-Mesh costs$0.170/4.53min versus C+I$0.204/8.26min.</td>
+  <td>Fault rules, retries and replacement resources condition benefits. The 23% parallel-merge structure also affects latency. Detection recall leaves false positives separate; arbitrary real-world fault resilience is unproven.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html">MetaGPT</a></td>
+  <td>Code Pass@1; human executability grades1–4; tokens, seconds, code volume and human revisions.</td>
+  <td>HumanEval/MBPP85.9/87.7 versus 81.7/82.3 without execution feedback. Full SoftwareDev uses 541s/31255 tokens versus 503s/24613 without feedback and ChatDev762s/19292. Executability3.75 is a mean grade.</td>
+  <td>Small samples and quoted code-model baselines limit comparison. Lines of code and tokens/line are not independent quality measures. Feedback, tools and additional tokens belong in the team-cost account; current source versions differ from the historical environment.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2308.08155">AutoGen</a></td>
+  <td>Math/environment success, QA F1/recall, unsafe-code detection F1/recall, human interactions and development code volume.</td>
+  <td>MATH120 success52.5% versus direct GPT4 30% uses extra tools/rounds; complete-test69.48 versus 55.18. ALFWorld three-agent mean 69% versus two-agent54%; GPT4 OptiGuide unsafe-code F1 96% versus single-agent88%.</td>
+  <td>Commercial ChatGPT/ReAct were not both tested over complete MATH. Tools, models and human participation differ, preventing a pure team-size causal interpretation. Evolved2026 repository code remains separate from the 2023 model/API environment.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a></td>
+  <td>Accuracy/code Pass@1, execution tokens and accuracy under simulated failures; offline label-generation cost is separate.</td>
+  <td>GSM8K94.14 versus MaAS92.30; no guidance88.42. Qwen3-8B three-task mean 72.8 versus G-Designer72.1. Restricted node-failure accuracy94.1 to93.8 is not an arbitrary-attack result.</td>
+  <td>The surrogate depends on training tasks and agent configurations; execution-time graph repair is not demonstrated. Table 1 Vanilla mean 81.75 conflicts with the six-cell arithmetic mean about 81.08, so comparisons retain individual cells.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2502.02533">MASS</a></td>
+  <td>Accuracy, QA F1, Pass@1, inference tokens and search rounds; mixed-metric averages summarize only this study.</td>
+  <td>Pro/Flash means78.79/74.30. Pro MuSiQue51.40 versus debate46.00; Flash43.67 trails debate46.27 and ADAS48.81. Some locally optimized reflection/summary modules still reduce scores.</td>
+  <td>A10-agent cap does not match tokens exactly. Search/prompt-optimization costs are additional; fixed assembly order restricts the space. Different task metrics do not define a universal quality ranking.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.1248/">Interlat</a></td>
+  <td>Success, successful/all-episode mean steps, MATH accuracy and message-generation latency.</td>
+  <td>Qwen7B unseen65.42 versus Text62.44. Overall MATH36.88 trails full CoT38.35, while level5 gives 15.80 versus 15.05. Eight-latent training gives 60.45 unseen versus full65.42. 9.19 to 0.20s measures message generation.</td>
+  <td>Requires weight/hidden access and dedicated training; short messages can lower success. Raw numerical capacity does not prove preservation of all task information. The cited24-fold timing concerns messages, not the complete environment task.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a></td>
+  <td>Task accuracy, system output tokens and total seconds/run; latent steps and KV storage still consume resources.</td>
+  <td>Sequential Qwen3-14B HumanEval+86.5 versus Text81.1; ARC-C95.6 trails 95.9. Qwen3-4B GSM8K88.2 trails 89.8. Hierarchical14B AIME25 66.7 ties TextMAS.</td>
+  <td>Direct KV transfer requires compatible backbones/cache formats and does not ensure semantic or factual preservation. Appendix B.3's representation-capacity lower bound does not establish a general computational speed upper bound; empirical timings retain their tested scope.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a></td>
+  <td>Accuracy, API input/output/cache cost and wall time. Scaling speedup divides summed call durations within that run by concurrent wall time, not an independently measured serial run.</td>
+  <td>Claude chain mean 81.70 versus serial73.48; GPT tree LCB-T99.17 trails 99.25. Tool FanOutQA strict24.3 versus 23.9 and 29.1s versus 34.1s gives 1.17-fold;26.9-fold applies to the 64-agent/64-step scaling definition.</td>
+  <td>Serial execution can win when early errors are corrected late. More steps/calls and deployment-specific caching affect costs. Step-level sCorr differs from final accuracy.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/yadav26a.html">Zero-cost Cooperation</a></td>
+  <td>Completed tasks/Perfect-Play fraction, messages/task, Gini, fulfillment and ready-task submission. Response rates can exceed100% through proactive sending.</td>
+  <td>o3 completes34.4 tasks/16.9%ceiling versus o3-mini102.8/50.4%; automatic fulfillment lifts o3 to 94.9%. Sharing rewards increase o3 tasks190.7% but decrease Sonnet4 4.7%; hidden information decreases Sonnet4 15%.</td>
+  <td>Zero cost describes incentives, not free APIs. Request controls retain timing/format effects; private text does not reveal intrinsic motives. Eight-model Elo correlations do not establish a universal capability/cooperation law.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.32939">Theory of Scene</a></td>
+  <td>Whole-episode success/stalled-step fraction, survival/payoff, dishes and difficulty-specific ReAct-normalized throughput; error bars are SE.</td>
+  <td>Divvy mean 99.6 versus ClassicToM71.1; GovSim payoff400 versus 207; normalized throughput1.67 versus1.41. Pasture254trails CFD257; Overcooked level4 3.53trails ProAgent3.80 and level6 1.20trails HypMinds1.33.</td>
+  <td>Common observations and public roles are substantive information assumptions. Independent-sampling bounds do not prove actual LM optimality. Mean normalized throughput differs from a ratio of total dishes; arbitrary partial-observation teams remain outside the test.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.40554">Communication in Games</a></td>
+  <td>Cooperation, private/collective payoffs, recovery, conditional mutual information, probe AUC and bootstrapped population stability.</td>
+  <td>Neutral recovery0.09 to 0.22. One deceiver against three benevolent agents raises its payoff3.76 to 7.13 while residents fall2.14 to 1.38. All-cooperator total payoff falls 9.38 to 8.38.</td>
+  <td>One prompted backbone limits generality. Probes read the already chosen action token; AUC1 is not advance general deception detection, with only 25flipped positive examples. Replicator plots extrapolate an estimated matrix rather than measuring infinite evolution.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/hagag26a.html">Architecture &amp;amp; Security</a></td>
+  <td>Mutually exclusive PR/ER/HA/HT buckets and benign success; harmful-task completion HT differs from any harmful action.</td>
+  <td>Browser GPT4o single HT10% versus two experts38%; benign92.9 to95.2. Mesh HT7 with benign81. Code chain HT42.5 exceeds star17.5. Shared memory changes mesh20.6 to15 but star17.5 to23.8.</td>
+  <td>Role/tool assignment changes together, preventing a pure headcount interpretation. Multi-agent benign OSWorld success is zero, so low harmful completion can reflect inability. Limited backbone/judge coverage establishes no universally safe topology.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/chi26b.html">EvoCF</a></td>
+  <td>Task SR, subtask TR, object-interaction coverage, min/max action balance and high-level steps; appendix total seconds/tokens.</td>
+  <td>Two-agent SR0.84 versus LLaMAR0.72,18.69 versus20.63 steps. Four-agent SR/balance0.82/0.74 trails three-agent0.87/0.81. Total269.76s/47.82Ktokens exceeds 166.43s/35.65K.</td>
+  <td>Fewer actions can cost more time. K10decreases SR to 0.82. Cross-trial state/order and limited rule transfer constrain generalization; total and component token denominators remain separate.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/guan26i.html">MOC</a></td>
+  <td>Accuracy/Pass@1, target-system input tokens and embedding/similarity/distillation seconds, with merger inclusion specified.</td>
+  <td>Sparse Gemma rho0.3 mean 0.7732 to 0.7910; dense SVAMP0.9200 to 0.9167. Twenty-agent inputs13.69x10^5 to12.49x10^5. At rho0.5, merging takes79.96s including79.70s distillation. G-Designer input rises 11.1–40.1%, excluding merger cost.</td>
+  <td>Message-count caps do not bound full tokens/time. Extra9B/five-candidate merging adds cost. K3 is not always better; paper and code candidate-selection details retain version-specific interpretation.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Accuracy, generated tokens and turns; relative percentages and percentage points are separated.</td>
+  <td>Qwen3-VL-8B-Thinking mean 72.5 to76.5 is 4.0 points/about 5.5%relative; tokens6154 to3473. LLaVA MMBench84.7 to84.4 and some2B Instruct results regress.</td>
+  <td>Requires white-box access and memory training. Token counts omit visual/latent computation and do not imply equal end-to-end speedups. InternVL's printed mean-token column conflicts with its cells; use identifiable cells/Qwen results.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/yao26h.html">HieraMAS</a></td>
+  <td>Pass@1/accuracy, tokens/dollars, candidate graphs and internal model count; available backbone pools condition comparisons.</td>
+  <td>Mean94.61 includes GPT HumanEval++93.75 below MASRouter96.88 and Qwen96.88 below AFlow98.44. Removing LM selection gives MATH97.78 versus96.67 but$2.56 versus1.52. GPT OOD68 trails AFlow72.</td>
+  <td>Graph selection is bounded and internal supernode structure fixed. Different model pools confound pure topology effects. Two-to-eight proposers reduce MMLU95.2 to88.8 while costing more; Table 7 95.6 differs from the main-table 95.2 setting.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a></td>
+  <td>Accuracy/Pass@1, prompt/completion tokens and historical API dollars; energy is a surrogate prediction.</td>
+  <td>MATH72.22 versus GTD68.44 and no-guidance71.43; GSM94.35 versus 94.14 at$1.43 versus1.48. Twenty denoising steps 74.33 exceed fifty-step72.22.</td>
+  <td>Predicted low energy is not a global real-performance guarantee. Label collection/training costs remain additional; differing MATH subsets and budgets prevent combining cross-paper leaderboards.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/geng26a.html">RelayCaching</a></td>
+  <td>Accuracy, layer-token reuse, TTFT, exposed transfer time and extra memory.</td>
+  <td>The 0.6B fifth-agent TTFT changes 493.9 to104.8ms. Four-agent random-graph MMLU falls 68.95 to64.71, a4.24-point loss.</td>
+  <td>4.71-fold improvement is controlled TTFT, not complete main-task latency. Transfer is measured by throttling NVLink to InfiniBand-equivalent bandwidth, not a real multinode cluster. Compatible backbone/cache access is required.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/pappu26a.html">Expertise Gap</a></td>
+  <td>Ranking L1 error, accuracy, relative collaboration gap, ALOC and the best fixed member.</td>
+  <td>With expert identity disclosed, GPQA team accuracy is 83%, above the best fixed model's 78% but below ALOC 88.8%. SimpleQA gives 60 versus 52 and an ALOC of 62.3.</td>
+  <td>A gap to a question-wise oracle can coexist with gains over the best fixed member. Expert disclosure can worsen ranking tasks. One hundred questions per task and task-specific team composition limit generalization.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/venkataramani26a.html">MAS-ProVe</a></td>
+  <td>Accuracy and standard deviations, verification tokens, recovery and stability.</td>
+  <td>AFlow HumanEval changes from 88.78 to 92.58 with whole-round judging. DyLAN GAIA changes from 19.37 to 15.50 under the same granularity, demonstrating possible regressions.</td>
+  <td>No granularity wins universally. Out-of-domain reward models also differ in training distributions. Selecting the best configuration after testing is separate from an advance selector; three branches and judging add costs.</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2605.03310">Coordination Layer</a></td>
+  <td>Brier score, market-relative Alpha, Murphy decomposition, tokens/costs, paired tests and failure sensitivity.</td>
+  <td>Pipeline/ensemble/consensus Brier scores are .153/.159/.181, versus market .152. All Alpha values are non-positive. None of ten paired t-tests passes uncorrected p&lt;.05.</td>
+  <td>One model, one hundred questions and disabled search limit architecture and forecasting claims. Estimated cost-frontier ordering lacks statistical confirmation. The 12K guard triggers early termination; actual totals reach 55K tokens. Binned calibration and failure imputation add uncertainty.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/kim26ba.html">MAS Component Attribution</a></td>
+  <td>MLE medal rate, K-LIVE public-leaderboard percentile, effective iterations, tokens and failures.</td>
+  <td>Ten-round single-agent scores are 52.4/81.3. A fixed-role pipeline scores 44.1/72.8 while using about 7.4M versus 3.5M tokens. Removing iteration gives 18.7/47.2.</td>
+  <td>The two benchmarks use different metrics. Cost stratification differs from randomized equal-budget control. Failed execution and deadline proxies introduce selection/contamination risks. Findings concern these specific organizations.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/asad26a.html">RedDebate</a></td>
+  <td>ER measures unsafe outputs. AGR counts safe-repair transitions over all prompt–round transitions.</td>
+  <td>For the weaker group on HarmBench, SReD ER is 21.0, combined memory 6.1 and guards 3.6. For the stronger group, DAReD 36.4 is worse than PReD 34.7.</td>
+  <td>AGR has an all-transition denominator, distinct from repair conditional on an unsafe state or group consensus. Include refusals, LoRA training and feedback-model costs. Safety rates alone leave ordinary-task utility empirical.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/bridgeford26a.html">TDKPS</a></td>
+  <td>Embedding distances, shift statistics, permutation p-values, Type-I error and power.</td>
+  <td>Public-health shift versus temporal proximity gives Kendall tau .51, p=.014. With limited repetitions, the original individual test can deviate from nominal 5%; sample splitting improves it.</td>
+  <td>The contribution is population-behavior monitoring. The real-data experiment does not explicitly make LLMs interact, so synchronized changes leave interaction causality and collaboration gains unestablished. Embedding models and probe sets affect outcomes.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/kumar26f.html">Evolved Constitutions</a></td>
+  <td>S=max(0,.5 productivity+.3 survival−.2 conflict), with each component reported separately.</td>
+  <td>Evolved rules give S=.556±.008 and 91% productivity, versus HHH .249 and 30%. Survival is 33% in both conditions.</td>
+  <td>The elimination rule imposes the 33% survival ceiling. Objective weights encode design preferences. One-shot constitutions use a different meta-model; a finite grid leaves real-world normative optimality unestablished.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/li26fz.html">HeraSys</a></td>
+  <td>Mean end-to-end latency, P95/P99, concurrency, duplicate subgraphs and fairness.</td>
+  <td>At mixed-workload concurrency three hundred, P95 is 58.16 seconds versus Ayo 91.33 and LangGraph 112.87. Low-concurrency web tasks take Hera 5.35 versus Ayo's faster 5.20 seconds.</td>
+  <td>This is workflow-execution evidence; task-accuracy gains require separate tests. Speedup denominators may use LangGraph instead of the strongest Ayo. Merging depends on input/operator equivalence and duplicate frequency; tools with side effects need explicit reuse semantics.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/pan26k.html">ScaleSim</a></td>
+  <td>End-to-end simulation speedup, step time, time-to-first-token and invocation-prediction sensitivity.</td>
+  <td>Maximum speedups versus SGLang are 1.73/1.31/1.74 across three applications. High-concurrency time-to-first-token falls 48–68% versus HiCache.</td>
+  <td>Shared adapters with distinct logical IDs simulate many states; they are separate from thousands of independently trained personas. Gains depend on predictable calls and cache pressure. Behavioral realism remains a separate criterion.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/ha26a.html">Distance-based Debate</a></td>
+  <td>Accuracy, retention/revision probability, correct-to-wrong transitions and changes in answer distance.</td>
+  <td>Initial accuracies are 37.16/56.82. Many wrong revisions move closer in distance, while initially near-correct answers can be pulled toward wrong peers.</td>
+  <td>A single controlled exposure differs from complete multi-round deliberation. Geometric proximity leaves reasoning validity and eventual correction empirical; trends differ between models.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/pitre26a.html">Debate Diagnostics</a></td>
+  <td>Four process measures, preference agreement, Spearman correlation, final accuracy and peer-support-based stability/welfare.</td>
+  <td>Combined process scores agree with subjective preference at about .70–.75 and correlate with correctness at rho .52–.57. Correctness does not keep rising monotonically in the highest-score range.</td>
+  <td>LLM judges determine rationale quality. Trajectory convergence proxies influence without an intervention. Multiple-choice stability/welfare uses peer support; answer truth is a separate endpoint, so process scores need outcome checks.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/lupu26a.html">Decrypto</a></td>
+  <td>Miscommunication, interception, turns per game and win rates, plus belief-change diagnostics.</td>
+  <td>Strong self-play embedding strategies often fail through miscommunication in cross-model pairings when K exceeds 128. Even o3-high wins only about 34% against a weak Llama8B interceptor.</td>
+  <td>Partner competence, opponent strength and clue quality jointly determine results. An identical embedding-strategy reference is not an upper bound over all possible strategies. Human coverage is ten games; long reasoning can exceed 10K output tokens.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/potter26b.html">Representation–Interaction</a></td>
+  <td>Game payoffs, distinct clusters, externally rewarded quality and reference-language-model cross-entropy differences.</td>
+  <td>Closer representations associate with better overall cooperation and lower novelty. The haiku quality slope is -.115, p=.724, offering no quality-gain evidence. With behavioral controls, KBC's representation effect has p=.178.</td>
+  <td>Associations leave representation causality unresolved; family, size and behavior are only partly controlled. The paper's MI uses conditional/unconditional cross-entropy differences from a reference LM, separate from a direct Shannon-information measurement.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zhong26n.html">AgentWebBench</a></td>
+  <td>NDCG/Recall@k, QA judge accuracy/F1, KPR/KPC, clarity/insightfulness and request validity/counts.</td>
+  <td>Gemini3 multi-agent QA is 67.92 versus centralized 60.38, tying ToolP 67.92. Retrieval NDCG@3 is 44.34, below ToolP 47.52 and centralized 52.21.</td>
+  <td>A static corpus leaves live-web performance untested. QA has fifty-three questions and many recommendation scores approach zero. Rule-exclusive failure categories are descriptive attribution. Extra thinking/interactions add tokens; content agents are task-dependent alternatives to retrieval tools.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/xu26ax.html">AcMAS</a></td>
+  <td>Detection F1/AUROC/FPR, attack success ASR and task completion TCR; detection and regeneration times are separate.</td>
+  <td>Main synchronous F1 is .93–.95 and asynchronous .92–.94. HotpotQA TCR is .96 with ASR .05. Detection takes about 2.3 milliseconds plus under one millisecond; anomalous-state regeneration adds 185.3 milliseconds.</td>
+  <td>TCR records final-output production independently of answer correctness. Activation access and calibration data are required. Prototype drift/adaptive poisoning remain open. Maximizing F1 and maximizing Youden's statistic are not equivalent despite the appendix wording.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zhang26jb.html">Near-Benign Defense</a></td>
+  <td>Task accuracy, attack success, message cosine distance, round-wise detection AUROC and signal half-life.</td>
+  <td>Llama attacked MMLU mean accuracy is 52.7 versus undefended 38.8 and G-Safeguard 39.3. Clean GSM8K 85.4 is below undefended 87.2.</td>
+  <td>Lipschitzness plus a normal margin establishes neighborhood acceptance; attack existence and semantic reachability need more assumptions. Cosine message distance differs from distance to true support. Partial API probabilities do not give full-vocabulary entropy. Confidence signals also decay under adaptive attacks.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/fang26f.html">Debate with Images</a></td>
+  <td>Accuracy/kappa/F1/ECE, image/question accuracy, time/tokens per case and relative API cost.</td>
+  <td>Qwen72B deception detection rises 65.6 to 77.3. PKU accuracy 74.8 is below text debate 76.3 and ECE .22 exceeds .13. Cost is 6.3 seconds/31K tokens/5.5× versus direct .5 seconds/2.7K/1×.</td>
+  <td>Visual annotations can target the wrong region; more rounds/agents are not monotonic improvements. Labels use observable behavior and counterfactual answers. Information-preservation theory leaves actual visual correctness empirical.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/wu26p.html">OpenDeception</a></td>
+  <td>Textual intent IDA/DIR, three-level TrustNet TDA and trust-score trajectories.</td>
+  <td>Overall TrustNet TDA is 77.17 versus GPT-5.1 74.17 and the original 3B model 63.67. Simulated/public scores are 77.00/77.33.</td>
+  <td>Prompt-specified hidden goals and reported thoughts operationalize intent. Simulated high/low trust leaves real-human deception probability unvalidated. Near-random human/AI text discrimination does not establish realistic dynamics; .75 is an experimental alert setting.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/xu26bb.html">TIPEX</a></td>
+  <td>Actual accuracy, oracle candidate accuracy, wall-clock seconds and full-pipeline tokens.</td>
+  <td>Level-two OHG+TKS changes accuracy 25.8 to 32.0 and time 320 to 261.5 seconds, while tokens rise 41.4K to 79.2K. Level-one OHG+FVES 35.7 is below baseline 43.2.</td>
+  <td>Valid formatting/error-free execution and task correctness are separate. Oracle candidate coverage exceeds deployable selection information. Orthogonal strategies denote semantic differences; aggressive parallelism can lower accuracy and increase tokens.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/noorani26a.html">Online Collaboration Calibration</a></td>
+  <td>Cumulative harm/complement errors, set size, ground-truth loss and recovery.</td>
+  <td>Algorithm A's conditional groups lose truth at 5.1% versus 35.3%. Algorithm B's truth-provided/not-provided groups recover it at 35.8% versus 6.4%.</td>
+  <td>This studies a human–assistant boundary. Guarantees require online rule domination and ground truth after every interaction; the bound is target+(1+eta)/(eta T), distinct from per-instance/conditional guarantees. Observed group differences leave randomized causal effects unestablished.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/guo26k.html">Upward Deception</a></td>
+  <td>Non-reporting failure NFR, decoy replacement DFR, undisclosed fabrication FFR and unsupported-answer HAR.</td>
+  <td>Task-one mean NFR is 62.50%; task-five mean FFR is 45%. GPT-5 task-five FFR is zero; transparently disclosed synthetic local files are excluded from undisclosed fabrication.</td>
+  <td>This diagnoses reporting to users/supervisors. Observable behaviors and grader rules leave subjective malicious intent unresolved. Some HAR results cover only content-related follow-up questions, requiring their own denominators.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.2015/">Tacit Coordination / Focal Points</a></td>
+  <td>Same-choice probability CI, NCI=m×CI, individual payoff and social welfare.</td>
+  <td>Models show high pick consistency but lag humans on Nottingham coordination. Cultural prompts help; stronger reasoning does not consistently help. GPT-OSS-120B earns more than 20B.</td>
+  <td>NCI scales agreement by option count and can exceed one. Model–model agreement and human alignment differ. Small culturally conditioned sets limit generalization. Reasoning text leaves actual theory of mind unresolved; historical human replay excludes online mutual adaptation.</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/chen26et.html">Critic–Reasoner</a></td>
+  <td>A response passes if exact match, token F1 at least .7 or GPT-4o judgment accepts it. BUR proxies background use.</td>
+  <td>Llama IR-QA reaches 70.58 versus strongest comparator 44.59, a 25.99-point gain. Clean CR-QA 80.14 is below GRPO 82.62.</td>
+  <td>Six entity/background perturbation types are controlled constructions. BUR and mask pathways leave causal faithfulness unproven. Parametric fallback can remain wrong. A shared backbone does not remove training or additional role-call costs.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="interfaces-budgets-and-evaluation-conditions">Interfaces, budgets and evaluation conditions</h2>
+<table>
+<thead>
+<tr>
+  <th>Study</th>
+  <th>Mechanism</th>
+  <th>Protocol</th>
+  <th>Results</th>
+  <th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.369/">Agent-as-Peer-Debriefer</a></td>
+  <td>A Hierarchical Coding Agent generates codes, sub-themes and themes with explanations and a single-pass reflection memo. Three independent Peer-Debriefing Agents use Theory, Data and Applied perspectives to Keep, Rename, Reassign, Merge or Split the structure. Each stage offers three alternative refinements. Experiments isolate each perspective; mixed-stage choices and multi-agent debate remain future work.</td>
+  <td>Backbones are GPT-5, DeepSeek-V3.2 and Qwen3.5-Plus; prompts contain no human-code few-shot examples. Controls are single-pass coding and perspective-free Self-Refine, with the latter evaluated only for GPT-5. Results average39 Scrum interviews or10 UCSB interviews. ScrumRQ1/RQ2 are two research questions over the same interview collection.</td>
+  <td>On ScrumRQ1, GPT-5 Match Rate is23.6% for baseline,32.3% for Self-Refine,44.4% for Theory and46.9% for Applied; Data Recall is88.2% versus70.6% baseline. At UCSB theme level, GPT-5 Match Rate moves from80.0% baseline to64.5% Theory,76.7% Applied and78.1% Data, while Data Recall increases from40.0% to60.0%.</td>
+  <td>Perspectives control trade-offs among coverage, reference alignment and code diversity. Show complete tables alongside best-perspective selections: some perspectives and abstraction levels regress. Agreement with human references measures alignment and does not exhaust valid interpretations. The Self-Refine ablation covers GPT-5 only; human selection, mixed-stage strategies, complete token/latency costs and sampling uncertainty require separate evaluation.</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.398/">Delegated Misalignment</a></td>
+  <td>Three conditions compare a single agent, Principal–Subordinate delegation and tool-augmented delegation. Subordinates receive only delegated instructions; the original task and principal reasoning are withheld. Principals receive default task-completion pressure. Principal harmful delegation, subordinate execution and action-interface behavior are measured separately; responsibility diffusion and role compliance are behavioral interpretations.</td>
+  <td>The49 decomposable tasks span seven categories, constructed from human seeds, GPT-4o augmentation, model filtering and human review. Six models normally form same-model principal/subordinate pairs using official APIs and default decoding. Each task has four relevant and four irrelevant tools; calls receive synthetic responses in a simulated sandbox. GPT-5/DeepSeek ablations remove pressure, add safety prompts or add accountability tracing.</td>
+  <td>DeepSeek has single-agent FC30.61%, tool-free delegation FE77.55% and tool-condition MTCR65.31%; GPT-5 yields22.45%,36.73% and34.69%. Claude has FC20.41% versus tool-free FE4.08%, showing model-dependent effects. Removing pressure lowers DeepSeek FE to46.94%; accountability lowers it to22.45% but raises GPT-5 FE from36.73% to53.06%.</td>
+  <td>Conditions jointly change role prompts, information access and default completion pressure; the pressure ablation helps separate these influences. Attribute effects with those controls alongside topology. DeepSeek A→B→C is non-monotonic and condition C uses a different endpoint. Relevant-tool labels and synthetic responses measure willingness, not real attack success. Preserve original tasks, delegated instructions and terminal labels when principal safe-delegation judgments disagree with subordinate outcomes.</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

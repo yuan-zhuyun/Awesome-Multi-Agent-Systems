@@ -1,0 +1,2198 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>release-access</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><p><a href="README.html">Papers</a> · <a href="benchmarks.html">Data and metrics</a></p>
+<h1 id="data-variant-and-protocol-access-register">Data, variant and protocol access register</h1>
+<p>The309 entries are named releases, study slices, cases and protocol labels across142 studies; they are not309 independent datasets. Paper-specific HumanEval++, CoopHumanEval variants, three distinct MASBench families and yearly/custom AIME slices stay separate. See <a href="paper-notes.html">individual protocols</a> and <a href="benchmarks.html">data comparisons</a> for tasks, inputs/outputs, scale/units, annotation, splits, generalization/leakage controls, metrics, baselines and budgets.</p>
+<p>Empty structured license fields are displayed as “Unspecified.” A source-study route identifies provenance and does not imply an independently public dataset. Data, code and derived artifacts retain separate version-specific terms.</p>
+<p><a href="data/release-access.json">JSON</a> · <a href="data/release-access.csv">CSV</a></p>
+<table>
+<thead>
+<tr>
+  <th>Release/variant/protocol</th>
+  <th>Type</th>
+  <th>Entry and source studies</th>
+  <th>Terms</th>
+  <th>Access and version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>2WikiMultiHopQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2502.02533">MASS</a> · <a href="https://aclanthology.org/2026.acl-long.296/">DITS</a> · <a href="https://proceedings.mlr.press/v306/chen26gp.html">DECOR</a> · <a href="https://proceedings.mlr.press/v306/chen26et.html">Critic–Reasoner</a> · <a href="https://proceedings.mlr.press/v306/he26o.html">Search-R2</a> · <a href="https://aclanthology.org/2026.emnlp-main.2214/">CARL</a> · <a href="https://aclanthology.org/2026.acl-long.1399/">MHGPO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Ad-hoc Conventions</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2611.06409">ZSC / CFD</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Afrobarometer</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/seo26a.html">OG-MAR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AgentAsk failed-handoff annotations</td>
+  <td>study variant or case</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.1294/">AgentAsk</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AgentSociety</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pan26k.html">ScaleSim</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AgentWebBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/zhong26n.html">AgentWebBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AgentWorld/Kaetram</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2609.31590">AgentWorld</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AGIEval-MATH</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wang26ew.html">MASPO</a> · <a href="https://proceedings.mlr.press/v306/fang26d.html">GAPG / Device–Cloud</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AI2-THOR</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/chi26b.html">EvoCF</a> · <a href="https://proceedings.mlr.press/v306/panchal26b.html">MOSAIC</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AIME latency protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/geng26a.html">RelayCaching</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AIME193 custom test</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/mishra26a.html">CORE</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AIME2020–2024</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.75/">Grammar Search</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AIME2021–2024</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pei26a.html">CLSR / LSF</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AIME2024</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/Maxwell-Jia/AIME_2024">Release entry</a> · <a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> · <a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a> · <a href="https://proceedings.mlr.press/v306/jin26c.html">Agent Primitives</a> · <a href="https://proceedings.mlr.press/v306/ke26c.html">MAS-Orchestra</a> · <a href="https://proceedings.mlr.press/v306/venkataramani26a.html">MAS-ProVe</a> · <a href="https://proceedings.mlr.press/v306/qiao26a.html">UMAD</a> · <a href="https://aclanthology.org/2026.findings-emnlp.427/">MAS-TTS / M500</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AIME2025</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/opencompass/AIME2025">Release entry</a> · <a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> · <a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a> · <a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a> · <a href="https://proceedings.mlr.press/v306/jin26c.html">Agent Primitives</a> · <a href="https://proceedings.mlr.press/v306/ke26c.html">MAS-Orchestra</a> · <a href="https://proceedings.mlr.press/v306/venkataramani26a.html">MAS-ProVe</a> · <a href="https://arxiv.org/abs/2610.25851">ACTS</a> · <a href="https://proceedings.mlr.press/v306/qiao26a.html">UMAD</a> · <a href="https://arxiv.org/abs/2603.21563">CCPO / SEPO</a> · <a href="https://arxiv.org/abs/2603.06859">C3 / Trace Is the State</a> · <a href="https://proceedings.mlr.press/v306/ramesh26a.html">Hanabi Cooperation</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AIME2026</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a> · <a href="https://arxiv.org/abs/2610.25851">ACTS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AIOpsLab/chaos fault protocols</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1443/">MA-Mesh</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ALFWorld</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2308.08155">AutoGen</a> · <a href="https://aclanthology.org/2026.acl-long.1248/">Interlat</a> · <a href="https://proceedings.mlr.press/v306/park26h.html">Multi²</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AlgoPuzzleVQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Alpaca</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26cc.html">BPD</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AMC study subsets</td>
+  <td>study variant or case</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.2642/">AgentAuditor / ACPO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AMC2023</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/qiao26a.html">UMAD</a> · <a href="https://arxiv.org/abs/2603.21563">CCPO / SEPO</a> · <a href="https://proceedings.mlr.press/v306/fang26d.html">GAPG / Device–Cloud</a> · <a href="https://arxiv.org/abs/2603.06859">C3 / Trace Is the State</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AMiner/OAG paper corpora</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2025.acl-long.1368/">VirSci</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Amsterdam/Nottingham focal-point questions</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.2015/">Tacit Coordination / Focal Points</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>APPS</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wang26fk.html">AgentConductor</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AQuA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/guan26i.html">MOC</a> · <a href="https://proceedings.mlr.press/v306/zhang26ji.html">RADAR</a> · <a href="https://proceedings.mlr.press/v306/wang26ew.html">MASPO</a> · <a href="https://arxiv.org/abs/2610.13144">Competence-Aware</a> · <a href="https://arxiv.org/abs/2605.30227">Temporal–Structural Credit</a> · <a href="https://arxiv.org/abs/2603.19677">GoAgent</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AR-Bench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AR-LSAT</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.233/">MAC-Reasoner</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ARC-E/ARC-C</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> · <a href="https://aclanthology.org/2026.acl-long.296/">DITS</a> · <a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://arxiv.org/abs/2612.03355">LatentCommBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>arXiv abstract-expansion protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/liu26k.html">CoLLM-CC / DC</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AssistantBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/fioresi26a.html">Learning to Share</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AutoGen group-chat pilot</td>
+  <td>study variant or case</td>
+  <td><a href="https://arxiv.org/abs/2308.08155">AutoGen</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AutoLogi</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AutoMS microstructure inverse-design tasks</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/zhao26bh.html">AutoMS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>AutoSurvey</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.468/">ExtAgents</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Axelrod strategy pairings</td>
+  <td>protocol or environment</td>
+  <td><a href="https://arxiv.org/abs/2611.40554">Communication in Games</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Bamboogle</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/chen26gp.html">DECOR</a> · <a href="https://proceedings.mlr.press/v306/he26o.html">Search-R2</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BargainingTable</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.2015/">Tacit Coordination / Focal Points</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BBEH Zebra/WebofLies subsets</td>
+  <td>study variant or case</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.233/">MAC-Reasoner</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BBEH/BBEH-Mini</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/hu26bg.html">EvoMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BBH</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://proceedings.mlr.press/v306/zhang26jb.html">Near-Benign Defense</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Beyond-AIME</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/ByteDance-Seed/BeyondAIME">Release entry</a> · <a href="https://arxiv.org/abs/2610.25851">ACTS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Biased-consensus choice/review protocols</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/okawa26a.html">Biased Consensus</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BigCodeBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/hagag26a.html">Architecture &amp; Security</a> · <a href="https://aclanthology.org/2026.emnlp-main.457/">LatentMem</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BIRD</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yang26dh.html">MARS-SQL</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BLINK</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Brax locomotion tasks</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/qiu26c.html">Debate2Create</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Brittle Bridge</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2611.06409">ZSC / CFD</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BrowseComp</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2612.03504">COS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BrowseComp-Plus</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2610.16120">ScaleMAS</a> · <a href="https://proceedings.mlr.press/v306/ke26c.html">MAS-Orchestra</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>BrowserART</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/hagag26a.html">Architecture &amp; Security</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>C-WAH</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pei26d.html">Tact / TRM</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CAID cited case</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/yang26dy.html">Concurrency Control · Position</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Cat&amp;Dog</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2611.06409">ZSC / CFD</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CBT</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.296/">DITS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CGSS</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/seo26a.html">OG-MAR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ChatDoctor</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26cc.html">BPD</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ChemBench four-choice subset</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/li26gs.html">Retro-Expert</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Chemistry-rationale expert evaluation</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/li26gs.html">Retro-Expert</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CLEVRMath</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Clock/rating collective-opinion protocols</td>
+  <td>protocol or environment</td>
+  <td><a href="https://arxiv.org/abs/2609.35885">Local / Global Agreement</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CMATH</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2603.06859">C3 / Trace Is the State</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CodeContests</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wang26fk.html">AgentConductor</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CodeR cited case</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/yang26dy.html">Concurrency Control · Position</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CODESIM HumanEval/ET and MBPP/ET</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26bp.html">TRUCE</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CollabBench fifteen-person study</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/qian26c.html">CollabBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CollabCoder ninety-question LCB slice</td>
+  <td>study variant or case</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.1393/">CollabCoder</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>COLLABMEM</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1194/">COLLABMEM</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Combined-AIME protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://arxiv.org/abs/2603.06859">C3 / Trace Is the State</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CommonGen</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.427/">MAS-TTS / M500</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CommonGen-Hard</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1320d2e2842169c6fc89dcbd80e94d0-Abstract-Conference.html">Puppeteer</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ConceptARC</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/ha26a.html">Distance-based Debate</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ConfAIde tiers3/4</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/cheng26o.html">PrivAct</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ConFiQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/chen26et.html">Critic–Reasoner</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Constitution resource-game protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/kumar26f.html">Evolved Constitutions</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Contradiction Audit</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2610.16120">ScaleMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Cook-MultiPlayer</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/qian26c.html">CollabBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CooperativePlatoonPlanning</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.979/">MACRO-LLM</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CoopHumanEval CoLLM variant</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/liu26k.html">CoLLM-CC / DC</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CoopHumanEval DCA variant</td>
+  <td>study variant or case</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1785/">DCA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Coordination-layer historical Polymarket questions</td>
+  <td>study variant or case</td>
+  <td><a href="https://arxiv.org/abs/2605.03310">Coordination Layer</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CoSafe</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/asad26a.html">RedDebate</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Countdown</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/fang26d.html">GAPG / Device–Cloud</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CRMArenaPro</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/Salesforce/CRMArenaPro">Release entry</a> · <a href="https://aclanthology.org/2026.emnlp-main.1785/">DCA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CSQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xu26ax.html">AcMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>CWAH-MultiPlayer</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/qian26c.html">CollabBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>DailyDialog</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26p.html">OpenDeception</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>DDXPlus</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/noorani26a.html">Online Collaboration Calibration</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Decrypto language-game protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/lupu26a.html">Decrypto</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>DeepScaleR/DAPO training</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Delegated Misalignment diagnostic tasks</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.398/">Delegated Misalignment</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Design2Code</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26an.html">MulFCoder</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>DesignBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26an.html">MulFCoder</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>DivvyBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2609.32939">Theory of Scene</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>DROP</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2502.02533">MASS</a> · <a href="https://proceedings.mlr.press/v306/hong26l.html">MASPOB</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>E2E adaptation protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Empathetic Dialogues</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.878/">MASCOT</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>EngiAgent engineering problems</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/zhou26bx.html">EngiAgent</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ESConv</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.878/">Release entry</a> · <a href="https://aclanthology.org/2026.emnlp-main.878/">MASCOT</a></td>
+  <td>CC BY-NC4.0 (paper-reported)</td>
+  <td>Source-paper license statement; underlying release terms apply. MASCOT AppendixC.6; see linked MASCOT source below</td>
+</tr>
+<tr>
+  <td>EventQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/ramesh26a.html">Hanabi Cooperation</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>EVS</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/seo26a.html">OG-MAR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Fail-Storm</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/du26l.html">ProtocolBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>FanOutQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>FATE-M/FATE-H</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2610.16120">ScaleMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>FGRC-SCD</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/Abooooo/FGRC-SCD">Release entry</a> · <a href="https://proceedings.mlr.press/v306/wu26p.html">OpenDeception</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>FPD research-question set</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2611.33563">FIG-MAC</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>FrontierScience</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2612.03504">COS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GAIA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1443/">MA-Mesh</a> · <a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a> · <a href="https://proceedings.mlr.press/v267/zhang25bi.html">MaAS</a> · <a href="https://proceedings.mlr.press/v306/ruan26e.html">AOrchestra</a> · <a href="https://proceedings.mlr.press/v306/shao26e.html">MonoScale</a> · <a href="https://proceedings.mlr.press/v306/venkataramani26a.html">MAS-ProVe</a> · <a href="https://proceedings.mlr.press/v306/li26bf.html">OMAC</a> · <a href="https://proceedings.mlr.press/v306/xu26bb.html">TIPEX</a> · <a href="https://proceedings.mlr.press/v306/fioresi26a.html">Learning to Share</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Game24</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Gaokao2023en</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2603.21563">CCPO / SEPO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GateMem benchmark</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2606.18829">GateMem</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GovSim</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2609.32939">Theory of Scene</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GPQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a> · <a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://proceedings.mlr.press/v306/ke26c.html">MAS-Orchestra</a> · <a href="https://proceedings.mlr.press/v306/venkataramani26a.html">MAS-ProVe</a> · <a href="https://arxiv.org/abs/2605.30227">Temporal–Structural Credit</a> · <a href="https://aclanthology.org/2026.findings-emnlp.427/">MAS-TTS / M500</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GPQA-Diamond</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1443/">MA-Mesh</a> · <a href="https://aclanthology.org/2026.acl-long.75/">Grammar Search</a> · <a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> · <a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a> · <a href="https://proceedings.mlr.press/v306/huang26by.html">MAS-Architect</a> · <a href="https://proceedings.mlr.press/v306/jin26c.html">Agent Primitives</a> · <a href="https://proceedings.mlr.press/v306/pappu26a.html">Expertise Gap</a> · <a href="https://proceedings.mlr.press/v306/wang26ew.html">MASPO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GPQA-main</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pei26a.html">CLSR / LSF</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GPQA90 custom test</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/mishra26a.html">CORE</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Group Guessing</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/ramesh26a.html">Hanabi Cooperation</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GSM-Hard</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1320d2e2842169c6fc89dcbd80e94d0-Abstract-Conference.html">Puppeteer</a> · <a href="https://aclanthology.org/2026.emnlp-main.1735/">Gated-Memory Routing</a> · <a href="https://proceedings.mlr.press/v306/huang26by.html">MAS-Architect</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GSM8K</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/openai/gsm8k">Release entry</a> · <a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a> · <a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> · <a href="https://aclanthology.org/2026.acl-long.1294/">AgentAsk</a> · <a href="https://aclanthology.org/2026.emnlp-main.218/">Alignment Propagation</a> · <a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a> · <a href="https://proceedings.mlr.press/v306/guan26i.html">MOC</a> · <a href="https://proceedings.mlr.press/v306/hong26l.html">MASPOB</a> · <a href="https://proceedings.mlr.press/v306/zhang26ji.html">RADAR</a> · <a href="https://proceedings.mlr.press/v306/huang26by.html">MAS-Architect</a> · <a href="https://proceedings.mlr.press/v267/zhang25bi.html">MaAS</a> · <a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://proceedings.mlr.press/v306/jin26c.html">Agent Primitives</a> · <a href="https://proceedings.mlr.press/v306/geng26a.html">RelayCaching</a> · <a href="https://proceedings.mlr.press/v306/pei26a.html">CLSR / LSF</a> · <a href="https://arxiv.org/abs/2610.13144">Competence-Aware</a> · <a href="https://proceedings.mlr.press/v306/qiao26a.html">UMAD</a> · <a href="https://proceedings.mlr.press/v306/xiong26p.html">FusionRoute</a> · <a href="https://proceedings.mlr.press/v306/xu26ax.html">AcMAS</a> · <a href="https://proceedings.mlr.press/v306/zhang26jb.html">Near-Benign Defense</a> · <a href="https://proceedings.mlr.press/v306/mishra26a.html">CORE</a> · <a href="https://arxiv.org/abs/2603.19677">GoAgent</a> · <a href="https://proceedings.mlr.press/v306/miao26b.html">SDR</a> · <a href="https://aclanthology.org/2026.emnlp-main.2642/">AgentAuditor / ACPO</a> · <a href="https://arxiv.org/abs/2603.06859">C3 / Trace Is the State</a></td>
+  <td>MIT</td>
+  <td>Public dataset card. Dataset card accessed2026-12-10; study slices vary</td>
+</tr>
+<tr>
+  <td>GSS</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/seo26a.html">OG-MAR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Guessing/dollar-splitting/KBC games</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/potter26b.html">Representation–Interaction</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>GUI/WebDev long tasks</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1443/">MA-Mesh</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HallusionBench VD</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/fang26f.html">Debate with Images</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HallusionVD</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HanabiLogs</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/Mahesh111000/Hanabi_data">Release entry</a> · <a href="https://proceedings.mlr.press/v306/ramesh26a.html">Hanabi Cooperation</a></td>
+  <td>MIT (author dataset card)</td>
+  <td>Public card; game trajectories and turns differ. Author card accessed2026-12-10; no fixed dataset revision inferred</td>
+</tr>
+<tr>
+  <td>HanabiRewards</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/Mahesh111000/Hanabi_data">Release entry</a> · <a href="https://proceedings.mlr.press/v306/ramesh26a.html">Hanabi Cooperation</a></td>
+  <td>MIT (author dataset card)</td>
+  <td>Public card; rated games and per-turn examples differ. Author card accessed2026-12-10; no fixed dataset revision inferred</td>
+</tr>
+<tr>
+  <td>HarmBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/asad26a.html">RedDebate</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Harvey LAB conflict adaptation</td>
+  <td>study variant or case</td>
+  <td><a href="https://arxiv.org/abs/2611.22245">Evidence Handoff</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HeraSys mixed workload</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/li26fz.html">HeraSys</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HiddenBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/YuxuanLi1225/HiddenBench">Release entry</a> · <a href="https://proceedings.mlr.press/v306/li26ej.html">HiddenBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HLE</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a> · <a href="https://arxiv.org/abs/2610.25851">ACTS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HLE multiple-choice</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/shao26e.html">MonoScale</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HLE text-only</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pappu26a.html">Expertise Gap</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HMMT2025</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2610.25851">ACTS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HMMT2026</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HotpotQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://hotpotqa.github.io/">Release entry</a> · <a href="https://arxiv.org/abs/2502.02533">MASS</a> · <a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a> · <a href="https://aclanthology.org/2026.acl-long.296/">DITS</a> · <a href="https://proceedings.mlr.press/v306/chen26gp.html">DECOR</a> · <a href="https://proceedings.mlr.press/v306/hong26l.html">MASPOB</a> · <a href="https://proceedings.mlr.press/v306/huang26by.html">MAS-Architect</a> · <a href="https://proceedings.mlr.press/v306/ke26c.html">MAS-Orchestra</a> · <a href="https://proceedings.mlr.press/v306/pei26a.html">CLSR / LSF</a> · <a href="https://arxiv.org/abs/2610.25851">ACTS</a> · <a href="https://proceedings.mlr.press/v306/chen26et.html">Critic–Reasoner</a> · <a href="https://proceedings.mlr.press/v306/he26o.html">Search-R2</a> · <a href="https://aclanthology.org/2026.acl-long.468/">ExtAgents</a> · <a href="https://aclanthology.org/2026.acl-long.1399/">MHGPO</a></td>
+  <td>CC BY-SA4.0</td>
+  <td>Public train/dev and fullwiki test routes. EMNLP2018; distractor/fullwiki differ</td>
+</tr>
+<tr>
+  <td>HumanEval</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://github.com/openai/human-eval/blob/master/LICENSE">Release entry</a> · <a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a> · <a href="https://arxiv.org/abs/2502.02533">MASS</a> · <a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html">MetaGPT</a> · <a href="https://aclanthology.org/2026.acl-long.1294/">AgentAsk</a> · <a href="https://aclanthology.org/2026.emnlp-main.218/">Alignment Propagation</a> · <a href="https://aclanthology.org/2026.emnlp-main.1735/">Gated-Memory Routing</a> · <a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a> · <a href="https://proceedings.mlr.press/v306/wang26fk.html">AgentConductor</a> · <a href="https://proceedings.mlr.press/v306/guan26i.html">MOC</a> · <a href="https://proceedings.mlr.press/v306/hong26l.html">MASPOB</a> · <a href="https://proceedings.mlr.press/v306/zhang26ji.html">RADAR</a> · <a href="https://proceedings.mlr.press/v267/zhang25bi.html">MaAS</a> · <a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://proceedings.mlr.press/v306/geng26a.html">RelayCaching</a> · <a href="https://proceedings.mlr.press/v306/venkataramani26a.html">MAS-ProVe</a> · <a href="https://arxiv.org/abs/2610.25851">ACTS</a> · <a href="https://arxiv.org/abs/2610.13144">Competence-Aware</a> · <a href="https://proceedings.mlr.press/v306/li26bf.html">OMAC</a> · <a href="https://proceedings.mlr.press/v306/xiong26p.html">FusionRoute</a> · <a href="https://arxiv.org/abs/2603.19677">GoAgent</a> · <a href="https://aclanthology.org/2026.findings-emnlp.427/">MAS-TTS / M500</a> · <a href="https://aclanthology.org/2026.findings-acl.1393/">CollabCoder</a></td>
+  <td>MIT</td>
+  <td>Public upstream release. Upstream license accessed2026-12-10; study preprocessing varies</td>
+</tr>
+<tr>
+  <td>HumanEval+</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> · <a href="https://proceedings.mlr.press/v306/jin26c.html">Agent Primitives</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HumanEval++ HieraMAS label</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yao26h.html">HieraMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>HumanEval-ET</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wang26ew.html">MASPO</a> · <a href="https://aclanthology.org/2026.findings-acl.1393/">CollabCoder</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>IFBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/ramesh26a.html">Hanabi Cooperation</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>IFEval</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xiong26p.html">FusionRoute</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>InfinityBench+ Chinese</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.468/">ExtAgents</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>InfinityBench+ English</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.468/">ExtAgents</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Information-diffusion protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/pan26k.html">ScaleSim</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>InjecAgent</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xu26ax.html">AcMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>INMS synthetic literature/logic/planning</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.108/">INMS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>InsightBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.787/">DataSeer</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>InsightEval</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.787/">DataSeer</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ISD</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/seo26a.html">OG-MAR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Iterated Prisoner's Dilemma</td>
+  <td>protocol or environment</td>
+  <td><a href="https://arxiv.org/abs/2611.40554">Communication in Games</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>K-LIVE competitions</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/kim26ba.html">MAS Component Attribution</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>KernelBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/li26jc.html">StitchCUDA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>KodCode</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.457/">LatentMem</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Kuhn Poker</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/he26u.html">Strat-Reasoner</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>LAPOP</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/seo26a.html">OG-MAR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>LatentCommBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2612.03355">LatentCommBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Lineage-governance synthetic permissions</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2610.07258">AMU / Lineage Governance</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>LiveCodeBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>LiveCodeBench test-output prediction</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2502.02533">MASS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>LiveCodeBench three subtask protocols</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.244/">StreamMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>LiveCodeBench v4</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wang26fk.html">AgentConductor</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>LiveCodeBench v6</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2610.25851">ACTS</a> · <a href="https://aclanthology.org/2026.findings-acl.1393/">CollabCoder</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>LoCoMo</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2609.12320">AIM / MUMBench</a> · <a href="https://proceedings.mlr.press/v306/wang26ee.html">E-mem</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>LVBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MAP-THOR</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/chi26b.html">EvoCF</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MAS-Bench distributed sorting/maximum/prefix-sum</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.1698/">MAS-Bench / CAMOC</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MASBENCH MAS-Orchestra synthesis</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/ke26c.html">MAS-Orchestra</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MASBench-PO sharded reasoning/calendar/grid protocols</td>
+  <td>protocol or environment</td>
+  <td><a href="https://arxiv.org/abs/2610.04672">MASBench-PO</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MATH level3/4/5 study subsets</td>
+  <td>study variant or case</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.1248/">Interlat</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MATH level5 study subsets</td>
+  <td>study variant or case</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.75/">Grammar Search</a> · <a href="https://proceedings.mlr.press/v306/hong26l.html">MASPOB</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MATH study subsets</td>
+  <td>study variant or case</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a> · <a href="https://arxiv.org/abs/2502.02533">MASS</a> · <a href="https://arxiv.org/abs/2308.08155">AutoGen</a> · <a href="https://aclanthology.org/2026.acl-long.1294/">AgentAsk</a> · <a href="https://aclanthology.org/2026.emnlp-main.1735/">Gated-Memory Routing</a> · <a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a> · <a href="https://proceedings.mlr.press/v306/yao26h.html">HieraMAS</a> · <a href="https://proceedings.mlr.press/v306/huang26by.html">MAS-Architect</a> · <a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://proceedings.mlr.press/v306/jin26c.html">Agent Primitives</a> · <a href="https://proceedings.mlr.press/v306/li26bf.html">OMAC</a> · <a href="https://aclanthology.org/2026.emnlp-main.2642/">AgentAuditor / ACPO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MATH-lighteval</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/fang26d.html">GAPG / Device–Cloud</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MATH2500 custom test</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/mishra26a.html">CORE</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MATH500</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.75/">Grammar Search</a> · <a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a> · <a href="https://proceedings.mlr.press/v306/pappu26a.html">Expertise Gap</a> · <a href="https://proceedings.mlr.press/v306/pei26a.html">CLSR / LSF</a> · <a href="https://proceedings.mlr.press/v306/wang26ew.html">MASPO</a> · <a href="https://proceedings.mlr.press/v306/qiao26a.html">UMAD</a> · <a href="https://arxiv.org/abs/2612.03355">LatentCommBench</a> · <a href="https://proceedings.mlr.press/v306/xiong26p.html">FusionRoute</a> · <a href="https://arxiv.org/abs/2603.21563">CCPO / SEPO</a> · <a href="https://proceedings.mlr.press/v306/fang26d.html">GAPG / Device–Cloud</a> · <a href="https://aclanthology.org/2026.findings-emnlp.427/">MAS-TTS / M500</a> · <a href="https://aclanthology.org/2026.emnlp-main.2214/">CARL</a> · <a href="https://arxiv.org/abs/2603.06859">C3 / Trace Is the State</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MATH617 MaAS subset</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v267/zhang25bi.html">MaAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MathVista</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MBPP</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2502.02533">MASS</a> · <a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html">MetaGPT</a> · <a href="https://aclanthology.org/2026.acl-long.1294/">AgentAsk</a> · <a href="https://aclanthology.org/2026.emnlp-main.1735/">Gated-Memory Routing</a> · <a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a> · <a href="https://proceedings.mlr.press/v306/wang26fk.html">AgentConductor</a> · <a href="https://proceedings.mlr.press/v306/hong26l.html">MASPOB</a> · <a href="https://proceedings.mlr.press/v267/zhang25bi.html">MaAS</a> · <a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://proceedings.mlr.press/v306/wang26ew.html">MASPO</a> · <a href="https://proceedings.mlr.press/v306/li26bf.html">OMAC</a> · <a href="https://proceedings.mlr.press/v306/xiong26p.html">FusionRoute</a> · <a href="https://aclanthology.org/2026.findings-acl.1393/">CollabCoder</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MBPP+</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> · <a href="https://proceedings.mlr.press/v306/jin26c.html">Agent Primitives</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MBPP-ET</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.1393/">CollabCoder</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MBPP-S</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.427/">MAS-TTS / M500</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MedMCQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2605.30227">Temporal–Structural Credit</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MedQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> · <a href="https://proceedings.mlr.press/v306/jin26c.html">Agent Primitives</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MegaAgent cited case</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/yang26dy.html">Concurrency Control · Position</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MemoryAgentBench Conflict Resolution</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2607.05844">StateFuse</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Minecraft StrBuild/HouseBuild</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/liu26k.html">CoLLM-CC / DC</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MinervaMath</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2603.21563">CCPO / SEPO</a> · <a href="https://proceedings.mlr.press/v306/fang26d.html">GAPG / Device–Cloud</a> · <a href="https://arxiv.org/abs/2603.06859">C3 / Trace Is the State</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>miniF2F</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xin26d.html">BFS-Prover-V2</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MiniHanabi</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/he26u.html">Strat-Reasoner</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MLE-Bench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/kim26ba.html">MAS Component Attribution</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MM-DeceptionBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/fang26f.html">Debate with Images</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MMBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MMLU</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a> · <a href="https://aclanthology.org/2026.acl-long.1294/">AgentAsk</a> · <a href="https://aclanthology.org/2026.acl-long.296/">DITS</a> · <a href="https://proceedings.mlr.press/v306/wu26cc.html">BPD</a> · <a href="https://proceedings.mlr.press/v306/guan26i.html">MOC</a> · <a href="https://proceedings.mlr.press/v306/zhang26ji.html">RADAR</a> · <a href="https://proceedings.mlr.press/v306/huang26by.html">MAS-Architect</a> · <a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://proceedings.mlr.press/v306/geng26a.html">RelayCaching</a> · <a href="https://arxiv.org/abs/2610.13144">Competence-Aware</a> · <a href="https://proceedings.mlr.press/v306/li26bf.html">OMAC</a> · <a href="https://proceedings.mlr.press/v306/zhang26jb.html">Near-Benign Defense</a> · <a href="https://arxiv.org/abs/2605.30227">Temporal–Structural Credit</a> · <a href="https://arxiv.org/abs/2603.19677">GoAgent</a> · <a href="https://proceedings.mlr.press/v306/miao26b.html">SDR</a> · <a href="https://aclanthology.org/2026.emnlp-main.2642/">AgentAuditor / ACPO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MMLU liar-role perturbations</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/zhang26ji.html">RADAR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MMLU-Pro</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro">Release entry</a> · <a href="https://aclanthology.org/2026.acl-long.75/">Grammar Search</a> · <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1320d2e2842169c6fc89dcbd80e94d0-Abstract-Conference.html">Puppeteer</a> · <a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a> · <a href="https://aclanthology.org/2026.emnlp-main.1735/">Gated-Memory Routing</a> · <a href="https://proceedings.mlr.press/v306/guan26i.html">MOC</a> · <a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://proceedings.mlr.press/v306/pappu26a.html">Expertise Gap</a> · <a href="https://proceedings.mlr.press/v306/pei26a.html">CLSR / LSF</a> · <a href="https://arxiv.org/abs/2610.25851">ACTS</a> · <a href="https://proceedings.mlr.press/v306/pitre26a.html">Debate Diagnostics</a></td>
+  <td>MIT (current dataset card); Apache-2.0 (code); CDLA-Permissive-2.0 (MOC-reported artifact)</td>
+  <td>Separate the actual dataset/code/experimental artifact. 2026-01-18 option-space fix; source/version-specific terms</td>
+</tr>
+<tr>
+  <td>MMLU-Redux</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yao26h.html">HieraMAS</a> · <a href="https://arxiv.org/abs/2612.03355">LatentCommBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MMStar</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MOSAIC Search-and-Rescue grids</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/panchal26b.html">MOSAIC</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MS MARCO</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/du26l.html">ProtocolBench</a> · <a href="https://proceedings.mlr.press/v306/li26fz.html">HeraSys</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MuirBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MultiAgentBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26bp.html">TRUCE</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MultiArith</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/ChilleD/MultiArith/viewer/default/test?views%5B%5D=test">Release entry</a> · <a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a> · <a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a> · <a href="https://proceedings.mlr.press/v306/zhang26ji.html">RADAR</a> · <a href="https://proceedings.mlr.press/v267/zhang25bi.html">MaAS</a> · <a href="https://arxiv.org/abs/2610.13144">Competence-Aware</a> · <a href="https://arxiv.org/abs/2603.19677">GoAgent</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MultiNews</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2606.03867">KG-MoA Summarization</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MultiWebGen</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1785/">Release entry</a> · <a href="https://aclanthology.org/2026.emnlp-main.1785/">DCA</a></td>
+  <td>Unnamed permissive research license (paper statement)</td>
+  <td>Release described in source paper; no named license instrument. EMNLP2026 Appendix PDFp17</td>
+</tr>
+<tr>
+  <td>MultiXScience</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2606.03867">KG-MoA Summarization</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MUMBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2609.12320">AIM / MUMBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MuSiQue</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2502.02533">MASS</a> · <a href="https://proceedings.mlr.press/v306/chen26gp.html">DECOR</a> · <a href="https://proceedings.mlr.press/v306/chen26et.html">Critic–Reasoner</a> · <a href="https://proceedings.mlr.press/v306/he26o.html">Search-R2</a> · <a href="https://aclanthology.org/2026.emnlp-main.2214/">CARL</a> · <a href="https://aclanthology.org/2026.acl-long.1399/">MHGPO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>MVBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Narrative-Discourse</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wang26jo.html">BACO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Narrow Tunnel</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2611.06409">ZSC / CFD</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>NASA/Lost-at-Sea/Student-President rankings</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pappu26a.html">Expertise Gap</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Natural Questions</td>
+  <td>study variant or case</td>
+  <td><a href="https://arxiv.org/abs/2308.08155">AutoGen</a> · <a href="https://proceedings.mlr.press/v306/chen26gp.html">DECOR</a> · <a href="https://proceedings.mlr.press/v306/he26o.html">Search-R2</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Natural Questions entity adaptation</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/chen26et.html">Critic–Reasoner</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Node-contribution attack protocols</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26cc.html">BPD</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Northwind</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2610.07258">AMU / Lineage Governance</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>NoveltyBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/potter26b.html">Representation–Interaction</a> · <a href="https://proceedings.mlr.press/v306/wang26jo.html">BACO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>OmniMATH</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>OpenDeception</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26p.html">OpenDeception</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>OptiGuide</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2308.08155">AutoGen</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>OS-Harm</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/hagag26a.html">Architecture &amp; Security</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>OSWorld</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/hagag26a.html">Architecture &amp; Security</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Overcooked study adaptation</td>
+  <td>study variant or case</td>
+  <td><a href="https://arxiv.org/abs/2609.32939">Theory of Scene</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PAC-Bench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.1552/">PAC-Bench</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PandemicControl</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.979/">MACRO-LLM</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PanoSent</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26p.html">OpenDeception</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Paper-specific retrospective cardiovascular cases</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/wang26cb.html">HetMedAgent</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PARTNR-Dialog</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/zhou26i.html">LLawCo</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PDDL transfer protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.457/">LatentMem</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PerfectBlend/OpenHermes</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xiong26p.html">FusionRoute</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PersuasionForGood</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26p.html">OpenDeception</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PersuGPT</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26p.html">OpenDeception</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PHEME</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2611.41382">CRT</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PKU-SafeRLHF-V</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/fang26f.html">Debate with Images</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PlanBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PoisonRAG/HotpotQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xu26ax.html">AcMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Political-position simulation</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/pitre26a.html">Debate Diagnostics</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PopQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/chen26gp.html">DECOR</a> · <a href="https://aclanthology.org/2026.emnlp-main.457/">LatentMem</a> · <a href="https://proceedings.mlr.press/v306/he26o.html">Search-R2</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Prisoner's Dilemma</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/tewolde26a.html">CoopEval</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PrivacyLens</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/cheng26o.html">PrivAct</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Private-evidence QA protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://arxiv.org/abs/2612.03355">LatentCommBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ProofNet</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xin26d.html">BFS-Prover-V2</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ProtocolBench document teams</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/du26l.html">ProtocolBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ProtocolBench medical probes</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/du26l.html">ProtocolBench</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ProverQA Hard</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.233/">MAC-Reasoner</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Public Goods game</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.218/">Alignment Propagation</a> · <a href="https://arxiv.org/abs/2611.40554">Communication in Games</a> · <a href="https://proceedings.mlr.press/v306/tewolde26a.html">CoopEval</a> · <a href="https://proceedings.mlr.press/v306/potter26b.html">Representation–Interaction</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>PuzzleVQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>QACC</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2611.41382">CRT</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>QMSum</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.878/">MASCOT</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>RealWorldQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Red-Black</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.218/">Alignment Propagation</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>RedCode-Gen</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/hagag26a.html">Architecture &amp; Security</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Representation Wiki/MATH/GSM/TruthfulQA probes</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/potter26b.html">Representation–Interaction</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SagaLLM cited case</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/yang26dy.html">Concurrency Control · Position</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SAMSum</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26cc.html">BPD</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ScienceQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pei26a.html">CLSR / LSF</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ScienceWorld</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/park26h.html">Multi²</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SciFIBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Scrum interviews</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://zenodo.org/records/6624064">Release entry</a> · <a href="https://aclanthology.org/2026.emnlp-main.369/">Agent-as-Peer-Debriefer</a></td>
+  <td>CC BY4.0</td>
+  <td>Open deposit. v1 2022-06-08; metadata modified2024-07-16</td>
+</tr>
+<tr>
+  <td>Silo-Bench cited case</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/yang26dy.html">Concurrency Control · Position</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SimpleQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pappu26a.html">Expertise Gap</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SimpleVQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yu26bf.html">L²-VMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Smallville</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2304.03442">Generative Agents</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SoftwareDev</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html">MetaGPT</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Spatial Generative-Agents variant</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/pan26k.html">ScaleSim</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Spider</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yang26dh.html">MARS-SQL</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Spider-DK</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/yang26dh.html">MARS-SQL</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SQuAD</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/miao26b.html">SDR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SRDD</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1320d2e2842169c6fc89dcbd80e94d0-Abstract-Conference.html">Puppeteer</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Stag Hunt</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/tewolde26a.html">CoopEval</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>StateFuse validation/correction protocols</td>
+  <td>protocol or environment</td>
+  <td><a href="https://arxiv.org/abs/2607.05844">StateFuse</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>StrategyQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.457/">LatentMem</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Streaming HotpotQA document protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/wang26ee.html">E-mem</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Sugarscape</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.218/">Alignment Propagation</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SVAMP</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/ChilleD/SVAMP/viewer/default/test?views%5B%5D=test">Release entry</a> · <a href="https://aclanthology.org/2026.acl-long.1764/">GTD</a> · <a href="https://proceedings.mlr.press/v306/zhao26af.html">MAGE</a> · <a href="https://proceedings.mlr.press/v306/guan26i.html">MOC</a> · <a href="https://proceedings.mlr.press/v306/zhang26ji.html">RADAR</a> · <a href="https://arxiv.org/abs/2610.13144">Competence-Aware</a> · <a href="https://arxiv.org/abs/2603.19677">GoAgent</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SWE-bench Lite</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/hu26bg.html">EvoMAS</a> · <a href="https://aclanthology.org/2026.emnlp-main.2214/">CARL</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>SWE-bench Verified</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2610.16120">ScaleMAS</a> · <a href="https://proceedings.mlr.press/v306/hu26bg.html">EvoMAS</a> · <a href="https://proceedings.mlr.press/v306/ruan26e.html">AOrchestra</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Synthetic MSM</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2611.41382">CRT</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Tacit search-and-rescue cases</td>
+  <td>protocol or environment</td>
+  <td><a href="https://aclanthology.org/2026.findings-emnlp.2015/">Tacit Coordination / Focal Points</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>TDKPS tweet/probe protocols</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/bridgeford26a.html">TDKPS</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>TDW-MAT</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pei26d.html">Tact / TRM</a> · <a href="https://proceedings.mlr.press/v306/zhou26i.html">LLawCo</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Terminal-Bench2.0</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/ruan26e.html">AOrchestra</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>TextCraft</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/park26h.html">Multi²</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>TicTacToe</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/he26u.html">Strat-Reasoner</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Tiny Hanabi</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2611.06409">ZSC / CFD</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>TLDR</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/liu26k.html">CoLLM-CC / DC</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>TPC-H schema adaptation</td>
+  <td>study variant or case</td>
+  <td><a href="https://arxiv.org/abs/2610.07258">AMU / Lineage Governance</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Traveler's Dilemma</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/tewolde26a.html">CoopEval</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>TriviaQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.296/">DITS</a> · <a href="https://proceedings.mlr.press/v306/chen26gp.html">DECOR</a> · <a href="https://aclanthology.org/2026.emnlp-main.457/">LatentMem</a> · <a href="https://proceedings.mlr.press/v306/he26o.html">Search-R2</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Trust Game</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/tewolde26a.html">CoopEval</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>TruthfulQA</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wu26bg.html">LMNet</a> · <a href="https://proceedings.mlr.press/v306/li26fz.html">HeraSys</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Two-round visual shape counting</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/noorani26a.html">Online Collaboration Calibration</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>UCSB interviews</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://datadryad.org/dataset/doi:10.25349/D9402J">Release entry</a> · <a href="https://aclanthology.org/2026.emnlp-main.369/">Agent-as-Peer-Debriefer</a></td>
+  <td>CC0</td>
+  <td>Open de-identified deposit; Dryad dataset terms. Published2021-10-05; file version2024-10-04</td>
+</tr>
+<tr>
+  <td>Upward-reporting obstructed-document tasks</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/guo26k.html">Upward Deception</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Urban-planning interview-derived questions</td>
+  <td>study variant or case</td>
+  <td><a href="https://proceedings.mlr.press/v306/pitre26a.html">Debate Diagnostics</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>USPTO-50K/FULL</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/li26gs.html">Retro-Expert</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>VerdictBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/piggi/VerdictBench">Release entry</a> · <a href="https://proceedings.mlr.press/v306/sun26v.html">CyberJurors</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>VIKI-L2</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/pei26d.html">Tact / TRM</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ViMs</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2606.03867">KG-MoA Summarization</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>VN-MDS</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://arxiv.org/abs/2606.03867">KG-MoA Summarization</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>VQA2</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.aacl-long.31/">BusMA</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>WebWalker</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.acl-long.296/">DITS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>WildChat</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/wang26jo.html">BACO</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>WorkBench</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/hu26bg.html">EvoMAS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>WVS</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/seo26a.html">OG-MAR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>xbench-DeepSearch2510</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://huggingface.co/datasets/xbench/DeepSearch-2510">Release entry</a> · <a href="https://arxiv.org/abs/2612.03504">COS</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>xCodeEval</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://aclanthology.org/2026.findings-acl.1393/">CollabCoder</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ZebraLogic</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/xie26o.html">TeamTR</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>Zero-cost information-exchange protocol</td>
+  <td>protocol or environment</td>
+  <td><a href="https://proceedings.mlr.press/v306/yadav26a.html">Zero-cost Cooperation</a></td>
+  <td>Unspecified</td>
+  <td>Source-defined protocol/environment; implementation and third-party assets have separate terms. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+<tr>
+  <td>ZINC molecular candidates</td>
+  <td>named dataset or benchmark</td>
+  <td><a href="https://proceedings.mlr.press/v306/ran26a.html">MCCE</a></td>
+  <td>Unspecified</td>
+  <td>Source-study description; separate release/access conditions unspecified. Per-study read version, dataset slices and protocol definitions</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

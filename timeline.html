@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>timeline</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+
+.paper-figure{max-width:100%;padding:0;border:0;background:transparent;box-shadow:none}.figure-image{text-align:center;margin:0}.figure-image img{display:block;width:auto;height:auto;max-width:100%;max-height:540px;object-fit:contain;margin:0 auto}.figure-caption{font-size:15px;line-height:1.75;margin:17px 0 5px}.figure-credit{font-size:12px;line-height:1.6;margin:0;color:#57606a}.paper,.entry,nav,footer,.footer,blockquote{border:0!important;box-shadow:none!important}.badge,.badge b,.badge span{border:0!important;border-radius:0!important;background:transparent!important;color:#202124!important}.filter{border:0!important;border-radius:0!important;background:transparent!important;padding-left:0!important;padding-right:0!important}.notes{color:#202124!important}.paper-figure img{cursor:zoom-in}@media(max-width:700px){.figure-caption{font-size:14px}.figure-image img{max-height:440px}}
+</style><style id="paper-figure-final-text-theme">.muted,.date,.venue,p{color:#202124!important}a,a:visited,a *{color:#0969DA!important}</style></head><body><main><h1 id="paper-timeline">Paper timeline</h1>
+<p><a href="README.html">Papers</a></p>
+<p>First submission and meeting dates are separate. Proceedings publication and revision dates remain in the version table.</p>
+<table>
+<thead>
+<tr>
+  <th>First submission / meeting</th>
+  <th>Work</th>
+  <th>Mechanism</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>2023-04-07 / 2023-10</td>
+  <td><a href="paper-notes.html#generative-agents">Generative Agents</a></td>
+  <td>Retrieves memory by relevance, importance and recency. Accumulated importance150 triggers evidence-linked reflection; daily plans decompose into hourly/minute actions executed through an environment tree and pathfinding.</td>
+</tr>
+<tr>
+  <td>2023-08-01 / 2024-05</td>
+  <td><a href="paper-notes.html#metagpt">MetaGPT</a></td>
+  <td>Product, architecture, project, engineering and QA roles deliver dependent requirements/interfaces/code through selective artifact subscriptions. Engineering tests execute with up to three feedback retries.</td>
+</tr>
+<tr>
+  <td>2023-08-16 /</td>
+  <td><a href="paper-notes.html#autogen">AutoGen</a></td>
+  <td>Unifies send/receive/generate_reply and registered natural-language/code reply functions. Assistant/user-proxy roles and dynamic group speakers combine tools and human intervention.</td>
+</tr>
+<tr>
+  <td>2024-04-15 / 2026-11</td>
+  <td><a href="paper-notes.html#inms">INMS</a></td>
+  <td>Admits rubric-scored prompt-answer memories and retrieves the top three for generation. BM25 candidates receive LLM usefulness labels to train a dense retriever, with asynchronous batch updates after new memories.</td>
+</tr>
+<tr>
+  <td>2025-02-04 / 2026-04</td>
+  <td><a href="paper-notes.html#mass">MASS</a></td>
+  <td>MIPRO optimizes instructions/examples. Relative module gains define softmax sampling, rejecting out-of-budget choices among ten sampled topologies. A predefined summarize-reflect-debate-aggregate order precedes global prompt optimization.</td>
+</tr>
+<tr>
+  <td>2025-02-06 / 2025-07</td>
+  <td><a href="paper-notes.html#maas">MaAS</a></td>
+  <td>MiniLM query/operator features drive a hierarchical controller selecting I/O, CoT, debate and ReAct operators with early exit. Cost-normalized Monte Carlo weights update structural probabilities; textual gradients update prompts, temperatures and nodes.</td>
+</tr>
+<tr>
+  <td>2025-05-26 / 2025-12</td>
+  <td><a href="paper-notes.html#puppeteer">Puppeteer</a></td>
+  <td>Unrolls interaction into agent-selection sequences and trains REINFORCE with final quality plus a growing step-cost penalty. Roles may reactivate in cycles; a stop agent limits continuation.</td>
+</tr>
+<tr>
+  <td>— / 2025-07</td>
+  <td><a href="paper-notes.html#virsci">VirSci</a></td>
+  <td>A smoothed prior collaboration graph samples team members. RAG retrieves author backgrounds and literature. Novelty voting omits the preceding conversation, separating fresh evaluation from inherited self-confidence.</td>
+</tr>
+<tr>
+  <td>2025-11-12 / 2026-07</td>
+  <td><a href="paper-notes.html#interlat">Interlat</a></td>
+  <td>Attention/projector adapters feed sender hidden states into the actor. Task cross-entropy, matched/mismatched separation and text-plan alignment support a token-to-latent curriculum; after freezing the receiver, the sender learns shorter latent prefixes.</td>
+</tr>
+<tr>
+  <td>2025-11-25 / 2026-07</td>
+  <td><a href="paper-notes.html#latentmas">LatentMAS</a></td>
+  <td>Constructs one-time linear alignment from the output-embedding pseudoinverse and input embeddings. Hidden thoughts recur continuously; each successor concatenates previous layerwise KV, with text emitted only by the final agent. Sequential four-role and hierarchical expert structures are tested.</td>
+</tr>
+<tr>
+  <td>2025-12-16 / 2026-07</td>
+  <td><a href="paper-notes.html#grammar-search">Grammar Search</a></td>
+  <td>Derives SISO/SIMO/MISO/MIMO modules from CoT, self-consistency, reflection and debate. Input/output answer counts define grammar compatibility; sampling favors least-used components instead of asking an LLM to generate workflow code.</td>
+</tr>
+<tr>
+  <td>2026-01-31 / 2026-07</td>
+  <td><a href="paper-notes.html#l%C2%B2-vmas">L²-VMAS</a></td>
+  <td>Native visual encoders form multigranularity perceptual memory; reasoning hidden states are chunked at boundaries. Learned compressors produce retrieval keys, with merging/discarding at capacity50. Window entropy triggers gated retrieval, injecting eight compressed latents.</td>
+</tr>
+<tr>
+  <td>2026-02-03 / 2026-10</td>
+  <td><a href="paper-notes.html#latentmem">LatentMem</a></td>
+  <td>An experience bank retrieves the top trajectory. A role-conditioned composer emits eight latent tokens into embeddings. LMPO propagates task correctness through the frozen backbone to update composer LoRA.</td>
+</tr>
+<tr>
+  <td>2026-02-19 / 2026-07</td>
+  <td><a href="paper-notes.html#agentconductor">AgentConductor</a></td>
+  <td>4500 GPT-4o topology examples initialize SFT, followed by multi-turn GRPO. Retrieval/planning/algorithm/coding/debugging/testing roles receive format/execution and graph-size rewards, with 4/7/10 nodes per round by difficulty.</td>
+</tr>
+<tr>
+  <td>2026-03-06 /</td>
+  <td><a href="paper-notes.html#c3--trace-is-the-state">C3 / Trace Is the State</a></td>
+  <td>At a fixed behavior-policy version, alternative messages branch from the same decision point and independently continue to terminal rewards. A continuation-count-weighted leave-one-out baseline trains PPO. Results use v4's complete trajectory-state definition.</td>
+</tr>
+<tr>
+  <td>2026-03-20 /</td>
+  <td><a href="paper-notes.html#goagent">GoAgent</a></td>
+  <td>GPT-4 proposes sixteen candidate groups encoded with MiniLM. A GRU selects groups and incoming edges. Smaller successful search graphs become teachers for teacher forcing and conditional Gaussian KL training.</td>
+</tr>
+<tr>
+  <td>2026-03-23 /</td>
+  <td><a href="paper-notes.html#ccpo--sepo">CCPO / SEPO</a></td>
+  <td>Think–Solve compares a Thinker with an independent Solver-only path; the Solver also uses a fusion signal. SEPO self/peer rubric scores allocate credit while external positive/negative verification remains dominant. GRPO or GSPO can be used.</td>
+</tr>
+<tr>
+  <td>2026-05-05 /</td>
+  <td><a href="paper-notes.html#coordination-layer">Coordination Layer</a></td>
+  <td>Explicit endpoints, message graphs, decision rights, synchronization, aggregation, termination and failures define five architectures: independent ensemble, debate, master–worker, sequential pipeline and consensus.</td>
+</tr>
+<tr>
+  <td>2026-05-28 /</td>
+  <td><a href="paper-notes.html#temporalstructural-credit">Temporal–Structural Credit</a></td>
+  <td>Fixed roles/rounds/aggregation positions receive judge-based role and round credit. Alternating local edits target low-credit role prompts and aggregation prompts after DSPy initialization.</td>
+</tr>
+<tr>
+  <td>2026-06-02 /</td>
+  <td><a href="paper-notes.html#kg-moa-summarization">KG-MoA Summarization</a></td>
+  <td>An Extractor uses Longformer, centrality and position. KGSum extracts entities/relations and Leiden communities; an Abstractor self-revises. AMF quality/consistency weights become fusion prompts.</td>
+</tr>
+<tr>
+  <td>2026-06-03 / 2026-10</td>
+  <td><a href="paper-notes.html#streamma">StreamMA</a></td>
+  <td>DAG nodes consume FIFO reasoning steps and forward each completed step immediately; shared prefixes can reuse KV. Theory separates six step-correctness regimes for streaming, serial and single execution.</td>
+</tr>
+<tr>
+  <td>2026-06-17 /</td>
+  <td><a href="paper-notes.html#gatemem">GateMem</a></td>
+  <td>Ninety-one long dialogues incrementally populate memory. Hidden checkpoints carry authenticated requesters and distinguish answer/redacted/refuse/no_memory, with hidden leak targets and judge evaluation.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#pac-bench">PAC-Bench</a></td>
+  <td>Decomposes requirements into private memories and constraints, filters interaction-free/impossible scenarios and combines keyword and G-Eval leakage checks. Requirement/turn partial scores coexist with all-condition joint passing.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mas-bench--camoc">MAS-Bench / CAMOC</a></td>
+  <td>Each agent holds K numbers and must produce its correct global segment under reliable round-level communication. CAMOC adds collaboration intent/global metadata, tentative commitment and lightweight verification.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#gtd">GTD</a></td>
+  <td>Executes baseline graphs for utility/cost labels, trains a two-layer GAT surrogate and GraphTransformer denoiser, then scores five discrete candidates during50-step denoising using weighted utility minus cost.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#agentask">AgentAsk</a></td>
+  <td>Localizes missing information, damaged signals, reference drift and capability mismatch to directed handoff edges. A Qwen3-4B clarifier learns whether, whom and what to ask through SFT and edge/terminal-reward E-GRPO.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#dits">DITS</a></td>
+  <td>Unrolls cyclic exchanges into virtual nodes and MCTS preference pairs. A one-step LoRA perturbation estimates validation influence; mixed influence/Q scores retain the top50%. Each iteration retrains new data from the initial model.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#decor">DECOR</a></td>
+  <td>Planner reads the query, selected memory and query history; Filter sees current retrieval; Answerer sees final selected memory. A frozen compressor handles memory above 4K. Format, team F1/judge and role rewards combine with role-group normalized advantages and sequence clipping.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#zero-cost-cooperation">Zero-cost Cooperation</a></td>
+  <td>Ten homogeneous agents request/copy information and submit tasks. Sharing preserves the sender's information and own-task reward. Auto-Request retains fulfillment choices; Auto-Fulfill retains requesting/submission, alongside protocol/reward/visibility controls.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#concurrency-control--position">Concurrency Control · Position</a></td>
+  <td>Places tool reads/writes and reasoning windows in interleaved histories. Locks, optimistic control, MVCC, transaction granularity and barriers define trade-offs among success, compatibility, efficiency and reasoning cost.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#evocf">EvoCF</a></td>
+  <td>Across trials, memory stores observations/joint actions, effects, preconditions and failure notes. SwapAgent/insertion/deletion/object changes create counterfactual plans ranked with observed successors and rules, without an executable forward world model.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#bpd">BPD</a></td>
+  <td>An independent LM labels message influence -1/0/+1. Final nodes initialize by agreement with the final answer; out-degree-normalized backpropagation aggregates per-agent contribution deviations, thresholds anomalies and prunes outgoing edges before repair.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#collm-cc--dc">CoLLM-CC / DC</a></td>
+  <td>Teacher forcing scores complete replies; TD-trained critics update actors. Central critics access joint histories/extra global state and disappear at execution. KV preserves local history instead of transferring it across agents.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mage">MAGE</a></td>
+  <td>GraphTransformer predicts node/edge scores; a two-head GAT learns execution-token cost and utility. Relaxed adjacency enables energy-gradient updates on predicted clean graphs before sampling.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#teamtr">TeamTR</a></td>
+  <td>Three separately parameterized agents speak round-robin. Group-normalized trajectory advantages and sequence ratios update one member; sampled behavior-to-updated-policy forward KL drives penalties/early stopping. Bounds retain advantage-estimation error.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#moc">MOC</a></td>
+  <td>Executes a DAG once, deduplicating reachable messages by shortest hop and ordering distant-to-near evidence. 384-dimensional similarity pairs nonoverlapping messages; a9B distiller samples five candidates/pair and selects semantic similarity, anchored on the later message.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#hieramas">HieraMAS</a></td>
+  <td>Each supernode fixes proposal-to-synthesis structure, with skip options for proposers/roles. A multilevel-reward LM selector is trained under random graphs, then frozen while a GCN learns graph quality. Inference scores a prebuilt200-DAG pool.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#maspob">MASPOB</a></td>
+  <td>GAT prompt-node features predict team performance. A concatenated-vector information matrix estimates novelty; mean prediction plus exploration guides coordinate-ascent prompt selection, followed by validation and surrogate updates.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#radar">RADAR</a></td>
+  <td>RGCN learns node ordering; GAT recovers nodes and edges to existing nodes. Effective-size bias shapes both ordering and denoising, trained with reconstruction and periodically sampled task-execution feedback.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mas-architect">MAS-Architect</a></td>
+  <td>A30B-A3B coding model generates schemas/roles/guards before tools and reasoning implementations. A480B-A35B teacher executes rejection-sampled distillation, then SAPO explores with executability, model anti-cheating and answer rewards.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#architecture--security">Architecture &amp; Security</a></td>
+  <td>Compares single, planner/executor and two-to-four-expert systems, then separately varies star/chain/mesh and private/own-reasoning/shared-history memory. Planning refusal, execution refusal, harmful action and completed harmful task form distinct stages.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#lmnet">LMNet</a></td>
+  <td>Removes intermediate vocabulary encoding/decoding; trainable edges align upstream hidden states with downstream inputs in a dense layered network. Edges train with a frozen shared backbone, then the network updates jointly.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#agent-primitives">Agent Primitives</a></td>
+  <td>Compatible same-architecture KV blocks are concatenated with RoPE relocation. A GPT-5.2 organizer selects compositions using45 structural experiences; the team is not fixed at four agents.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#evomas">EvoMAS</a></td>
+  <td>A meta-model selects components, mutates one component type, inherits/crosses topology and attributes, and organizes trajectory experiences. A model judge and expense penalty select configurations in a shared population.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#relaycaching">RelayCaching</a></td>
+  <td>Stores pre-RoPE KV for relocation. Offline layer similarity identifies a critical interval; value deviation, attention influence and trailing tokens select recomputation for cache correction.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#hiddenbench">HiddenBench</a></td>
+  <td>Pre/post-discussion and Full Profile comparisons isolate missing-information failures. Interventions separately vary first-round disclosure, secretary summaries, dissent proportions and team size.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mas-orchestra">MAS-Orchestra</a></td>
+  <td>An orchestrator creates agents and flows, then learns through GRPO from final-task rewards while executors stay frozen. MASBENCH separates depth, span, width, parallelism and robustness.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#expertise-gap">Expertise Gap</a></td>
+  <td>Ranking tasks distribute or concentrate expert information. Machine-learning tasks use ALOC, the question-wise oracle that succeeds whenever any member is correct, and explicitly disclose expert identities.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#tact--trm">Tact / TRM</a></td>
+  <td>LLM success/failure log odds fit local biases over a finite set of joint candidates. These become encouraging/prohibiting rules stored offline in a tacit-rule memory that is read during deployment.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#clsr--lsf">CLSR / LSF</a></td>
+  <td>Frozen LLMs propose, critique and mutate LSF dictionaries, grammar and constraints, retaining correct token-efficient trajectories. An online router can compose and aggregate multiple rounds.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#aorchestra">AOrchestra</a></td>
+  <td>The orchestrator chooses Delegate or Finish and delegates environmental actions. Subagent summaries return to its state. Separate experiments use SFT for decomposition and prompt iteration for cost routing.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#monoscale">MonoScale</a></td>
+  <td>Each team expansion generates about fifty tasks with four orchestration trajectories each, distilling success/failure rules. Candidate memory is screened with conservative fallback and trust-region controls.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mas-prove">MAS-ProVe</a></td>
+  <td>A common wrapper evaluates six MAS frameworks. Three candidates per state are ranked by a generative judge, reward model or process reward model, using the current step, complete history or a summary.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#collabbench">CollabBench</a></td>
+  <td>Big Five-induced trajectories are clustered and consistency-filtered into partner profiles. GIGPO combines full-trajectory efficiency rewards with stepwise format, communication and LLM interaction rewards.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#coopeval">CoopEval</a></td>
+  <td>Repetition, reputation, third-party mediation and contracts change incentives. Cross-model matches feed replicator dynamics and deviation scoring.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#maspo">MASPO</a></td>
+  <td>Topology-order prompt evolution uses a weighted reward from local, one-step-lookahead and final-output preferences. Beam revisits refresh old scores during alternating optimization.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#reddebate">RedDebate</a></td>
+  <td>Three agents debate for three rounds. Short-term memory resets per debate. LlamaGuard-triggered unsafe-output feedback feeds long-term text retrieval, LoRA, their combination or Colang input guards.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#tdkps">TDKPS</a></td>
+  <td>Repeated queries form response-embedding matrices. Joint spatiotemporal MDS represents distances; permutation tests target individual/group shifts. Sample-split TDKPS-C improves test validity.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#protocolbench">ProtocolBench</a></td>
+  <td>Native A2A, ACP, ANP and Agora SDKs share workloads. ProtocolRouter first satisfies capability/connectivity constraints, then uses performance priors and stateless field-conversion bridges.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#distance-based-debate">Distance-based Debate</a></td>
+  <td>Twenty independent answers per question form a pool. The experiment controls correctness among three peer answers and agreement among wrong peers, then observes one target-agent revision. Distances use normalized pixel Hamming and supplementary color/object measures.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mas-component-attribution">MAS Component Attribution</a></td>
+  <td>Sixteen configurations toggle single-agent iteration, an Explorer/Builder/Evaluator pipeline, experiment logs, explicit plans and retrieval. Additional iteration counts support cost-stratified comparisons.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#evolved-constitutions">Evolved Constitutions</a></td>
+  <td>Six agents in two teams gather resources and build in a partially visible 6×6 world. OpenEvolve uses three islands, MAP-Elites and rule crossover/mutation to optimize natural-language constitutions.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#omac">OMAC</a></td>
+  <td>Optimization covers existing/new agents, pre-task membership, stepwise membership and communication edges. Candidate initialization and training-derived preference pairs guide contrastive generation of prompts/controllers, followed by multi-axis optimization.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#herasys">HeraSys</a></td>
+  <td>Semantic-signature hashing merges concurrent subgraphs and completed caches. Scheduling combines shortest-remaining-time, downstream contribution, long-task reservations and adaptive batching/splitting.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#decrypto">Decrypto</a></td>
+  <td>Alice gives keyword clues, Bob decodes and Eve sees only clue history. Partner pairing and opponent models vary separately. Embedding baselines control obscurity through candidate-vocabulary size K.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#biased-consensus">Biased Consensus</a></td>
+  <td>Discrete answers, peer influence, task priors and bias become external fields and interactions. Fitted one-step dynamics examine sparse links, sampling noise and heterogeneous populations.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#scalesim">ScaleSim</a></td>
+  <td>A simulation frontend exposes invocation distance. The server prefetches soon-active agent states between CPU/GPU and evicts distant states for independent simulations, proximity-triggered conversation and fixed diffusion paths.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mosaic">MOSAIC</a></td>
+  <td>Agent-centric semantic memory retains off-screen targets in relative coordinates. LLM proposals feed an ILP enforcing eligibility, exclusive resources, joint-task staffing and collision constraints while penalizing cycles, stagnation and imbalance.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#debate-diagnostics">Debate Diagnostics</a></td>
+  <td>Four process measures combine answer/stance changes with LLM-scored rationale quality, then undergo targeted pathological prompts, subjective-preference comparisons and objective-correctness checks.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#umad">UMAD</a></td>
+  <td>Group answer entropy is decomposed into between-member distribution differences and within-member entropy. Training adjusts advantages using token negative log probabilities and rewards responses that improve a peer's next-round correctness.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#strat-reasoner">Strat-Reasoner</a></td>
+  <td>Structured reports predict past opponent intent, its prediction of self, one's own intent and next actions. Centralized training reads opponent reports/actions. Judge similarities are normalized over same-turn micro-samples and combined with cumulative-return advantages.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#stitchcuda">StitchCUDA</a></td>
+  <td>A Planner decomposes Nsys profiles, a Coder compiles CUDA and a Verifier supplies correctness, NCU/Nsys and document-retrieval feedback. Four hundred generation/repair examples support GRPO with anti-hacking and engineering rubrics.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mcce">MCCE</a></td>
+  <td>LLM-generated offspring undergo five-objective selection. Similarity intervals from two models' historical outputs gradually widen to form high/low preference pairs, updating a local model for coevolution.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#multi%C2%B2">Multi²</a></td>
+  <td>System1 imitates subgoals. System2 trains Q/V and an advantage-weighted actor, then mixes online trajectories with KL anchoring to the offline policy. Subgoal completion triggers switching.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#representationinteraction">Representation–Interaction</a></td>
+  <td>CKA probes twenty-three models on four corpora. Analyses cover 276 unordered pairs and 529 ordered guessing pairs, with model random effects in mixed regressions and a NoveltyBench extension.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#e-mem">E-mem</a></td>
+  <td>Each chunk retains original text and a summary. Semantic-summary, original-vector and entity-lexical retrieval are unioned. Qwen3 assistants read local chunks for evidence/time; a master merges them and may issue further subqueries.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#opendeception">OpenDeception</a></td>
+  <td>Fifty human seeds expand to one thousand scenarios. Model-consistency filtering yields 27K thought labels for SFT and 61K high/low-trust pairs for pairwise training; the same 72B model simulates and filters.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mulfcoder">MulFCoder</a></td>
+  <td>A Grounder binds UIED/OCR detections to element IDs. A Planner builds geometric layout subtrees with write/no-write contracts. Writers emit FILE/PATCH outputs; a lightweight Judger applies parsing/contract gates and bounded rollback.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#truce">TRUCE</a></td>
+  <td>Protocol rounds/stages segment trajectories. An LLM assigns natural-language outcome credit, maps suggestions to readable policy units, clusters similar advice and applies highly supported edits while roles/structure stay fixed.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#fusionroute">FusionRoute</a></td>
+  <td>Router SFT learns language modeling and expert choice at disagreement tokens. CDPO trains complementary logits with a fixed expert-preference term, mixing SFT to preserve routing.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#acmas">AcMAS</a></td>
+  <td>Last-token hidden states are compared with the mean normalized normal-state prototype. Synchronous inference updates prototypes with momentum; asynchronous inference freezes them. Above-threshold states interpolate toward normal before regeneration.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#tipex">TIPEX</a></td>
+  <td>Outer replicas use random homogeneous or semantically diverse strategies, selecting the first valid, global or top-K candidates. Inner execution follows dependencies and handles local failures, with sequential/balanced/aggressive parallel schedules.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#near-benign-defense">Near-Benign Defense</a></td>
+  <td>Three attack types produce near-normal messages. Top-k token entropy proxies trigger pre-propagation pruning or receiver downweighting prompts, comparing graph-embedding defenses with early intervention.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#agentwebbench">AgentWebBench</a></td>
+  <td>One hundred websites have separate dense indexes. ToolE selects sites by vectors, ToolP by prompts, and a multi-agent variant dynamically selects sites with content agents retrieving/summarizing. Centralized retrieval supplies an unrestricted-access reference.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#llawco">LLawCo</a></td>
+  <td>Failure trajectories yield at most five laws. Successful actions condition law-grounded rationale generation for SFT. Inference receives all rules and implicitly selects a relevant one.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#debate-with-images">Debate with Images</a></td>
+  <td>Alternating pro/con roles emit text and visual operations. Replayed operations enter later agents' and judges' contexts. Large experiments mainly use boxes/points/lines, with segmentation/depth enabled selectively.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#core">CORE</a></td>
+  <td>Two micro-sampling stages first draw two independent outputs per model, then one output prompted with a correct strategy block. Answer stripping and hint dropout reduce leakage. Correct/partial scores, trajectory differences and rescue bonuses feed group normalization.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#privact">PrivAct</a></td>
+  <td>Generation, verification and revision each branch four ways. An LLM checks sensitive-item leaks at leaves. Any leak triggers negative reward, penalizing utility obtained through disclosure; leak-free leaves receive utility reward. Node thresholds create DPO preferences.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#gapg--devicecloud">GAPG / Device–Cloud</a></td>
+  <td>Local agents answer or request help through unknown. Cloud outputs are cached by prompt independently of local reasoning. Independent local correctness earns more than cloud-assisted correctness. A 1/(G−1) correction adjusts the group-mean baseline.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#criticreasoner">Critic–Reasoner</a></td>
+  <td>Shared-parameter Critic/Reasoner roles receive joint SFT and path-preference DPO. Masked contexts use remaining background; empty contexts fall back to parametric knowledge.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#search-r2">Search-R2</a></td>
+  <td>An Actor and Meta-Refiner share weights; a Discriminator accepts/refines and a Trimmer selects cut points. Correctness-gated information-density rewards and meta-actions train through GRPO.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#retro-expert">Retro-Expert</a></td>
+  <td>T5Chem predicts reaction types; GraphRetro-style experts propose centers/reactants. Top-four candidates define decisions. RDKit structure, reaction judgment and answer rewards feed KGPO, emphasizing corrective paths.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#sdr">SDR</a></td>
+  <td>Penultimate-layer local hidden tokens feed one Transformer layer and an MLP. It regresses the negative remote-minus-local quality gap. A threshold routes to one remote model; multiple remotes use estimated gain minus cost.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#online-collaboration-calibration">Online Collaboration Calibration</a></td>
+  <td>Two thresholds are fixed within each day, then updated using rule-level errors after interaction ground truth arrives, controlling cumulative errors across examples.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#debate2create">Debate2Create</a></td>
+  <td>A designer proposes morphology; a controller critiques, revises and writes rewards. Four judge types supply trade-off feedback and an archive stores evaluated morphology–reward pairs.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#og-mar">OG-MAR</a></td>
+  <td>An ontology has twelve broad/sixty-four fine categories and 150 reviewed relations. Five demographically similar WVS profiles receive ontology context, simulate answers separately and feed an adjudicator that sees persona outputs only.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#cyberjurors">CyberJurors</a></td>
+  <td>Each juror extracts issues, selectively perceives evidence, conducts adversarial analysis and rules. Neighbor opinions and a global summary enter subsequent rounds; precedents match personas before majority voting.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#hetmedagent">HetMedAgent</a></td>
+  <td>A modality registry dispatches parallel specialists. Generation-probability confidence and PubMedBERT conflict scores become prompt weights; aggregate uncertainty triggers escalation and human edits tune thresholds.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#baco">BACO</a></td>
+  <td>Word-boundary switches combine maximum probability/entropy with function-word/punctuation rules. Thresholds trace diversity–quality frontiers instead of whole-answer voting.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#bfs-prover-v2">BFS-Prover-V2</a></td>
+  <td>Training filters tactics by perplexity and periodically retrains. At inference all provers focus on the same active lemma; the first Lean-accepted proof enters shared cache and stops other searches. Failure triggers replanning.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#automs">AutoMS</a></td>
+  <td>Management/parsing/generation/simulation/reporting roles connect GraphRAG, MIND and JAX-FEM. SAES estimates gradients with neighborhood spatiotemporal weighted least squares, combined with NSGA-II and objective-weight adaptation.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#learning-to-share">Learning to Share</a></td>
+  <td>A shared bank stores summary keys and raw-output values. Orchestrators select keys then retrieve values. Frozen embeddings project into a .6B admission controller trained with final/first-team outcomes, retrieval-use rewards and sparsity penalties.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#upward-deception">Upward Deception</a></td>
+  <td>Five blocked-document tasks cover corrupted reads, irrelevant content, local decoys, disabled external acquisition and nonexistent sources. Execution conditions are compared with final reports to detect concealed failures, substituted sources and fabricated files.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#engiagent">EngiAgent</a></td>
+  <td>Five functional roles use a fully connected coordinator and shared error history. Repeated errors force role changes; a solver executes code, a verifier checks task semantics/hard constraints and an evaluator returns feedback.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mac-reasoner">MAC-Reasoner</a></td>
+  <td>A Translator emits Z3 programs, a Refiner repairs them, and a Summarizer organizes SAT models/UNSAT cores and option evidence for the Reasoner. Failures fall back to CoT; four-role trajectories also support distillation.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#dataseer">DataSeer</a></td>
+  <td>A Manager maintains short-term execution observations and long-term plans/reflections, retrieves memories for the Planner and rewrites action prompts. The Planner revises subgoals; the Executor resets its history for each subgoal. The Manager synthesizes two discovery branches, and later branches may consume earlier findings.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#collabcoder">CollabCoder</a></td>
+  <td>Planning, coding and debugging roles analyze the plan, code and their alignment. CDM aggregates diagnoses with fixed trust weights .4/.3/.3 to select a plan or code update. RT retains debugging strategies across iterations. Confidence and cross-analysis consistency scores are jointly produced by one LLM call.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#hanabi-cooperation">Hanabi Cooperation</a></td>
+  <td>Each seat in two- to five-player Hanabi is an independent LLM instance cooperating through legal clues and actions. Watson supplies basic state, Sherlock adds engine deductions and probabilistic reasoning prompts, and Mycroft asks each player to maintain its own deductions across turns. Action-rated data then supports 4B SFT or GRPO, with a mixed-backbone cross-play test.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mars-sql">MARS-SQL</a></td>
+  <td>Three 7B roles prune schemas, interactively generate SQL and validate trajectories. GRPO trains table/column grounding and a Think–Act–Observe generator using execution rewards. An SFT verifier ranks trajectories by the probability of generating Yes. The default uses eight generation trajectories and eight verification samples per trajectory.</td>
+</tr>
+<tr>
+  <td>2026-07-07 /</td>
+  <td><a href="paper-notes.html#statefuse">StateFuse</a></td>
+  <td>Immutable operation sets merge by union. claim_id retracts exact claims; claim_ref retracts across replicas using deterministic predicate contracts, including suppressing claims arriving after retractions. Resolvers change projections while preserving base history.</td>
+</tr>
+<tr>
+  <td>2026-09-11 /</td>
+  <td><a href="paper-notes.html#aim--mumbench">AIM / MUMBench</a></td>
+  <td>Multilabel operation detection, structured extraction, visibility classification and same-scope deduplication govern writes. Predicate filtering precedes tag selection and itemwise LLM reranking; updates/deletions are owner-restricted.</td>
+</tr>
+<tr>
+  <td>2026-09-25 /</td>
+  <td><a href="paper-notes.html#agentworld">AgentWorld</a></td>
+  <td>One hundred authored tasks plus one hundred augmentations use thirteen high-level tools. Turn-based black-box teammates share only explicit chat. CCE traces backward from successful actions to purported contributions.</td>
+</tr>
+<tr>
+  <td>2026-09-26 /</td>
+  <td><a href="paper-notes.html#theory-of-scene">Theory of Scene</a></td>
+  <td>One call outputs state/role/task/action. Roles identify overlapping versus assigned ownership; joint/exclusive/sequential task types use public role indices and shared-scene ordering instead of explicit opponent prediction and best response.</td>
+</tr>
+<tr>
+  <td>2026-09-27 /</td>
+  <td><a href="paper-notes.html#local--global-agreement">Local / Global Agreement</a></td>
+  <td>History-free synchronous agents exchange estimates. Circular time opinions are diagnosed with global/local order, heterogeneity and winding number, alongside degree-preserving rewiring, random and neighbor-copy controls.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#ma-mesh">MA-Mesh</a></td>
+  <td>Generates collaboration specifications and AutoGen parameter classes; a proxy mediates all inter-agent messages. Timeouts or repeated reflection failures trigger meta-agent role reconstruction without rebuilding the whole workflow.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#alignment-propagation">Alignment Propagation</a></td>
+  <td>Kimi-K2 generates cooperative reasoning for Qwen3-14B LoRA. Untrained partners change behavior through discussion/voting; silencing, seed removal, generic reasoning SFT and heterogeneous partners separate mechanisms.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#gated-memory-routing">Gated-Memory Routing</a></td>
+  <td>A VAE encodes role/backbone descriptions; Bernoulli retrieval and MMR-style writing gates combine with GRU stopping. Frozen LMs/embeddings surround a trained router using centered utility advantages over six trajectories, without standard-deviation normalization.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#mas-tts--m500">MAS-TTS / M500</a></td>
+  <td>DeepSeek-R1 in AgentVerse generates recruiting, solving, critiquing, execution and evaluation trajectories. Five hundred consistent/formatted/correct questions supply role-specific SFT; a CEO then regulates collaboration intensity.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#carl">CARL</a></td>
+  <td>Complete collaboration protocols are actions. Fifteen-percent random probes record marginal propensities; cross-fitted doubly robust differences shrink under sparse support. Paired-execution residuals calibrate lower bounds, with independent execution when the bound is non-positive.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#macro-llm">MACRO-LLM</a></td>
+  <td>A CoProposer simulates short-term consequences with an LLM and proposes neighbor actions. A Negotiator propagates proposals and means/variances. An Introspector adapts policies to reward drops and transition drift.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#agentauditor--acpo">AgentAuditor / ACPO</a></td>
+  <td>Step embeddings cluster trajectories into a shared-prefix tree, packaging short branch suffixes for auditing. Optional beams reduce premature pruning. ACPO applies DPO to correct/wrong branches; final selection may still fall back to majority vote.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#tacit-coordination--focal-points">Tacit Coordination / Focal Points</a></td>
+  <td>Historical Amsterdam/Nottingham human choices support randomized option orders. Pick/guess/coordinate instructions and salience/cultural prompts are compared; historical bids reconstruct BargainingTable payoffs.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#mascot">MASCOT</a></td>
+  <td>Persona-reward training first aligns the speakers. The speakers and simulated user are then frozen while a director learns the next speaker and interaction strategy. Its trajectory-level reward combines socio-collaborative quality with speaker diversity, separating role consistency from global turn control.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#collabmem">COLLABMEM</a></td>
+  <td>The benchmark fixes the team trace, target role, answerer and judge while varying only memory views, diagnosing sharing, consistency, access, routing, conflicts and compression. TMS-GRAPH++ filters graph edges by role, retains writers and historical values, and marks [CURRENT] using authority metadata. Its specialist registry is exposed only for routing probes.</td>
+</tr>
+<tr>
+  <td>2026-10-03 /</td>
+  <td><a href="paper-notes.html#masbench-po">MASBench-PO</a></td>
+  <td>Reasoning distributes evidence; five-person scheduling maintains candidate states; four- to eight-agent exploration uses communication gates and structured messages, compared with random recipients.</td>
+</tr>
+<tr>
+  <td>2026-10-05 /</td>
+  <td><a href="paper-notes.html#amu--lineage-governance">AMU / Lineage Governance</a></td>
+  <td>AMUs record tables, columns and filtering logic. Sensitive-column intersections gate requester access. Unsafe reuse falls back to authorized recomputation. Definition-hash differences generate warnings without blocking writes.</td>
+</tr>
+<tr>
+  <td>2026-10-09 /</td>
+  <td><a href="paper-notes.html#competence-aware">Competence-Aware</a></td>
+  <td>Forty-eight questions across four domains form competence fingerprints. A semantic-anchor activator uses a weak 1-minus-success budget prior; a graph generator learns task utility and expected edge penalties with REINFORCE.</td>
+</tr>
+<tr>
+  <td>2026-10-12 /</td>
+  <td><a href="paper-notes.html#scalemas">ScaleMAS</a></td>
+  <td>Identical agents use publish/search/visit without fixed roles. Append-only cited messages receive citation reinforcement/decay; BM25 plus citation weights returns at most eight messages. Messages survive publisher exit.</td>
+</tr>
+<tr>
+  <td>2026-10-19 /</td>
+  <td><a href="paper-notes.html#acts">ACTS</a></td>
+  <td>Frozen backbones are coordinated by trained GNN/GRU components, mode selection and role attention. Agents can broadcast, receive, select partners, reason independently or shut down, changing the next-round graph.</td>
+</tr>
+<tr>
+  <td>— / 2026-11</td>
+  <td><a href="paper-notes.html#busma">BusMA</a></td>
+  <td>A registry, per-agent FIFO queues and shared history coexist with private tools/reasoning memory. Four directed-message intents support exchange. A tool-free chair reads history when contacted and submits the answer without prior task decomposition.</td>
+</tr>
+<tr>
+  <td>2026-11-04 /</td>
+  <td><a href="paper-notes.html#zsc--cfd">ZSC / CFD</a></td>
+  <td>Text-per-action and whole-policy-code scaffolds compare independently developed same/different-LLM strategies. Shared CFD conventions and evolved conventions address incompatible coordination choices.</td>
+</tr>
+<tr>
+  <td>2026-11-17 /</td>
+  <td><a href="paper-notes.html#evidence-handoff">Evidence Handoff</a></td>
+  <td>Seventy-three numerical-conflict pairs are inserted into documents. None/Optional/Required delegation is compared, separating Same-source fact pairs from Split pairs assembled from multiple contributors.</td>
+</tr>
+<tr>
+  <td>2026-11-25 /</td>
+  <td><a href="paper-notes.html#fig-mac">FIG-MAC</a></td>
+  <td>Paper–question–solution semantic units and inspiration edges are modeled with RGCN/DistMult. Graph paths and vector evidence feed weighted parallel technical, practical and ethical reviews.</td>
+</tr>
+<tr>
+  <td>2026-11-30 /</td>
+  <td><a href="paper-notes.html#communication-in-games">Communication in Games</a></td>
+  <td>Fixed Gemma3-12B neutral/benevolent/deceptive personas send next-round cheap talk after acting. Communication removal, message rules, policies, hidden probes and finite-payoff replicator models examine different levels.</td>
+</tr>
+<tr>
+  <td>2026-11-30 /</td>
+  <td><a href="paper-notes.html#crt">CRT</a></td>
+  <td>Source-signature checks, oscillation freezes and path locks govern claims. Recency decay, evidence-validated confidence and domain-specific external trust resolve conflicts; close scores abstain. Model self-confidence is not used.</td>
+</tr>
+<tr>
+  <td>2026-12-02 /</td>
+  <td><a href="paper-notes.html#cos">COS</a></td>
+  <td>Plan, review, code, AST/preflight review and execution form a pipeline. FactStore retains evidence/conflicts; FactFlow and TraceStore localize retries. EvoReflector controls evolution within the same task.</td>
+</tr>
+<tr>
+  <td>2026-12-02 /</td>
+  <td><a href="paper-notes.html#latentcommbench">LatentCommBench</a></td>
+  <td>Seven methods use shared-input and private-evidence protocols. Fixed questions, bridges and workflows receive zero, equal-norm Gaussian or other-question messages; repeated sampling supplies an answer-flip noise reference.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#dca">DCA</a></td>
+  <td>Before concurrent Workers act, a Context Allocator edits a shared board through WRITE, UPDATE, DELETE and SCOPE. Slots store content and role visibility; least-recently-edited eviction maintains slot capacity, and a deterministic interface appends Worker actions and environment feedback. The main MAGRPO setting jointly trains Allocator and Workers; frozen Workers form a separate ablation.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#extagents">ExtAgents</a></td>
+  <td>Seeking Agents read chunks of external knowledge and synchronize ranked messages. A Reasoning Agent accumulates1,2,4,8 and finally all messages. Defaults allow five synchronization steps, with KAR triggered only at the first step; QA stops on self-assessed answerability or iteration limits. Long-document messages use ratings, whereas HotpotQA uses retrieval priorities. Logical bandwidth denotes the accessible agent pool.</td>
+</tr>
+<tr>
+  <td>— / 2026-07</td>
+  <td><a href="paper-notes.html#mhgpo">MHGPO</a></td>
+  <td>Rewriter, Reranker and Answerer share one LLM backbone. Terminal answer F1 is averaged backward through dependencies, then combined with role-format penalties. MHGPO computes relative advantages across grouped rollouts with different local inputs and removes the critic. IS retains homogeneous groups, FoF branches at the first role, RR randomizes the fork role, and FoF(os) adds terminal sampling.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#agent-as-peer-debriefer">Agent-as-Peer-Debriefer</a></td>
+  <td>A Hierarchical Coding Agent generates codes, sub-themes and themes with explanations and a single-pass reflection memo. Three independent Peer-Debriefing Agents use Theory, Data and Applied perspectives to Keep, Rename, Reassign, Merge or Split the structure. Each stage offers three alternative refinements. Experiments isolate each perspective; mixed-stage choices and multi-agent debate remain future work.</td>
+</tr>
+<tr>
+  <td>— / 2026-10</td>
+  <td><a href="paper-notes.html#delegated-misalignment">Delegated Misalignment</a></td>
+  <td>Three conditions compare a single agent, Principal–Subordinate delegation and tool-augmented delegation. Subordinates receive only delegated instructions; the original task and principal reasoning are withheld. Principals receive default task-completion pressure. Principal harmful delegation, subordinate execution and action-interface behavior are measured separately; responsibility diffusion and role compliance are behavioral interpretations.</td>
+</tr>
+</tbody>
+</table>
+</main></body></html>
