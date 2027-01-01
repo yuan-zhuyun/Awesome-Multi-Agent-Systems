@@ -567,6 +567,9 @@ Figure 3 · Zijun Liu et al. · [Paper](https://aclanthology.org/2026.acl-long.4
 - **[2026-11 · first submission][CRT] Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems** [arXiv 2026] [Paper](https://arxiv.org/abs/2611.41382) · [PDF](https://arxiv.org/pdf/2611.41382)
   Moves shared-memory write arbitration into a replayable layer that can preserve unresolved conflicts.
 
+- **[2026-11 · first submission][MixUA / CrossLearnBench] Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction** [arXiv 2026] [Paper](https://arxiv.org/abs/2611.10439) · [PDF](https://arxiv.org/pdf/2611.10439)
+  Distills separate user-agent trajectories into lessons and assigns each one to a user-agent, user, agent or global scope according to whom it helps and what it may disclose.
+
 - **[2026-10 · conference month][Gated-Memory Routing] Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems** [EMNLP 2026] [Paper](https://aclanthology.org/2026.emnlp-main.1735/) · [PDF](https://aclanthology.org/2026.emnlp-main.1735.pdf)
   Jointly learns memory writing/retrieval, role/model selection and stopping, with parameter-weighted tokens as the main cost proxy.
 
